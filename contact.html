@@ -15,42 +15,6 @@
 <script>try{Typekit.load();}catch(e){}</script>
 
 <link rel="stylesheet" href="iath.css" type="text/css">
-	
-
-<script type="text/javascript">
-<!--
-function eCheck(str)
-{
-
-	var at = '@' ;
-	var dot = '.' ;
-	var lat = str.indexOf(at) ;
-	var lstr = str.length ;
-	var ldot = str.indexOf(dot) ;
-
-	if (str.indexOf(at) == -1) { alert('Please include a valid return email address'); return false; }
-	if (str.indexOf(at) == -1 || str.indexOf(at) == 0 || str.indexOf(at) == lstr) { alert('Please include a valid return email address'); return false; }
-	if (str.indexOf(dot) == -1 || str.indexOf(dot) == 0 || str.indexOf(dot) == lstr) { alert('Please include a valid return email address'); return false; }
-	if (str.indexOf(at,(lat+1)) != -1) { alert('Please include a valid return email address'); return false; }
-	if (str.substring(lat-1,lat) == dot || str.substring(lat+1,lat+2) == dot) { alert('Please include a valid return email address'); return false; }
-	if (str.indexOf(dot,(lat+2)) == -1) { alert('Please include a valid return email address'); return false; }
-	if (str.indexOf(" ") != -1) { alert('Please include a valid return email address'); return false; }
-
-	return true ;					
-}
-
-function confirmAll()
-{
-   var a = document.getElementById('contactus').email.value ;
-
-   if ( (a == null) || (a == ' ') ) { alert('Please include a return email address'); return false ; }
-   if (eCheck(a) == false) { return false; }
-   
-   return true ;  
-}
-// -->
-</script>
-
 </head>
 <body>
     <div id="page_container">
@@ -167,41 +131,10 @@ function confirmAll()
         <div id="page_core">
         
         	<h1>Contact</h1>
-      
-	 <h2 id="form_message">Use the form below to ask questions or report technical problems</h2>
-     <h3>We want to hear from you.</h3>
-     <div id="confirmation"> </div>
-      <form action="contactus.html" onSubmit="return confirmAll();" method="get" name="contactus" id="contactus">
-      <div id="contact_form_area">
-        <p><label for="about">You have a question or comment about:</label>
-          <select name="about" id="about">
-            <option>IATH Fellowships</option>
-            <option>Projects - Research</option>
-            <option>Technical Issue</option>
-            <option>Consulting Services</option>
-            <option>Other</option>
-          </select></p>
-        <p><label for="comment">Question or Comment:</label><br>
-          <textarea name="comment" id="comment" cols="45" rows="5"></textarea></p>
-        <p><label for="email">Your Email:</label> (We will only use your email address to respond to your enquiry or comments)<br>
-          <input name="email" type="text" id="email" size="60" maxlength="100"></p>
-        <p><label for="send">Contact Us:</label>
-          <span id="checkit_forumla"></span> <input type="text" name="checkit_equals" size="2" value="">
-		<input type="hidden" name="checkit_equals_check" id="checkit_equals_check" value="0"> 
-          <input type="submit" name="send" id="send" value="SEND"></p>
-        </div>
-      </form>
-      
-	  <script type="text/javascript">
-	  <!--
-        var rand_a = Math.floor(Math.random()*10) + 1;
-        var rand_b = Math.floor(Math.random()*10) + 1;
-        document.getElementById('checkit_equals_check').value = rand_a + rand_b;
-        document.getElementById('checkit_forumla').innerHTML = rand_a + ' + ' + rand_b + ' = ';
-		// -->
-      </script>
+      <h3>Send email to:</h3
+      <p>iath-info@virginia.edu</p>
 
-<h3>Send Mailings to:</h3>
+      <h3>Send Mailings to:</h3>
       <p>The Institute for Advanced Technology in the Humanities<br>
         160 McCormick Rd.<br>
         P.O. Box 400115<br>
