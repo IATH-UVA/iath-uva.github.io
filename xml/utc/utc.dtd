@@ -1,0 +1,3100 @@
+<!--* This is the TEI Lite DTD.  It can be referred to using the
+    * formal public identifier 
+    * 
+    *       -//TEI//DTD TEI Lite XML ver. 1//EN
+    *
+    * or the slightly more specific 
+    *
+    *       -//TEI//DTD TEI Lite XML ver. 1.3//EN
+ *-->
+
+
+
+
+<!-- XML -->
+
+<!ENTITY % ISOlat1 SYSTEM "http://utc.iath.virginia.edu/dtd/entities/iso-lat1.ent" >
+<!ENTITY % ISOnum SYSTEM "http://utc.iath.virginia.edu/dtd/entities/iso-num.ent"   >
+<!ENTITY % ISOpub SYSTEM "http://utc.iath.virginia.edu/dtd/entities/iso-pub.ent"   >
+
+%ISOlat1; %ISOnum; %ISOpub;
+
+<!-- NOTATION DECLARATIONS -->
+
+
+<!ENTITY % notas PUBLIC "-//IATH//DTD notations//en" 
+"http://utc.iath.virginia.edu/dtd/entities/iathnotas.ent" >
+
+%notas;
+
+
+
+
+
+<!ELEMENT tei.2 
+	(teiheader, text) >
+
+
+<!-- added type attribute to tei.2 -->
+<!ATTLIST tei.2 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type (media.gallery | stowe.gallery | resp.gallery | pretxt.gallery | childrn | films | onstage-images | onstage-notices | onstage-plays | songs | tomitudes | abolitn | christn | minstrel | sentimnt | africam | articles | notices | proslav | reviews | identify | editions | illustra | key | utctext | xianslav) #REQUIRED
+	TEIform CDATA "TEI.2" >
+
+
+<!ELEMENT gi 
+	(#PCDATA) >
+
+
+<!ATTLIST gi 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	tei (yes | no) "yes"
+	TEIform CDATA "gi" >
+
+
+<!ELEMENT eg 
+	(#PCDATA) >
+
+
+<!ATTLIST eg 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "eg" >
+
+
+<!ELEMENT code 
+	(#PCDATA) >
+
+
+<!ATTLIST code 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED >
+
+
+<!ELEMENT ident 
+	(#PCDATA) >
+
+
+<!ATTLIST ident 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED 
+        type CDATA #IMPLIED  >
+
+
+<!ELEMENT kw 
+	(#PCDATA) >
+
+
+<!ATTLIST kw 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED         
+        type CDATA #IMPLIED  >
+
+
+<!ELEMENT cit 
+	(q | bibl | biblfull | ptr | ref | xptr | xref | index | 
+	interp | interpgrp | lb | milestone | pb | gap | anchor)+ >
+
+
+<!ATTLIST cit 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "cit" >
+
+
+<!ELEMENT respstmt 
+	(resp | name | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)+ >
+
+
+<!ATTLIST respstmt 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "respStmt" >
+
+
+<!ELEMENT publicationstmt 
+	((p, (index | interp | interpgrp | lb | milestone | pb | 
+	gap | anchor)*)+ | ((publisher | distributor | authority 
+	| pubplace | address | idno | availability | date), (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)+) >
+
+
+<!ATTLIST publicationstmt 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "publicationStmt" >
+
+
+<!ELEMENT dateline 
+	(#PCDATA | date | time | name | address | index | interp 
+	| interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST dateline 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "dateline" >
+
+
+<!ELEMENT docimprint 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | pubplace | docdate | publisher | index | interp 
+	| interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST docimprint 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "docImprint" >
+
+
+<!ELEMENT catdesc 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula)* >
+
+
+<!ATTLIST catdesc 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "catDesc" >
+
+
+<!ELEMENT byline 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | docauthor | index | interp | interpgrp | lb 
+	| milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST byline 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "byline" >
+
+
+<!ELEMENT opener 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | argument | byline | epigraph | signed | dateline 
+	| salute | index | interp | interpgrp | lb | milestone | 
+	pb | gap | anchor)* >
+
+
+<!ATTLIST opener 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "opener" >
+
+
+<!ELEMENT closer 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | signed | dateline | salute | index | interp 
+	| interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST closer 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "closer" >
+
+
+<!ELEMENT s 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST s 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	function CDATA #IMPLIED
+	TEIform CDATA "s" >
+
+
+<!ELEMENT speaker 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST speaker 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "speaker" >
+
+
+<!ELEMENT stage 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | l | 
+	lg | p | sp | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST stage 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA "mix"
+	TEIform CDATA "stage" >
+
+
+<!ELEMENT idno 
+	(#PCDATA | index | interp | interpgrp | lb | milestone | 
+	pb | gap | anchor)* >
+
+
+<!ATTLIST idno 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "idno" >
+
+
+<!ELEMENT address 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (addrline, (index | interp | interpgrp | lb 
+	| milestone | pb | gap | anchor)*)+) >
+
+
+<!ATTLIST address 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "address" >
+
+
+<!ELEMENT bibl 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | author | biblscope | edition | editor | extent 
+	| idno | imprint | note | publisher | pubplace | respstmt 
+	| index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)* >
+
+
+<!ATTLIST bibl 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	default (yes | no) "no"
+	TEIform CDATA "bibl" >
+
+
+<!ELEMENT biblfull 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, titlestmt, (index | interp | interpgrp | lb 
+	| milestone | pb | gap | anchor)*, (editionstmt, (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)?, 
+	(extent, (index | interp | interpgrp | lb | milestone | 
+	pb | gap | anchor)*)?, publicationstmt, (index | interp 
+	| interpgrp | lb | milestone | pb | gap | anchor)*, (seriesstmt, 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)?, (notesstmt, (index | interp | interpgrp | 
+	lb | milestone | pb | gap | anchor)*)?, (sourcedesc, (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST biblfull 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	default (yes | no) "no"
+	TEIform CDATA "biblFull" >
+
+
+<!ELEMENT imprint 
+	(pubplace | publisher | date | biblscope | index | interp 
+	| interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST imprint 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "imprint" >
+
+
+<!ELEMENT lg 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (l | lg), (l | lg 
+	| index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, ((byline | closer | epigraph | salute | signed 
+	| trailer), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)*) >
+
+
+<!ATTLIST lg 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	met CDATA #IMPLIED
+	real CDATA #IMPLIED
+	rhyme CDATA #IMPLIED
+	TEIform CDATA "lg" >
+
+
+<!ELEMENT list 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (head, (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)?, ((item, (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)* | (label, (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*, 
+	item, (index | interp | interpgrp | lb | milestone | pb 
+	| gap | anchor)*)+)) >
+
+
+<!ATTLIST list 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA "simple"
+	TEIform CDATA "list" >
+
+
+<!ELEMENT listbibl 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (head, (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)?, (bibl | biblfull), (bibl | biblfull 
+	| index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (trailer, (index | interp | interpgrp | lb | 
+	milestone | pb | gap | anchor)*)?) >
+
+
+<!ATTLIST listbibl 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	default (yes | no) "no"
+	TEIform CDATA "listBibl" >
+
+
+<!ELEMENT sp 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (speaker, (index | interp | interpgrp | lb | 
+	milestone | pb | gap | anchor)*)?, ((p | l | lg | seg | 
+	stage), (index | interp | interpgrp | lb | milestone | pb 
+	| gap | anchor)*)+) >
+
+
+<!ATTLIST sp 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	who IDREFS #IMPLIED
+	TEIform CDATA "sp" >
+
+
+<!ELEMENT argument 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (head, ((eg | bibl | biblfull | l | lg | p | 
+	sp | cit | q | label | list | listbibl | note | stage), 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)*)?) >
+
+
+<!ATTLIST argument 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "argument" >
+
+
+<!ELEMENT back 
+	((divgen | titlepage | index | interp | interpgrp | lb | 
+	milestone | pb | gap | anchor)*, (((argument | byline | 
+	docauthor | docdate | epigraph | head | opener | salute 
+	| signed), (argument | byline | docauthor | docdate | epigraph 
+	| head | opener | salute | signed | titlepage | index | 
+	interp | interpgrp | lb | milestone | pb | gap | anchor)*) 
+	| (div, (div | divgen | titlepage | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*) | (div1, (div1 | 
+	divgen | titlepage | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*))?) >
+
+
+<!ATTLIST back 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	TEIform CDATA "back" >
+
+
+<!ELEMENT body 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, ((((eg | bibl | 
+	biblfull | l | lg | p | sp | cit | q | label | list | listbibl 
+	| note | stage), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)+, (divgen, (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*, ((div, (div | 
+	divgen | index | interp | interpgrp | lb | milestone | pb 
+	| gap | anchor)*) | (div0, (div0 | divgen | index | interp 
+	| interpgrp | lb | milestone | pb | gap | anchor)*) | (div1, 
+	(div1 | divgen | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*))?) | ((divgen, (index | interp | 
+	interpgrp | lb | milestone | pb | gap | anchor)*)*, ((div, 
+	(div | divgen | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*) | (div0, (div0 | divgen | index | 
+	interp | interpgrp | lb | milestone | pb | gap | anchor)*) 
+	| (div1, (div1 | divgen | index | interp | interpgrp | lb 
+	| milestone | pb | gap | anchor)*)))), ((byline | closer 
+	| epigraph | salute | signed | trailer), (index | interp 
+	| interpgrp | lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST body 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	TEIform CDATA "body" >
+
+
+<!ELEMENT div 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (((div | divgen), 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)+ | (((eg | bibl | biblfull | l | lg | p | sp 
+	| cit | q | label | list | listbibl | note | stage), (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)+, 
+	((div | divgen), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)*)), ((byline | closer | epigraph 
+	| salute | signed | trailer), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST div 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "div" >
+
+
+<!ELEMENT div0 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (((div1 | divgen), 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)+ | (((eg | bibl | biblfull | l | lg | p | sp 
+	| cit | q | label | list | listbibl | note | stage), (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)+, 
+	((div1 | divgen), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)*)), ((byline | closer | epigraph 
+	| salute | signed | trailer), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST div0 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "div0" >
+
+
+<!ELEMENT div1 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (((div2 | divgen), 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)+ | (((eg | bibl | biblfull | l | lg | p | sp 
+	| cit | q | label | list | listbibl | note | stage), (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)+, 
+	((div2 | divgen), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)*)), ((byline | closer | epigraph 
+	| salute | signed | trailer), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST div1 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "div1" >
+
+
+<!ELEMENT div2 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (((div3 | divgen), 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)+ | (((eg | bibl | biblfull | l | lg | p | sp 
+	| cit | q | label | list | listbibl | note | stage), (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)+, 
+	((div3 | divgen), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)*)), ((byline | closer | epigraph 
+	| salute | signed | trailer), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST div2 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "div2" >
+
+
+<!ELEMENT div3 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (((div4 | divgen), 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)+ | (((eg | bibl | biblfull | l | lg | p | sp 
+	| cit | q | label | list | listbibl | note | stage), (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)+, 
+	((div4 | divgen), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)*)), ((byline | closer | epigraph 
+	| salute | signed | trailer), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST div3 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "div3" >
+
+
+<!ELEMENT div4 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (((div5 | divgen), 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)+ | (((eg | bibl | biblfull | l | lg | p | sp 
+	| cit | q | label | list | listbibl | note | stage), (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)+, 
+	((div5 | divgen), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)*)), ((byline | closer | epigraph 
+	| salute | signed | trailer), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST div4 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "div4" >
+
+
+<!ELEMENT div5 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (((div6 | divgen), 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)+ | (((eg | bibl | biblfull | l | lg | p | sp 
+	| cit | q | label | list | listbibl | note | stage), (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)+, 
+	((div6 | divgen), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)*)), ((byline | closer | epigraph 
+	| salute | signed | trailer), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST div5 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "div5" >
+
+
+<!ELEMENT div6 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (((div7 | divgen), 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)+ | (((eg | bibl | biblfull | l | lg | p | sp 
+	| cit | q | label | list | listbibl | note | stage), (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)+, 
+	((div7 | divgen), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)*)), ((byline | closer | epigraph 
+	| salute | signed | trailer), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST div6 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "div6" >
+
+
+<!ELEMENT div7 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, ((eg | bibl | biblfull 
+	| l | lg | p | sp | cit | q | label | list | listbibl | 
+	note | stage), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)+, ((byline | closer | epigraph | 
+	salute | signed | trailer), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST div7 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	type CDATA #IMPLIED
+	org (composite | uniform) "uniform"
+	sample (initial | medial | final | unknown | complete) "complete"
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "div7" >
+
+
+<!ELEMENT group 
+	((argument | byline | docauthor | docdate | epigraph | head 
+	| opener | salute | signed | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*, (text | group), 
+	(text | group | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*, ((byline | closer | epigraph | salute 
+	| signed | trailer), (index | interp | interpgrp | lb | 
+	milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST group 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	TEIform CDATA "group" >
+
+
+<!ELEMENT text 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (front, (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)?, (body | group), (index | interp 
+	| interpgrp | lb | milestone | pb | gap | anchor)*, (back, 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)?) >
+
+
+<!ATTLIST text 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	TEIform CDATA "text" >
+
+
+<!ELEMENT front 
+	((divgen | titlepage | index | interp | interpgrp | lb | 
+	milestone | pb | gap | anchor)*, (((argument | byline | 
+	docauthor | docdate | docedition | docimprint | doctitle 
+	| epigraph | head | titlepart), (argument | byline | docauthor 
+	| docdate | docedition | docimprint | doctitle | epigraph 
+	| head | titlepart | titlepage | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*) | (div, (div | divgen 
+	| titlepage | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*) | (div1, (div1 | divgen | titlepage 
+	| index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*))?) >
+
+
+<!ATTLIST front 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	decls IDREFS #IMPLIED
+	TEIform CDATA "front" >
+
+
+<!ELEMENT titlepage 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (byline | docauthor | docdate | docedition | 
+	docimprint | doctitle | epigraph | titlepart), (byline | 
+	docauthor | docdate | docedition | docimprint | doctitle 
+	| epigraph | titlepart | index | interp | interpgrp | lb 
+	| milestone | pb | gap | anchor)*) >
+
+
+<!ATTLIST titlepage 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "titlePage" >
+
+
+<!ELEMENT doctitle 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (titlepart, (index | interp | interpgrp | lb 
+	| milestone | pb | gap | anchor)*)+) >
+
+
+<!ATTLIST doctitle 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "docTitle" >
+
+
+<!ELEMENT availability 
+	(p | index | interp | interpgrp | lb | milestone | pb | 
+	gap | anchor)* >
+
+
+<!ATTLIST availability 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	status (free | unknown | restricted) #IMPLIED
+	TEIform CDATA "availability" >
+
+
+<!ELEMENT editionstmt 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, ((edition, (respstmt | index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*) | (p, (index | interp 
+	| interpgrp | lb | milestone | pb | gap | anchor)*)+)) >
+
+
+<!ATTLIST editionstmt 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "editionStmt" >
+
+
+<!ELEMENT notesstmt 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (note, (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)+) >
+
+
+<!ATTLIST notesstmt 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "notesStmt" >
+
+
+<!ELEMENT seriesstmt 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, ((title, (idno | respstmt | index | interp | 
+	interpgrp | lb | milestone | pb | gap | anchor)*) | (p, 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*)+)) >
+
+
+<!ATTLIST seriesstmt 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "seriesStmt" >
+
+
+<!ELEMENT sourcedesc 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, ((p | bibl | biblfull | listbibl), (index | 
+	interp | interpgrp | lb | milestone | pb | gap | anchor)*)+) >
+
+
+<!ATTLIST sourcedesc 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	default (yes | no) "no"
+	TEIform CDATA "sourceDesc" >
+
+
+<!ELEMENT titlestmt 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (title, (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)+, ((author | editor | sponsor | funder 
+	| principal | respstmt), (index | interp | interpgrp | lb 
+	| milestone | pb | gap | anchor)*)*) >
+
+
+<!ATTLIST titlestmt 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "titleStmt" >
+
+
+<!ELEMENT interpgrp 
+	(index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)* >
+
+
+<!ATTLIST interpgrp 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	type CDATA #IMPLIED
+	inst IDREFS #IMPLIED
+	TEIform CDATA "interpGrp" >
+
+
+<!ELEMENT table 
+	((head | index | interp | interpgrp | lb | milestone | pb 
+	| gap | anchor)*, (row, (index | interp | interpgrp | lb 
+	| milestone | pb | gap | anchor)*)+) >
+
+
+<!ATTLIST table 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	rows NMTOKEN #IMPLIED
+	cols NMTOKEN #IMPLIED
+	TEIform CDATA "table" >
+
+
+<!ELEMENT row 
+	((cell | table), (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)+ >
+
+
+<!ATTLIST row 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	role CDATA "data"
+	TEIform CDATA "row" >
+
+
+<!ELEMENT figure 
+	((index | interp | interpgrp | lb | milestone | pb | gap 
+	| anchor)*, (head, (index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)*)?, (p, (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)*, (figdesc, (index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)*)?, 
+	(text, (index | interp | interpgrp | lb | milestone | pb 
+	| gap | anchor)*)?) >
+
+
+<!ATTLIST figure 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	entity CDATA  #IMPLIED
+	TEIform CDATA "figure" >
+
+
+<!ELEMENT formula 
+	(#PCDATA) >
+
+
+<!ATTLIST formula 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	notation CDATA #REQUIRED
+	TEIform CDATA "formula" >
+
+
+<!ELEMENT teiheader 
+	(filedesc, encodingdesc*, profiledesc*, revisiondesc?) >
+
+
+<!ATTLIST teiheader 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA "text"
+	creator CDATA #IMPLIED
+	status (new | update) "new"
+	date.created CDATA #IMPLIED
+	date.updated CDATA #IMPLIED
+	TEIform CDATA "teiHeader" >
+
+
+<!ELEMENT filedesc 
+	(titlestmt, editionstmt?, extent?, publicationstmt, seriesstmt?, 
+	notesstmt?, sourcedesc+) >
+
+
+<!ATTLIST filedesc 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "fileDesc" >
+
+
+<!ELEMENT sponsor 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST sponsor 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "sponsor" >
+
+
+<!ELEMENT funder 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST funder 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "funder" >
+
+
+<!ELEMENT principal 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST principal 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "principal" >
+
+
+<!ELEMENT edition 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST edition 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "edition" >
+
+
+<!ELEMENT extent 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST extent 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "extent" >
+
+
+<!ELEMENT distributor 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST distributor 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "distributor" >
+
+
+<!ELEMENT authority 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST authority 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "authority" >
+
+
+<!ELEMENT encodingdesc 
+	(projectdesc*, samplingdecl*, editorialdecl*, tagsdecl?, 
+	refsdecl*, classdecl*, p*) >
+
+
+<!ATTLIST encodingdesc 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "encodingDesc" >
+
+
+<!ELEMENT projectdesc 
+	(p)+ >
+
+
+<!ATTLIST projectdesc 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	default (yes | no) "no"
+	TEIform CDATA "projectDesc" >
+
+
+<!ELEMENT samplingdecl 
+	(p)+ >
+
+
+<!ATTLIST samplingdecl 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	default (yes | no) "no"
+	TEIform CDATA "samplingDecl" >
+
+
+<!ELEMENT editorialdecl 
+	(p)+ >
+
+
+<!ATTLIST editorialdecl 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	default (yes | no) "no"
+	TEIform CDATA "editorialDecl" >
+
+
+<!ELEMENT tagsdecl 
+	(rendition*, tagusage*) >
+
+
+<!ATTLIST tagsdecl 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "tagsDecl" >
+
+
+<!ELEMENT tagusage 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST tagusage 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	gi NMTOKEN #REQUIRED
+	occurs NMTOKEN #IMPLIED
+	ident NMTOKEN #IMPLIED
+	render IDREF #IMPLIED
+	TEIform CDATA "tagUsage" >
+
+
+<!ELEMENT rendition 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST rendition 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "rendition" >
+
+
+<!ELEMENT refsdecl 
+	(p)+ >
+
+
+<!ATTLIST refsdecl 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	doctype NMTOKEN "tei.2"
+	TEIform CDATA "refsDecl" >
+
+
+<!ELEMENT classdecl 
+	(taxonomy)+ >
+
+
+<!ATTLIST classdecl 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "classDecl" >
+
+
+<!ELEMENT taxonomy 
+	(category+ | ((bibl | biblfull), category*)) >
+
+
+<!ATTLIST taxonomy 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "taxonomy" >
+
+
+<!ELEMENT category 
+	(catdesc, category*) >
+
+
+<!ATTLIST category 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "category" >
+
+
+<!ELEMENT profiledesc 
+	(creation?, langusage*, textclass*) >
+
+
+<!ATTLIST profiledesc 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "profileDesc" >
+
+
+<!ELEMENT creation 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST creation 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "creation" >
+
+
+<!ELEMENT langusage 
+	(p | language)+ >
+
+
+<!ATTLIST langusage 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	default (yes | no) "no"
+	TEIform CDATA "langUsage" >
+
+
+<!ELEMENT language 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST language 
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	id ID #IMPLIED
+	wsd CDATA #IMPLIED
+	usage NMTOKEN #IMPLIED
+	TEIform CDATA "language" >
+
+
+<!ELEMENT textclass 
+	(classcode | catref | keywords)* >
+
+
+<!ATTLIST textclass 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	default (yes | no) "no"
+	TEIform CDATA "textClass" >
+
+
+<!ELEMENT keywords 
+	(term+ | list) >
+
+
+<!ATTLIST keywords 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	scheme IDREF #IMPLIED
+	TEIform CDATA "keywords" >
+
+
+<!ELEMENT classcode 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST classcode 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	scheme IDREF #IMPLIED
+	TEIform CDATA "classCode" >
+
+
+<!ELEMENT catref 	EMPTY >
+
+
+<!ATTLIST catref 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	target IDREFS #REQUIRED
+	scheme IDREF #IMPLIED
+	TEIform CDATA "catRef" >
+
+
+<!ELEMENT revisiondesc 
+	(list | change+) >
+
+
+<!ATTLIST revisiondesc 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "revisionDesc" >
+
+
+<!ELEMENT change 
+	(date, respstmt+, item) >
+
+
+<!ATTLIST change 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "change" >
+
+
+<!ELEMENT p 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST p 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "p" >
+
+
+<!ELEMENT foreign 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST foreign 
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	rend CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	TEIform CDATA "foreign" >
+
+
+<!ELEMENT emph 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST emph 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "emph" >
+
+
+<!ELEMENT hi 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST hi 
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "hi" >
+
+
+<!ELEMENT q 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | l | 
+	lg | p | sp | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST q 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	direct (y | n | unspecified) "unspecified"
+	who CDATA #IMPLIED
+	TEIform CDATA "q" >
+
+
+<!ELEMENT socalled 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST socalled 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "soCalled" >
+
+
+<!ELEMENT term 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST term 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "term" >
+
+
+<!ELEMENT mentioned 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST mentioned 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "mentioned" >
+
+
+<!ELEMENT gloss 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST gloss 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	target IDREF #IMPLIED
+	TEIform CDATA "gloss" >
+
+
+<!ELEMENT name 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST name 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	key CDATA #IMPLIED
+	reg CDATA #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "name" >
+
+
+<!ELEMENT rs 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST rs 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	key CDATA #IMPLIED
+	reg CDATA #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "rs" >
+
+
+<!ELEMENT num 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST num 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	value CDATA #IMPLIED
+	TEIform CDATA "num" >
+
+
+<!ELEMENT date 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST date 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	calendar CDATA #IMPLIED
+	value CDATA #IMPLIED
+	certainty CDATA #IMPLIED
+	TEIform CDATA "date" >
+
+
+<!ELEMENT time 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST time 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	value CDATA #IMPLIED
+	type (am | pm | 24hour | descriptive) #IMPLIED
+	zone CDATA #IMPLIED
+	TEIform CDATA "time" >
+
+
+<!ELEMENT abbr 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST abbr 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	expan CDATA #IMPLIED
+	resp IDREF #IMPLIED
+	cert CDATA #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "abbr" >
+
+
+<!ELEMENT sic 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | l | 
+	lg | p | sp | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST sic 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	corr CDATA #IMPLIED
+	resp IDREF #IMPLIED
+	cert CDATA #IMPLIED
+	TEIform CDATA "sic" >
+
+
+<!ELEMENT corr 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | l | 
+	lg | p | sp | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST corr 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	sic CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	cert CDATA #IMPLIED
+	TEIform CDATA "corr" >
+
+
+<!ELEMENT reg 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST reg 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	orig CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	TEIform CDATA "reg" >
+
+
+<!ELEMENT orig 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST orig 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	reg CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	TEIform CDATA "orig" >
+
+
+<!ELEMENT gap 
+	EMPTY >
+
+
+<!ATTLIST gap 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	desc CDATA #IMPLIED
+	reason CDATA #IMPLIED
+	resp IDREF #IMPLIED
+	hand IDREF #IMPLIED
+	agent CDATA #IMPLIED
+	extent CDATA #IMPLIED
+	TEIform CDATA "gap" >
+
+
+<!ELEMENT add 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | l | 
+	lg | p | sp | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST add 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	place CDATA #IMPLIED
+	resp IDREF #IMPLIED
+	cert CDATA #IMPLIED
+	hand IDREF #IMPLIED
+	TEIform CDATA "add" >
+
+
+<!ELEMENT del 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST del 
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	status CDATA "unremarkable"
+	resp IDREF #IMPLIED
+	cert CDATA #IMPLIED
+	hand IDREF #IMPLIED
+	TEIform CDATA "del" >
+
+
+<!ELEMENT unclear 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST unclear 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	reason CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	cert CDATA #IMPLIED
+	hand IDREF #IMPLIED
+	agent CDATA #IMPLIED
+	TEIform CDATA "unclear" >
+
+
+<!ELEMENT addrline 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST addrline 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "addrLine" >
+
+
+<!ELEMENT ptr 
+	EMPTY >
+
+
+<!ATTLIST ptr 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	crdate CDATA #IMPLIED
+	targtype NMTOKENS #IMPLIED
+	targorder (y | n | u) "u"
+	evaluate (all | one | none) #IMPLIED
+	target IDREFS #REQUIRED
+	TEIform CDATA "ptr" >
+
+
+<!ELEMENT ref 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST ref 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	crdate CDATA #IMPLIED
+	targtype NMTOKENS #IMPLIED
+	targorder (y | n | u) "u"
+	evaluate (all | one | none) #IMPLIED
+	target IDREFS #IMPLIED
+	TEIform CDATA "ref" >
+
+
+<!ELEMENT item 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | l | 
+	lg | p | sp | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST item 
+	id ID #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	n CDATA #IMPLIED
+	TEIform CDATA "item" >
+
+
+<!ELEMENT label 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST label 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "label" >
+
+
+<!ELEMENT head 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST head 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "head" >
+
+
+<!ELEMENT note 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | l | 
+	lg | p | sp | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST note 
+	id ID #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	n CDATA #IMPLIED
+	type CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	place CDATA "unspecified"
+	anchored (yes | no) "yes"
+	target IDREFS #IMPLIED
+	targetend IDREFS #IMPLIED
+	TEIform CDATA "note" >
+
+
+<!ELEMENT index 
+	EMPTY >
+
+
+<!ATTLIST index 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	index CDATA #IMPLIED
+	level1 CDATA #REQUIRED
+	level2 CDATA #IMPLIED
+	level3 CDATA #IMPLIED
+	level4 CDATA #IMPLIED
+	TEIform CDATA "index" >
+
+
+<!ELEMENT divgen 
+	EMPTY >
+
+
+<!ATTLIST divgen 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "divGen" >
+
+
+<!ELEMENT milestone 
+	EMPTY >
+
+
+<!ATTLIST milestone 
+	id ID #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	ed CDATA #IMPLIED
+	n CDATA #IMPLIED
+	unit CDATA #REQUIRED
+	TEIform CDATA "milestone" >
+
+
+<!ELEMENT pb 
+	EMPTY >
+
+
+<!ATTLIST pb 
+	id ID #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	ed CDATA #IMPLIED
+	n CDATA #IMPLIED
+	TEIform CDATA "pb" >
+
+
+<!ELEMENT lb 
+	EMPTY >
+
+
+<!ATTLIST lb 
+	id ID #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	ed CDATA #IMPLIED
+	n CDATA #IMPLIED
+	TEIform CDATA "lb" >
+
+
+<!ELEMENT author 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST author 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "author" >
+
+
+<!ELEMENT editor 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST editor 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	role CDATA "editor"
+	TEIform CDATA "editor" >
+
+
+<!ELEMENT resp 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST resp 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "resp" >
+
+
+<!ELEMENT title 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST title 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	level (a | m | j | s | u) #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "title" >
+
+
+<!ELEMENT publisher 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST publisher 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "publisher" >
+
+
+<!ELEMENT biblscope 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST biblscope 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	TEIform CDATA "biblScope" >
+
+
+<!ELEMENT pubplace 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST pubplace 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	key CDATA #IMPLIED
+	reg CDATA #IMPLIED
+	TEIform CDATA "pubPlace" >
+
+
+<!ELEMENT l 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST l 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	enjamb CDATA #IMPLIED
+	met CDATA #IMPLIED
+	real CDATA #IMPLIED
+	rhyme CDATA #IMPLIED
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "l" >
+
+
+<!ELEMENT trailer 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST trailer 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "trailer" >
+
+
+<!ELEMENT epigraph 
+	((eg | bibl | biblfull | l | lg | p | sp | cit | q | label 
+	| list | listbibl | note | stage), (index | interp | interpgrp 
+	| lb | milestone | pb | gap | anchor)*)* >
+
+
+<!ATTLIST epigraph 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "epigraph" >
+
+
+<!ELEMENT salute 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST salute 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "salute" >
+
+
+<!ELEMENT signed 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST signed 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "signed" >
+
+
+<!ELEMENT titlepart 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST titlepart 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA "main"
+	TEIform CDATA "titlePart" >
+
+
+<!ELEMENT docauthor 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST docauthor 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "docAuthor" >
+
+
+<!ELEMENT docedition 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST docedition 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "docEdition" >
+
+
+<!ELEMENT docdate 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | index | interp | interpgrp | lb | milestone 
+	| pb | gap | anchor)* >
+
+
+<!ATTLIST docdate 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	value CDATA #IMPLIED
+	TEIform CDATA "docDate" >
+
+
+<!ELEMENT xref 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST xref 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	crdate CDATA #IMPLIED
+	targtype NMTOKENS #IMPLIED
+	targorder (y | n | u) "u"
+	evaluate (all | one | none) #IMPLIED
+	doc CDATA  #IMPLIED
+	from CDATA "root"
+	to CDATA "ditto"
+	TEIform CDATA "xref" >
+
+
+<!ELEMENT xptr 
+	EMPTY >
+
+
+<!ATTLIST xptr 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	crdate CDATA #IMPLIED
+	targtype NMTOKENS #IMPLIED
+	targorder (y | n | u) "u"
+	evaluate (all | one | none) #IMPLIED
+	doc CDATA #IMPLIED
+	from CDATA "root"
+	to CDATA "ditto"
+	TEIform CDATA "xptr" >
+
+
+<!ELEMENT seg 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST seg 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	function CDATA #IMPLIED
+	subtype CDATA #IMPLIED
+	part (y | n | i | m | f) "n"
+	TEIform CDATA "seg" >
+
+
+<!ELEMENT anchor 
+	EMPTY >
+
+
+<!ATTLIST anchor 
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	type CDATA #IMPLIED
+	function CDATA #IMPLIED
+	id ID #REQUIRED
+	TEIform CDATA "anchor" >
+
+
+<!ELEMENT interp 
+	EMPTY >
+
+
+<!ATTLIST interp 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	resp CDATA #IMPLIED
+	type CDATA #IMPLIED
+	inst IDREFS #IMPLIED
+	value CDATA #REQUIRED
+	TEIform CDATA "interp" >
+
+
+<!ELEMENT cell 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST cell 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	role CDATA "data"
+	rows NMTOKEN "1"
+	cols NMTOKEN "1"
+	TEIform CDATA "cell" >
+
+
+<!ELEMENT figdesc 
+	(#PCDATA | ident | code | kw | abbr | address | date | name 
+	| num | rs | time | add | corr | del | orig | reg | sic 
+	| unclear | emph | foreign | gloss | hi | mentioned | socalled 
+	| term | title | ptr | ref | xptr | xref | s | seg | gi 
+	| formula | eg | bibl | biblfull | cit | q | label | list 
+	| listbibl | note | figure | stage | table | text | index 
+	| interp | interpgrp | lb | milestone | pb | gap | anchor)* >
+
+
+<!ATTLIST figdesc 
+	ana IDREFS #IMPLIED
+	corresp IDREFS #IMPLIED
+	next IDREF #IMPLIED
+	prev IDREF #IMPLIED
+	id ID #IMPLIED
+	n CDATA #IMPLIED
+	lang IDREF #IMPLIED
+	rend CDATA #IMPLIED
+	TEIform CDATA "figDesc" >
+
+
+<!-- end of TEI Lite DTD -->

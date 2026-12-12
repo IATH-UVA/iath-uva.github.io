@@ -1,0 +1,9 @@
+.bg2 {
+	BACKGROUND-IMAGE: url(images/bg2.gif); BACKGROUND-REPEAT: repeat-x
+}
+.bgLine {
+	BACKGROUND-IMAGE: url(images/body2_06.gif); BACKGROUND-REPEAT: repeat-y
+}
+.text {
+	FONT-SIZE: 10pt; FONT-FAMILY: Arial, Helvetica, sans-serif
+}

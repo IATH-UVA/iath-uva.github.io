@@ -1,0 +1,64 @@
+
+<!ENTITY % isolat1 PUBLIC
+  'ISO 8879:1986//ENTITIES Added Latin 1//EN//XML'
+  'iso-lat1.ent'
+                                                                             >
+<!ENTITY % isolat2 PUBLIC
+  'ISO 8879:1986//ENTITIES Added Latin 2//EN//XML'
+  'iso-lat2.ent'
+                                                                             >
+<!ENTITY % isonum PUBLIC
+  'ISO 8879:1986//ENTITIES Numeric and Special Graphic//EN//XML'
+  'iso-num.ent'
+                                                                             >
+<!ENTITY % isopub PUBLIC
+  'ISO 8879:1986//ENTITIES Publishing//EN//XML'
+  'iso-pub.ent'
+                                                                             >
+<!ENTITY % isotech PUBLIC
+  'ISO 8879:1986//ENTITIES General Technical//EN//XML'
+  'iso-tech.ent'
+                                                                             >
+<!ENTITY % isodia PUBLIC
+  'ISO 8879:1986//ENTITIES Diacritical Marks//EN//XML'
+  'iso-dia.ent'
+                                                                             >
+<!ENTITY % isocyr1 PUBLIC
+  'ISO 8879:1986//ENTITIES Russian Cyrillic//EN//XML'
+  'iso-cyr1.ent'
+                                                                             >
+<!ENTITY % isocyr2 PUBLIC
+  'ISO 8879:1986//ENTITIES Non-Russian Cyrillic//EN//XML'
+  'iso-cyr2.ent'
+                                                                             >
+<!ENTITY % isogrk1 PUBLIC
+  'ISO 8879:1986//ENTITIES Greek Letters//EN//XML'
+  'iso-grk1.ent'
+                                                                             >
+<!ENTITY % isogrk2 PUBLIC
+  'ISO 8879:1986//ENTITIES Monotoniko Greek//EN//XML'
+  'iso-grk2.ent'
+                                                                             >
+<!ENTITY % isogrk3 PUBLIC
+  'ISO 8879:1986//ENTITIES Greek Symbols//EN//XML'
+  'iso-grk3.ent'
+                                                                             >
+<!ENTITY % isogrk4 PUBLIC
+  'ISO 8879:1986//ENTITIES Alternative Greek Symbols//EN//XML'
+   'iso-grk4.ent'
+                                                                             >
+
+<!ENTITY % teihebrew SYSTEM "teihebrew.ent" >
+<!--
+    Character Entity References
+                                                                           -->
+%isolat1; %isolat2;
+
+%isonum; %isopub; %isotech; %isodia;
+
+%isocyr1; %isocyr2;
+
+%isogrk1; %isogrk2; %isogrk3; %isogrk4;
+                                                                           
+%teihebrew;
+

@@ -1,0 +1,581 @@
+<!-- to do: fix character and notational declarations and entity declarations 
+had to remove head from repository, provenance; does this matter; if so, need alternative approach -->
+
+<!-- version 000906 -->
+
+<!--Public Identifier
+
+PUBLIC "-//UVA::IATH//DTD bod.dtd (Blake Object Description)//EN" 
+
+-->
+
+<!-- added department and catalogNum to repository;
+ and added postcode to city 012898
+ added revisiondesc to bod 090500 
+ -->
+
+<!--*****************************************************************-->
+<!--            SPONSOR AND FUNDER                                   -->
+<!--*****************************************************************-->
+
+<!--ENTITY sponsor PUBLIC "-//UVA::IATH//TEXT (Blake sponsor)//EN" "../documents/shared/sponsor.xml" -->
+
+<!--ENTITY funder  PUBLIC "-//UVA::IATH//TEXT (Blake funder)//EN" "../documents/shared/funder.xml" --> 
+
+<!--*****************************************************************-->
+
+
+<!--*****************************************************************-->
+<!-- DECLARATION AND REFERENCE OF ISO CHARACTER SETS -->
+<!--*****************************************************************-->
+
+<!ENTITY % iathchar PUBLIC "-//UVa::IATH//DTD iathchar.ent (IATH Special Characters)//EN" "../entities/iathchars.ent" >
+%iathchar; 
+
+<!--*****************************************************************-->
+
+<!--*****************************************************************-->
+<!-- DECLARATION AND REFERENCE OF NOTATIONS -->
+<!--*****************************************************************-->
+
+<!ENTITY % iathnota PUBLIC "-//UVa::IATH//DTD iathnota.ent (IATH Notation Declarations)//EN" "../entities/iathnotas.ent" >
+%iathnota; 
+
+<!--*****************************************************************-->
+
+
+<!--*****************************************************************-->
+
+<!--*****************************************************************-->
+<!-- SHARED ATTRIBUTES -->
+<!--*****************************************************************-->
+
+<!--*****************************************************************-->
+<!-- GLOBAL ATTRIBUTES -->
+<!--*****************************************************************-->
+<!ENTITY % global 'id ID #IMPLIED
+ n CDATA #IMPLIED
+ rend CDATA #IMPLIED
+ lang CDATA #IMPLIED' >
+
+<!--*****************************************************************-->
+<!-- POINTER ELEMENT ATTRIBUTES -->
+<!--*****************************************************************-->
+<!ENTITY % a.pointer '
+ type CDATA #IMPLIED
+ resp CDATA #IMPLIED
+ crdate CDATA #IMPLIED
+ targType NMTOKENS #IMPLIED
+ targOrder (Y | N | U) "U"
+ evaluate (all | one | none) #IMPLIED' >
+
+<!ENTITY % extPtr 'CDATA' >
+
+<!ENTITY % a.xPointer ' %a.pointer;
+ doc ENTITY #IMPLIED
+ from %extPtr; "ROOT"
+ to %extPtr; "DITTO"' >
+
+<!--*****************************************************************-->
+<!-- MODEL COMPONENTS -->
+<!--*****************************************************************-->
+<!-- POINTER ELEMENTS -->
+<!ENTITY % m.ptr 'ptr | xptr | ref | xref' >
+
+<!-- FORMATTING ELEMENTS -->
+<!ENTITY % m.format 'hi | lb' >
+
+<!-- PHRASE ELEMENTS -->
+
+<!ENTITY % m.phrase '%m.ptr; | %m.format;' >
+<!ENTITY % m.phrasenote '%m.phrase; | note' >
+
+
+<!--*****************************************************************-->
+<!-- SPECIALIZED CONTENT MODEL COMPONENTS -->
+<!--*****************************************************************-->
+<!-- USED ONLY FOR COPY INFORMATION -->
+<!ENTITY % m.copyinfo 'binding | leafsize | note | numberleaves | numberobj | papertype | objorder' >
+<!-- USED IN BOTH COPY AND OBJECT INFORMATION -->
+<!ENTITY % m.copyobjinfo 'etchednumbers | framelines | inkcolor | medium | pennednumbers | objsize | printdate | printingstyle | stabholes | watermark' >
+<!ENTITY % m.vallocnote 'value | location | note' >
+
+
+<!--*****************************************************************-->
+<!-- SHARED CONTENT DECLARATIONS -->
+<!--*****************************************************************-->
+
+<!ENTITY % lg '(l | catchword | note)*'>
+
+<!--*****************************************************************************-->
+
+
+<!ELEMENT bod            (revisiondesc?, (objdesc | bodid | funder | sponsor | userestrict | principal | note)*, dobj)
+>
+<!ATTLIST bod %global;
+					productiontype (film_scan | digital_capture) #REQUIRED >
+
+<!ELEMENT revisiondesc   (changestmt+ )
+>
+<!ATTLIST revisiondesc 
+ %global; >
+
+<!ELEMENT changestmt     (date | respStmt | change)*
+>
+<!ATTLIST changestmt 
+ %global; >
+
+<!ELEMENT change         (#PCDATA | %m.phrase;)*
+>
+<!ATTLIST change
+ %global; >
+
+<!ELEMENT respstmt       (#PCDATA | %m.phrase; | resp | name)*
+>
+<!ATTLIST respstmt %global; >
+
+<!ELEMENT bodid          (#PCDATA)
+>
+<!ATTLIST bodid
+ systemid CDATA #IMPLIED
+ authority CDATA #IMPLIED
+ type CDATA #IMPLIED
+ encodinganalog CDATA #IMPLIED >
+<!--
+identifier for system or database in which the id is 
+ unique
+authority or agent responsible for assigning the id 
+the type of identifier
+-->
+
+
+<!ELEMENT userestrict    (#PCDATA | %m.phrasenote; | userestrict)*
+>
+<!ATTLIST userestrict %global; >
+
+<!ELEMENT note           (#PCDATA | %m.phrase;)*
+>
+<!ATTLIST note %global; >
+
+<!ELEMENT sponsor        (#PCDATA | %m.phrase;)*
+>
+<!ATTLIST sponsor %global; >
+
+<!ELEMENT funder         (#PCDATA | %m.phrase;)*
+>
+<!ATTLIST funder %global; >
+
+<!ELEMENT principal      (#PCDATA | %m.phrase; | resp | name)*
+>
+<!ATTLIST principal %global; >
+
+<!ELEMENT resp           (#PCDATA | %m.phrase;)*
+>
+<!ATTLIST resp %global; >
+
+<!--*****************************************************************-->
+<!-- OBJECT DESCRIPTION -->
+<!--*****************************************************************-->
+
+<!ELEMENT objdesc        (objdescid, (objinfo | provenance | repository)*)
+>
+<!ATTLIST objdesc %global; >
+
+<!ELEMENT objdescid      (objtitle | compdate
+ | origination | imprint | note)* 
+>
+<!ATTLIST objdescid %global; >
+
+<!ELEMENT objtitle       (#PCDATA | %m.phrase; | title | objid)* 
+>
+<!ATTLIST objtitle %global; >
+
+<!ELEMENT objid          (objnumber | objcode)+ 
+>
+<!ATTLIST objid %global; >
+
+<!ELEMENT objnumber      (#PCDATA | %m.phrase;)* 
+>
+<!ATTLIST objnumber %global;
+ code CDATA #REQUIRED >
+
+<!ELEMENT objcode        (#PCDATA | %m.phrase;)* 
+>
+<!ATTLIST objcode %global;
+ code CDATA #REQUIRED >
+
+<!ELEMENT origination    (#PCDATA | %m.phrase; | role | note)* 
+>
+<!ATTLIST origination %global; >
+
+<!ELEMENT role           (#PCDATA | %m.phrase;)* 
+>
+<!ATTLIST role %global; >
+
+<!ELEMENT compdate       (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST compdate %global; >
+
+<!ELEMENT repository     (#PCDATA | %m.phrase; | institution | collection | note | userestrict | department | addressline | repositoryid)* 
+> 
+<!ATTLIST repository %global; >
+
+<!ELEMENT department     (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST department %global; >
+
+<!ELEMENT institution    (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST institution %global; >
+
+<!ELEMENT collection     (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST collection %global; >
+
+<!ELEMENT addressline    (#PCDATA | %m.phrase;)* 
+>
+<!ATTLIST addressline %global;
+ label CDATA #IMPLIED >
+
+<!ELEMENT repositoryid   (#PCDATA | %m.phrase;)* 
+>
+<!ATTLIST repositoryid %global;
+ label CDATA #IMPLIED >
+
+<!ELEMENT objinfo        (%m.copyinfo; | %m.copyobjinfo;)* 
+>
+<!ATTLIST objinfo %global; >
+
+<!ELEMENT printdate      (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST printdate %global; >
+
+<!ELEMENT objsize        (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST objsize %global; >
+
+<!ELEMENT medium         (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST medium %global; >
+
+<!ELEMENT printingstyle  (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST printingstyle %global; >
+
+<!ELEMENT inkcolor       (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST inkcolor %global; >
+
+<!ELEMENT watermark      (#PCDATA | %m.phrase; | %m.vallocnote;)* 
+>
+<!ATTLIST watermark %global; >
+
+<!ELEMENT value          (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST value %global; >
+
+<!ELEMENT location       (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST location %global; >
+
+<!ELEMENT etchednumbers  (#PCDATA | %m.phrase; | %m.vallocnote;)* 
+>
+<!ATTLIST etchednumbers %global; >
+
+<!ELEMENT pennednumbers  (#PCDATA | %m.phrase; | %m.vallocnote;)* 
+>
+<!ATTLIST pennednumbers %global; >
+
+<!ELEMENT framelines     (#PCDATA | %m.phrase; | value | note)* 
+>
+<!ATTLIST framelines %global; >
+
+<!ELEMENT stabholes      (#PCDATA | %m.phrase; | %m.vallocnote; | number)* 
+>
+<!ATTLIST stabholes %global; >
+
+<!ELEMENT number         (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST number %global; >
+
+<!ELEMENT numberleaves   (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST numberleaves %global; >
+
+<!ELEMENT numberobj      (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST numberobj %global; >
+
+<!ELEMENT objorder       (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST objorder %global; >
+
+<!ELEMENT leafsize       (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST leafsize %global; >
+
+<!ELEMENT papertype      (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST papertype %global; >
+
+<!ELEMENT binding        (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST binding %global; >
+
+<!ELEMENT provenance     (#PCDATA | %m.phrase; | name | date | dealer | price | note)* 
+>
+<!ATTLIST provenance %global; >
+
+<!ELEMENT dealer         (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST dealer %global; >
+
+<!ELEMENT price          (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST price %global; >
+
+<!ELEMENT dobj           
+ ((filmstock, generation, originst, shootdate, filmtype, sourcedimen, scandate, scantech, itemtype, hardware, 
+   software, fileinfo, scanmode, orient, colorcorr, scanset, scaleinfo, aspect, note?) 
+  | (originst, shootdate, capturetech, hardware, colorcorr, sourcedimen,  fileinfo, scaleinfo, note?))
+>
+
+<!-- sourceid is the unique name of the plate source
+ copyid is the unique name of the plates in which the plate resides
+-->
+<!ATTLIST dobj %global;
+ sourceid CDATA #IMPLIED
+ copyid CDATA #IMPLIED >
+
+
+<!ELEMENT filmstock      (#PCDATA) 
+>
+<!ATTLIST filmstock %global; >
+
+<!ELEMENT generation     (#PCDATA) 
+>
+<!ATTLIST generation %global; >
+
+<!ELEMENT originst       (#PCDATA) 
+>
+<!ATTLIST originst %global; >
+
+<!ELEMENT shootdate      (#PCDATA) 
+>
+<!ATTLIST shootdate %global; >
+
+<!ELEMENT filmtype       (#PCDATA) 
+>
+<!ATTLIST filmtype %global; >
+
+<!ELEMENT sourcedimen    (width, height) 
+>
+<!ATTLIST sourcedimen %global; >
+
+<!ELEMENT scandate       (#PCDATA) 
+>
+<!ATTLIST scandate %global; >
+
+<!ELEMENT scantech       (#PCDATA) 
+>
+<!ATTLIST scantech %global; >
+
+<!ELEMENT capturetech       (#PCDATA) 
+>
+<!ATTLIST capturetech %global; >
+
+<!ELEMENT itemtype       (#PCDATA) 
+>
+<!ATTLIST itemtype %global; >
+
+<!ELEMENT hardware       (#PCDATA) 
+>
+<!ATTLIST hardware %global; >
+
+<!ELEMENT software       (#PCDATA) 
+>
+<!ATTLIST software %global; >
+
+<!ELEMENT fileinfo       (filename, filesize, fileformat, note?) 
+>
+<!ATTLIST fileinfo %global; >
+
+<!ELEMENT filename       (#PCDATA | note)* 
+>
+<!ATTLIST filename %global; >
+
+<!ELEMENT filesize       (#PCDATA | note)* 
+>
+<!ATTLIST filesize %global; >
+
+<!ELEMENT fileformat     (#PCDATA | note)* 
+>
+<!ATTLIST fileformat %global; >
+
+<!ELEMENT scanmode       (#PCDATA) 
+>
+<!ATTLIST scanmode %global; >
+
+<!ELEMENT aspect         (#PCDATA) 
+>
+<!ATTLIST aspect %global; >
+
+<!ELEMENT orient         (#PCDATA) 
+>
+<!ATTLIST orient %global; >
+
+<!ELEMENT colorcorr      (#PCDATA) 
+>
+<!ATTLIST colorcorr %global; >
+
+<!ELEMENT scanset        (#PCDATA) 
+>
+<!ATTLIST scanset %global; >
+
+<!ELEMENT scaleinfo      (indimen, (((pitch | scaling), outdimen, scanres, finalres?) |
+(inres, inpixel, outdimen, finalres, outpixel)))
+>
+
+<!ATTLIST scaleinfo %global; >
+
+<!ELEMENT indimen        (width, height) 
+>
+<!ATTLIST indimen %global; >
+
+<!ELEMENT outdimen       (width, height, scaling?) 
+>
+<!ATTLIST outdimen %global; >
+
+<!ELEMENT pitch          (#PCDATA) 
+>
+<!ATTLIST pitch %global; >
+
+<!ELEMENT scaling        (#PCDATA) 
+>
+<!ATTLIST scaling %global; >
+
+<!ELEMENT inres        (#PCDATA) 
+>
+<!ATTLIST inres %global; >
+
+<!ELEMENT inpixel        (#PCDATA) 
+>
+<!ATTLIST inpixel %global; >
+
+<!ELEMENT outpixel        (#PCDATA) 
+>
+<!ATTLIST outpixel %global; >
+
+
+<!ELEMENT scanres        (#PCDATA) 
+>
+<!ATTLIST scanres %global; >
+
+<!ELEMENT finalres       (#PCDATA) 
+>
+<!ATTLIST finalres %global; >
+
+<!--Low level elements -->
+
+<!ELEMENT height         (#PCDATA) 
+>
+<!ATTLIST height %global; >
+
+<!ELEMENT width          (#PCDATA) 
+>
+<!ATTLIST width %global; >
+
+<!--******************************************************-->
+<!--WIDELY USED ELEMENTS-->
+<!--******************************************************-->
+<!ELEMENT lb             EMPTY 
+> 
+<!ATTLIST lb %global; >
+
+<!ELEMENT name           (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST name %global; >
+
+<!ELEMENT author         (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST author %global; >
+
+<!ELEMENT date           (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST date %global; >
+
+<!ELEMENT title          (#PCDATA | %m.phrase; | quote | title)* 
+>
+<!ATTLIST title %global; >
+
+<!ELEMENT imprint        (#PCDATA | %m.phrase; | note | publisher | pubplace | date)* 
+>
+<!ATTLIST imprint %global; >
+
+<!ELEMENT publisher      (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST publisher %global; >
+
+<!ELEMENT pubplace       (#PCDATA | %m.phrasenote;)* 
+>
+<!ATTLIST pubplace %global; >
+
+<!ELEMENT p              (#PCDATA | %m.phrase;)* 
+>
+<!ATTLIST p %global; >
+
+<!ELEMENT lg             (%lg;) 
+>
+<!ATTLIST lg %global;
+ type (prose | verse) #IMPLIED
+ justify (left | center | right) "left"
+ indent CDATA #IMPLIED >
+
+<!ELEMENT l              (#PCDATA | %m.phrase; | foreign | gap | note)*
+> 
+<!ATTLIST l %global;
+ justify (left | center | right) "left" 
+ indent CDATA #IMPLIED >
+
+<!ELEMENT foreign        (#PCDATA | %m.phrase;)* 
+>
+<!ATTLIST foreign %global; >
+
+<!ELEMENT gap            EMPTY 
+>
+<!ATTLIST gap %global;
+ desc CDATA #IMPLIED
+ extent CDATA #IMPLIED >
+
+<!ELEMENT hi             (#PCDATA | %m.phrase;)* 
+>
+<!ATTLIST hi %global; >
+
+<!ELEMENT catchword      (#PCDATA | %m.phrase;)* 
+>
+<!ATTLIST catchword %global; >
+
+<!ELEMENT quote          (#PCDATA | %m.phrase; | lg | p)* 
+>
+<!ATTLIST quote %global; >
+
+<!ELEMENT ptr            EMPTY 
+>
+<!ATTLIST ptr %a.pointer;
+ target IDREFS #IMPLIED >
+
+<!ELEMENT xptr           EMPTY 
+>
+<!ATTLIST xptr %a.xPointer; >
+
+<!ELEMENT ref            (#PCDATA | %m.format;)* 
+>
+<!ATTLIST ref %a.pointer;
+ target IDREFS #IMPLIED >
+
+<!ELEMENT xref           (#PCDATA | %m.format;)* 
+>
+<!ATTLIST xref %a.xPointer; >
+
+
+

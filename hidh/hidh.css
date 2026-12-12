@@ -1,0 +1,75 @@
+div#hidh_article
+{
+	color: #000000;
+	background-color: #f0f4f8;
+	padding: 20px;
+	font-family: "Times New Roman", Times, serif;
+	font-size: 110%;
+}
+
+div#hidh_article h1, div#hidh_article p#intro
+{
+	margin-top: 0px;
+}
+
+div#hidh_article h1, div#hidh_article h2, div#hidh_article h3
+{
+	font-family: "Times New Roman", Times, serif;
+	font-weight: normal;
+}
+
+div#hidh_article h1
+{
+	margin-bottom: 5px;
+}
+
+div#hidh_article p#intro
+{
+	margin-bottom: 20px;
+}
+
+div#hidh_article h2
+{
+	font-size: 160%;
+}
+
+div#hidh_article h3
+{
+	margin-bottom: 0px;
+	font-style: italic;
+	font-weight: bold;
+}
+
+div#hidh_article p, div#hidh_article div#sub_text
+{
+	text-align: justify;
+}
+
+div#hidh_article div#sub_text
+{
+	border-width: 6px;
+	border-style: double;
+	border-color: #000000;
+	border-radius: 4px;
+	float: right;
+	width: 290px;
+	padding: 12px;
+	margin: 0px 0px 20px 20px;
+	font-size: 80%;
+	font-style: italic;
+	line-height: 1.2;
+}
+
+div#hidh_article div#human_image_frame
+{
+	float: right;
+	width: 300px;
+	height: 470px;
+	margin: 0px 0px 10px 20px;
+}
+
+div#hidh_article div#human_image_frame span.caption
+{
+	float: right;
+	font-size: 70%;
+}

@@ -1,0 +1,95 @@
+<!--                     IATH Hebrew Character Entity Set                       -->
+<!--Derived from Dynaweb teihebrew.net file 2004-08-15  -->
+<!-- Typical invocation:                                                        -->
+<!-- <!ENTITY % teihebrew SYSTEM                                                -->
+<!-- "teihebrew.ent">                                                           -->
+<!-- %teihebrew                                                                 -->
+
+
+
+<!ENTITY etnahta        "&#1425;" ><!--= HEBREW ACCENT ETNAHTA -->
+<!ENTITY segol          "&#1426;" ><!--= HEBREW ACCENT SEGOL -->
+<!ENTITY shalshelet     "&#1427;" ><!--= HEBREW ACCENT SHALSHELET -->
+<!ENTITY zaqefqatan     "&#1428;" ><!--= HEBREW ACCENT ZAQEF QATAN -->
+<!ENTITY zaqefgadol     "&#1429;" ><!--= HEBREW ACCENT ZAQEF GADOL -->
+<!ENTITY tipeha         "&#1430;" ><!--= HEBREW ACCENT TIPEHA -->
+<!ENTITY revia          "&#1431;" ><!--= HEBREW ACCENT REVIA -->
+<!ENTITY zarqa          "&#1432;" ><!--= HEBREW ACCENT ZARQA -->
+<!ENTITY pashta         "&#1433;" ><!--= HEBREW ACCENT PASHTA -->
+<!ENTITY yetiv          "&#1434;" ><!--= HEBREW ACCENT YETIV -->
+<!ENTITY tevir          "&#1435;" ><!--= HEBREW ACCENT TEVIR -->
+<!ENTITY geresh         "&#1436;" ><!--= HEBREW ACCENT GERESH -->
+<!ENTITY gereshmuqdam   "&#1437;" ><!--= HEBREW ACCENT GERESH MUQDAM -->
+<!ENTITY gershayim      "&#1438;" ><!--= HEBREW ACCENT GERSHAYIM -->
+<!ENTITY qarneypara     "&#1439;" ><!--= HEBREW ACCENT QARNEY PARA -->
+<!ENTITY telishagedola  "&#1440;" ><!--= HEBREW ACCENT TELISHA GEDOLA  -->
+<!ENTITY pazer          "&#1441;" ><!--= HEBREW ACCENT PAZER -->
+<!ENTITY munah          "&#1443;" ><!--= HEBREW ACCENT MUNAH -->
+<!ENTITY mahapakh       "&#1444;" ><!--= HEBREW ACCENT MAHAPAKH -->
+<!ENTITY merkha         "&#1445;" ><!--= HEBREW ACCENT MERKHA -->
+<!ENTITY merkhakefula   "&#1446;" ><!--= HEBREW ACCENT MERKHA KEFULA -->
+<!ENTITY darga          "&#1447;" ><!--= HEBREW ACCENT DARGA -->
+<!ENTITY qadma          "&#1448;" ><!--= HEBREW ACCENT QADMA -->
+<!ENTITY telishaqetana  "&#1449;" ><!--= HEBREW ACCENT TELISHA QETANA  -->
+<!ENTITY yerahbenyomo   "&#1450;" ><!--= HEBREW ACCENT YERAH BEN YOMO  -->
+<!ENTITY ole            "&#1451;" ><!--= HEBREW ACCENT OLE -->
+<!ENTITY iluy           "&#1452;" ><!--= HEBREW ACCENT ILUY -->
+<!ENTITY dehi           "&#1453;" ><!--= HEBREW ACCENT DEHI -->
+<!ENTITY zinor          "&#1454;" ><!--= HEBREW ACCENT ZINOR -->
+<!ENTITY markmasora     "&#1455;" ><!--= HEBREW MARK MASORA CIRCLE -->
+<!ENTITY sheva          "&#1456;" ><!--= HEBREW POINT SHEVA -->
+<!ENTITY hatafsegol     "&#1457;" ><!--= HEBREW POINT HATAF SEGOL -->
+<!ENTITY hatafpatah     "&#1458;" ><!--= HEBREW POINT HATAF PATAH -->
+<!ENTITY hatafqamats    "&#1459;" ><!--= HEBREW POINT HATAF QAMATS -->
+<!ENTITY hiriq          "&#1460;" ><!--= HEBREW POINT HIRIQ -->
+<!ENTITY tsere          "&#1461;" ><!--= HEBREW POINT TSERE -->
+<!ENTITY segol          "&#1462;" ><!--= HEBREW POINT SEGOL -->
+<!ENTITY patah          "&#1463;" ><!--= HEBREW POINT PATAH -->
+<!ENTITY qamats         "&#1464;" ><!--= HEBREW POINT QAMATS -->
+<!ENTITY holam          "&#1465;" ><!--= HEBREW POINT HOLAM -->
+<!ENTITY qubuts         "&#1467;" ><!--= HEBREW POINT QUBUTS -->
+<!ENTITY dagesh         "&#1468;" ><!--= HEBREW POINT DAGESH OR MAPIQ  -->
+<!ENTITY meteg          "&#1469;" ><!--= HEBREW POINT METEG -->
+<!ENTITY maqaf          "&#1470;" ><!--= HEBREW PUNCTUATION MAQAF -->
+<!ENTITY rafe           "&#1471;" ><!--= HEBREW POINT RAFE -->
+<!ENTITY paseq          "&#1472;" ><!--= HEBREW PUNCTUATION PASEQ -->
+<!ENTITY shindot        "&#1473;" ><!--= HEBREW POINT SHIN DOT -->
+<!ENTITY sin            "&#1474;" ><!--= HEBREW POINT SIN DOT -->
+<!ENTITY sofpasuq       "&#1475;" ><!--= HEBREW PUNCTUATION SOF PASUQ  -->
+<!ENTITY upperdot       "&#1476;" ><!--= HEBREW MARK UPPER DOT -->
+<!ENTITY alef           "&#1488;" ><!--= HEBREW LETTER ALEF -->
+<!ENTITY bet            "&#1489;" ><!--= HEBREW LETTER BET -->
+<!ENTITY gimel          "&#1490;" ><!--= HEBREW LETTER GIMEL -->
+<!ENTITY dalet          "&#1491;" ><!--= HEBREW LETTER DALET -->
+<!ENTITY he	            "&#1492;" ><!--= HEBREW LETTER HE -->
+<!ENTITY vav            "&#1493;" ><!--= HEBREW LETTER VAV -->
+<!ENTITY zayin          "&#1494;" ><!--= HEBREW LETTER ZAYIN -->
+<!ENTITY het            "&#1495;" ><!--= HEBREW LETTER HET -->
+<!ENTITY tet            "&#1496;" ><!--= HEBREW LETTER TET -->
+<!ENTITY yod            "&#1497;" ><!--= HEBREW LETTER YOD -->
+<!ENTITY finalkaf       "&#1498;" ><!--= HEBREW LETTER FINAL KAF -->
+<!ENTITY kaf            "&#1499;" ><!--= HEBREW LETTER KAF -->
+<!ENTITY lamed          "&#1500;" ><!--= HEBREW LETTER LAMED -->
+<!ENTITY finalmem       "&#1501;" ><!--= HEBREW LETTER FINAL MEM -->
+<!ENTITY mem            "&#1502;" ><!--= HEBREW LETTER MEM -->
+<!ENTITY finalnun       "&#1503;" ><!--= HEBREW LETTER FINAL NUN -->
+<!ENTITY nun            "&#1504;" ><!--= HEBREW LETTER NUN -->
+<!ENTITY samekh         "&#1505;" ><!--= HEBREW LETTER SAMEKH -->
+<!ENTITY ayin           "&#1506;" ><!--= HEBREW LETTER AYIN -->
+<!ENTITY finalpe        "&#1507;" ><!--= HEBREW LETTER FINAL PE -->
+<!ENTITY pe	            "&#1508;" ><!--= HEBREW LETTER PE -->
+<!ENTITY finaltsadi     "&#1509;" ><!--= HEBREW LETTER FINAL TSADI -->
+<!ENTITY tsadi          "&#1510;" ><!--= HEBREW LETTER TSADI -->
+<!ENTITY qof            "&#1511;" ><!--= HEBREW LETTER QOF -->
+<!ENTITY resh           "&#1512;" ><!--= HEBREW LETTER RESH -->
+<!ENTITY shin           "&#1513;" ><!--= HEBREW LETTER SHIN -->
+<!ENTITY tav            "&#1514;" ><!--= HEBREW LETTER TAV -->
+<!ENTITY doublevav      "&#1520;" ><!--= YIDDISH LIGATURE DOUBLE VAV -->
+<!ENTITY vavyod         "&#1521;" ><!--= YIDDISH LIGATURE VAV YOD -->
+<!ENTITY doubleyod      "&#1522;" ><!--= YIDDISH LIGATURE DOUBLE YOD -->
+<!ENTITY geresh         "&#1523;" ><!--= HEBREW PUNCTUATION GERESH -->
+<!ENTITY gershayim      "&#1524;" ><!--= HEBREW PUNCTUATION GERSHAYIM  -->
+
+
+
+

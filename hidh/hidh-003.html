@@ -1,0 +1,598 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+	<head>
+		<title>The Institute for Advanced Technology in the Humanities</title>
+
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="keywords" content="humanities computing, digital humanities, humanities institute, cultural humanities, humanities research, digital research, technology, 3D modeling, IATH, UVa humanities, virginia, computer science, university of virginia">
+<meta name="description" content="IATH is a research unit of the University of Virginia, founded to explore and develop information technology as a tool for scholarly humanities research. IATH research projects, essays, and documentation are the products of a unique collaboration between humanities and computer science research faculty, computer professionals, student assistants and project managers, and library faculty and staff.">
+<meta property="og:title" content="The Institute for Advanced Technology in the Humanities">
+<meta property="og:image" content="../media/images/universal/iathicon.jpg">
+<meta property="og:description" content="IATH is a research unit of the University of Virginia, founded to explore and develop information technology as a tool for scholarly humanities research. IATH research projects, essays, and documentation are the products of a unique collaboration between humanities and computer science research faculty, computer professionals, student assistants and project managers, and library faculty and staff.">
+
+<script src="//use.typekit.net/tgy5tlj.js"></script>
+<script>try{Typekit.load();}catch(e){}</script>
+
+<link rel="stylesheet" href="../iath.css" type="text/css">
+
+		<link rel="stylesheet" href="hidh.css" type="text/css" />
+	</head>
+	<body>
+		<div id="page_container">
+
+			<div id="page_header">
+
+    <div id="top_bar">
+        <div id="library_logo">
+            <a href="https://www.library.virginia.edu/">
+            <svg role="img" id="library_logo_primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 327.42 73.89" height="43">
+            <title>University of Virginia Library</title>
+            <g>
+              <rect id="sepline" x="168.33" width="0.63" height="73.89" fill="#FFFFFF"></rect>
+              <g id="rotunda" fill="#E57200">
+                <rect x="21.82" y="34.73" width="2.72" height="12.96"></rect>
+                <rect x="7.12" y="34.73" width="2.64" height="12.96"></rect>
+                <rect x="10.67" y="34.73" width="2.81" height="12.96"></rect>
+                <rect x="14.38" y="34.73" width="2.81" height="12.96"></rect>
+                <rect x="18.1" y="34.73" width="2.81" height="12.96"></rect>
+                <polygon points="23.37 33.82 8.23 33.82 16 29.04 23.37 33.82"></polygon>
+                <polygon points="0 28.99 0 33.82 6.49 33.82 14.34 28.99 0 28.99"></polygon>
+                <polygon points="17.61 28.99 31.57 28.99 31.57 33.82 25.05 33.82 17.61 28.99"></polygon>
+                <path d="M29.58,28.07H2a15.73,15.73,0,0,1,27.58,0"></path>
+                <path d="M2.13,44l-.24.73.62-.45.62.45L2.89,44l.62-.45H2.74l-.23-.72-.24.72H1.51ZM0,39.88l.62.45-.24.72L1,40.6l.62.45-.24-.72L2,39.88H1.24L1,39.15l-.24.73ZM6.22,47.7H5.38L5.15,47l.61-.44H5l-.24-.73-.23.73H3.77l.61.44-.23.73H0V37.06l.58-.42.62.45L1,36.36l.62-.45H.82l-.24-.72-.1.33-.15.39H0V34.73H6.22Zm-.84,0H4.15l.61-.45ZM0,37v-.75l.19.13-.14.4Z" style="fill-rule: evenodd"></path>
+                <rect y="48.61" width="6.21" height="3.44"></rect>
+                <rect x="25.45" y="48.61" width="6.13" height="3.44"></rect>
+                <path d="M20.05,51l.62-.45H19.9l-.23-.72-.24.72h-.76l.62.45-.24.73.62-.45.61.45Zm-4.62.48-.17.53H7.12V48.61h1L8,49.15H7.19l.62.45-.24.72.62-.45.61.45-.23-.72.62-.45H8.42l-.17-.54H23.37l-.17.54h-.77l.62.45-.23.72.61-.45.62.45-.24-.72.62-.45h-.76l-.18-.54h1.05v3.44H16.37l-.17-.53.61-.45h-.76l-.24-.72-.23.72h-.76Zm-4-.48-.24.73.62-.45.62.45L12.22,51l.62-.45h-.76l-.24-.72-.23.72h-.77Zm4.71,1h-.7l.34-.25Z" style="fill-rule: evenodd"></path>
+                <path d="M29.49,44l.62-.45h-.76l-.24-.72-.23.72h-.77l.62.45-.24.73.62-.45.62.45Zm-2,3.69L27.24,47l.61-.44h-.76l-.23-.73-.24.73h-.76l.61.44-.23.72.62-.44.61.44Zm4.1,0H25.45v-13h6.12v1.18h-.3L31,35.19l-.24.72H30l.62.45-.24.73.62-.45.53.39v2.85h-.71l-.24-.73-.24.73h-.76l.62.45-.24.72.62-.44.62.44L31,40.33l.57-.42Zm0-11.44v.59l-.15-.48Z" style="fill-rule: evenodd"></path>
+              </g>
+              <g id="uvaletters" fill="#FFFFFF">
+                <path d="M44.09,37.49A6.85,6.85,0,0,0,48.89,36,6.64,6.64,0,0,0,51,31c.08-1,.13-5.47.13-5.82s0-4,0-4.25a1,1,0,0,1,1.1-1h1c.12,0,.15-.1.15-.26v-.56c0-.07,0-.18-.26-.18s-1,.08-2.81.08-2.89-.08-3.14-.08-.18.05-.18.18v.62c0,.12,0,.2.18.2h1.12a1.13,1.13,0,0,1,1.15,1.12c.08.64.13,2.13.13,4.07v5.47a6.35,6.35,0,0,1-1.33,4.5,5.44,5.44,0,0,1-3.83,1.41,4.78,4.78,0,0,1-4.07-1.85,6.12,6.12,0,0,1-.82-3.24c0-.82-.12-4.07-.12-5.42V24.3c0-1.3,0-3.09.05-3.32a1.15,1.15,0,0,1,1.22-1.05h1.28c.18,0,.21-.05.21-.18v-.66c0-.11,0-.16-.23-.16s-1.51.08-3.51.08-3.24-.08-3.5-.08-.23.05-.23.21v.56c0,.18,0,.23.18.23h1.2c.8,0,1,.41,1,1.3v6.09a27.16,27.16,0,0,0,.41,6.21,4.67,4.67,0,0,0,3,3.43,9.66,9.66,0,0,0,3.45.53" style="fill-rule: evenodd"></path>
+                <path d="M65.08,28.68c0-1.14-.06-2.89.08-4.17,0-.39.19-.58.89-.58h.28c.11,0,.16-.09.16-.2v-.58c0-.17,0-.22-.19-.22s-1.17.08-1.75.08c-.89,0-2.09-.08-2.28-.08s-.19.05-.19.14v.66c0,.14.05.2.19.2h.47a1.07,1.07,0,0,1,1,.5A13.52,13.52,0,0,1,64,27c.06.89.09,1.75.09,3.33v1.84H64c-.33-.37-2.91-3.62-3.41-4.2s-3.78-4.72-3.86-4.83S56.41,23,56,23s-.92.05-1.36.05-.75,0-1.11-.05-.67,0-.72,0a.16.16,0,0,0-.17.17v.66a.15.15,0,0,0,.17.17h.25a1.38,1.38,0,0,1,1.47,1.47v2.92c0,3.14-.06,5.11-.08,5.44a.85.85,0,0,1-.81.83H53c-.08,0-.11,0-.11.09v.72c0,.14,0,.19.08.19.23,0,1.48-.08,1.86-.08.81,0,1.92.08,2.12.08s.13-.05.13-.16v-.67c0-.11,0-.17-.13-.17h-.59c-.28,0-.58-.3-.66-.94-.06-.25-.17-3-.17-4.69V25.15h.05c.45.5,2.7,3.5,3.37,4.28l2.77,3.3c1.14,1.36,2.09,2.5,2.28,2.7a1.27,1.27,0,0,0,.64.27c.33,0,.42-.27.42-.52Z" style="fill-rule: evenodd"></path>
+                <path d="M71.67,28.4c0-.19,0-3.5,0-3.78,0-.58.28-.69,1-.69h.47c.14,0,.17-.09.17-.2v-.66c0-.09-.06-.14-.17-.14s-1.64.08-2.45.08c-1.3,0-3-.08-3.19-.08s-.17.05-.17.16v.64c0,.11,0,.2.17.2h.5c1.17,0,1.42.28,1.42.58s0,3.17,0,3.61v1.22c0,.95,0,4.48,0,4.73-.06.5-.5.52-1.2.52h-.61a.17.17,0,0,0-.17.17v.61c0,.14.06.22.17.22s1.78-.08,2.72-.08c1.25,0,2.7.08,2.92.08s.17-.08.17-.19v-.67c0-.08,0-.14-.17-.14h-.42c-.8,0-1.14-.39-1.19-1,0-.42,0-3.61,0-3.78Z" style="fill-rule: evenodd"></path>
+                <path d="M99.83,29.18c0,1.69,0,3.33,0,4.69,0,.61-.33.72-1,.72h-.33c-.11,0-.17.06-.17.14v.64c0,.14.06.22.17.22s1.61-.08,2.3-.08c.92,0,2.42.08,2.61.08s.23-.05.23-.19v-.67c0-.08-.06-.14-.17-.14h-.72a.69.69,0,0,1-.78-.69V30.23a3.08,3.08,0,0,1,.72-.05c1.17,0,1.59.61,2.59,2.33a17.72,17.72,0,0,0,2,3.06c.48,0,1.14-.06,1.78-.06l.86,0,.56.05a.17.17,0,0,0,.17-.19v-.56c0-.16,0-.25-.14-.25a1.9,1.9,0,0,1-1.25-.3,8.63,8.63,0,0,1-1.56-1.78C106.52,30.9,106,30,105.33,29.9v-.06c2.19-.77,3.28-1.88,3.28-3.8a3.06,3.06,0,0,0-1-2A5.51,5.51,0,0,0,104,22.93l-3.11.08c-.5,0-2.22-.08-2.36-.08s-.17.05-.17.14v.66c0,.12,0,.2.12.2h.27c.78,0,1,.3,1.06.86v4.39Zm2.11-4.75c0-.5.42-.61.83-.61a4.64,4.64,0,0,1,2.64.72,2.36,2.36,0,0,1,.92,1.92c0,.72-.47,2.88-3.56,2.88a5.61,5.61,0,0,1-.83-.05Z" style="fill-rule: evenodd"></path>
+                <path d="M115.31,35.84A3.65,3.65,0,0,0,119.17,32a3.4,3.4,0,0,0-.89-2.66,7.58,7.58,0,0,0-3-1.5,5,5,0,0,1-1.94-1.14,2.26,2.26,0,0,1-.45-1.36,1.84,1.84,0,0,1,2-1.7,2.36,2.36,0,0,1,1.84.75,7.22,7.22,0,0,1,1,2c0,.09.08.14.17.12l.5-.12a.14.14,0,0,0,.11-.16c0-.39-.28-2.2-.28-3.11,0-.14,0-.25-.25-.25s-.31,0-.36.08l-.11.19c-.06.14-.2.12-.48-.05a4.25,4.25,0,0,0-2-.36,4,4,0,0,0-2.61.83,3.26,3.26,0,0,0-1.19,2.33,3.72,3.72,0,0,0,1,2.87,8.61,8.61,0,0,0,2.72,1.44c1.47.56,2.56,1.25,2.56,2.83,0,1.2-1.33,1.89-2.22,1.89a2.63,2.63,0,0,1-2.37-1.39,3.5,3.5,0,0,1-.5-1.89c0-.11-.11-.16-.22-.19l-.5-.06c-.11,0-.16.09-.19.2,0,.44-.22,2.66-.31,3.44,0,.14.06.25.23.31s.36,0,.41-.14l.08-.22c.06-.22.23-.2.42-.06a4.77,4.77,0,0,0,3,1" style="fill-rule: evenodd"></path>
+                <path d="M123.87,28.4c0-.19,0-3.5,0-3.78,0-.58.28-.69,1-.69h.47c.14,0,.17-.09.17-.2v-.66c0-.09-.06-.14-.17-.14S123.76,23,123,23c-1.31,0-3-.08-3.2-.08a.14.14,0,0,0-.16.16v.64c0,.11,0,.2.16.2h.5c1.17,0,1.42.28,1.42.58s.06,3.17.06,3.61v1.22c0,.95,0,4.48-.06,4.73-.05.5-.5.52-1.19.52h-.61a.16.16,0,0,0-.17.17v.61c0,.14.05.22.17.22s1.77-.08,2.72-.08c1.25,0,2.69.08,2.91.08s.17-.08.17-.19v-.67c0-.08,0-.14-.17-.14h-.41a1,1,0,0,1-1.2-1c0-.42,0-3.61,0-3.78Z" style="fill-rule: evenodd"></path>
+                <path d="M49.41,44.41c2.54,0,4.07-3.5,4.07-5.43a1.85,1.85,0,0,0-1.88-2c-2.34,0-4,3-4,5.22a2,2,0,0,0,1.81,2.26m-.27-.84a.84.84,0,0,1-.81-.9,6,6,0,0,1,1-2.84c.88-1.43,1.81-2.1,2.55-2.1a.87.87,0,0,1,.88,1c0,1.16-1.81,4.85-3.64,4.85" style="fill-rule: evenodd"></path>
+                <path d="M78.36,44.86c0-.2,0-3.5,0-3.78,0-.58.28-.69,1-.69h.47c.14,0,.16-.09.16-.2v-.66c0-.09,0-.14-.16-.14s-1.64.08-2.45.08c-1.3,0-3-.08-3.19-.08s-.17,0-.17.16v.64c0,.11,0,.2.17.2h.5c1.17,0,1.42.27,1.42.58s0,3.17,0,3.61V45.8c0,1,0,4.47,0,4.72-.06.5-.5.53-1.2.53h-.61a.17.17,0,0,0-.17.17v.61c0,.14.06.22.17.22S76.14,52,77.08,52c1.25,0,2.7.08,2.92.08s.17-.08.17-.19v-.67c0-.08,0-.14-.17-.14h-.42a1,1,0,0,1-1.19-1c0-.41,0-3.61,0-3.77Z" style="fill-rule: evenodd"></path>
+                <path d="M82.4,45.64c0,1.69,0,3.33,0,4.69,0,.61-.33.72-1,.72H81c-.11,0-.17.06-.17.14v.64c0,.14.06.22.17.22s1.61-.08,2.3-.08c.92,0,2.42.08,2.61.08s.23,0,.23-.19v-.67c0-.08-.06-.14-.17-.14h-.72a.69.69,0,0,1-.78-.69V46.69a3.08,3.08,0,0,1,.72,0c1.17,0,1.58.61,2.58,2.33a18,18,0,0,0,2,3.05C90.29,52,91,52,91.59,52l.86,0,.56,0a.17.17,0,0,0,.17-.19V51.3c0-.16,0-.25-.14-.25a2,2,0,0,1-1.25-.3A8.63,8.63,0,0,1,90.23,49c-1.14-1.61-1.69-2.47-2.33-2.61V46.3c2.19-.77,3.28-1.89,3.28-3.8a3,3,0,0,0-1-2,5.51,5.51,0,0,0-3.61-1.08l-3.11.08c-.5,0-2.22-.08-2.36-.08s-.16,0-.16.14v.66c0,.11,0,.2.11.2h.27c.78,0,1,.3,1.06.86v4.39Zm2.27-4.75c0-.5.42-.61.83-.61a4.64,4.64,0,0,1,2.64.72,2.36,2.36,0,0,1,.92,1.91c0,.73-.47,2.89-3.56,2.89a5.61,5.61,0,0,1-.83,0Z" style="fill-rule: evenodd"></path>
+                <path d="M103.58,48.19c0-.47.52-.58.8-.58h.47a.16.16,0,0,0,.14-.17v-.67c0-.08,0-.13-.16-.13s-1.37,0-2.39,0c-1.5,0-2.86,0-3,0s-.14,0-.14.13v.67c0,.08,0,.14.14.14h.67c.72,0,1.36.19,1.36.83v1a1.32,1.32,0,0,1-.42,1.2,3.93,3.93,0,0,1-2.3.61A4,4,0,0,1,96.05,50a6.77,6.77,0,0,1-1.69-4.86A5.86,5.86,0,0,1,95.8,41.5a4,4,0,0,1,3-1.42,3.66,3.66,0,0,1,2.81,1.33,7,7,0,0,1,1.33,2c.08.22.14.25.22.22l.53-.17c.08,0,.11-.08.11-.22,0-.5-.42-3.08-.42-3.22s0-.31-.3-.31a.34.34,0,0,0-.36.2l-.14.25c-.06.08-.17.08-.39-.11A6.05,6.05,0,0,0,99,39.14a7.5,7.5,0,0,0-5,1.69,6.09,6.09,0,0,0-2,4.56,6.76,6.76,0,0,0,1.66,4.88,7.14,7.14,0,0,0,5,2,10.42,10.42,0,0,0,4.75-1.11c.2-.08.31-.17.31-.3s-.08-.31-.08-.56Z" style="fill-rule: evenodd"></path>
+                <path d="M108.67,44.86c0-.2,0-3.5,0-3.78,0-.58.27-.69,1-.69h.48c.13,0,.16-.09.16-.2v-.66c0-.09,0-.14-.16-.14s-1.64.08-2.45.08c-1.3,0-3-.08-3.19-.08s-.17,0-.17.16v.64c0,.11,0,.2.17.2h.5c1.16,0,1.42.27,1.42.58s0,3.17,0,3.61V45.8c0,1,0,4.47,0,4.72-.06.5-.5.53-1.2.53h-.61a.17.17,0,0,0-.17.17v.61c0,.14.06.22.17.22s1.78-.08,2.72-.08c1.25,0,2.7.08,2.92.08s.16-.08.16-.19v-.67c0-.08,0-.14-.16-.14h-.42a1,1,0,0,1-1.19-1c0-.41,0-3.61,0-3.77Z" style="fill-rule: evenodd"></path>
+                <path d="M123.68,45.14c0-1.14-.06-2.89.08-4.17.06-.39.2-.58.89-.58h.28a.18.18,0,0,0,.17-.2v-.58c0-.17-.06-.22-.2-.22s-1.16.08-1.75.08c-.89,0-2.08-.08-2.27-.08s-.2,0-.2.14v.66c0,.14.06.2.2.2h.47a1,1,0,0,1,1,.5,13.43,13.43,0,0,1,.23,2.61c.05.89.08,1.75.08,3.33v1.83h-.11c-.33-.36-2.92-3.61-3.42-4.19s-3.77-4.72-3.86-4.83-.28-.23-.66-.23-.92.06-1.37.06-.75,0-1.11-.06l-.72,0a.16.16,0,0,0-.17.16v.67a.15.15,0,0,0,.17.17h.25a1.38,1.38,0,0,1,1.47,1.47v2.92c0,3.13-.05,5.11-.08,5.44a.85.85,0,0,1-.8.83h-.64c-.09,0-.12,0-.12.09v.72c0,.14,0,.19.09.19.22,0,1.47-.08,1.86-.08.8,0,1.92.08,2.11.08s.14,0,.14-.16v-.67c0-.11,0-.17-.14-.17H115c-.28,0-.59-.3-.67-.94-.06-.25-.17-3-.17-4.7v-3.8h.06c.44.5,2.69,3.5,3.36,4.28.31.36,1.5,1.77,2.78,3.3,1.14,1.36,2.08,2.5,2.28,2.7a1.23,1.23,0,0,0,.63.27c.34,0,.42-.27.42-.52Z" style="fill-rule: evenodd"></path>
+                <path d="M55.44,37.87H53.88c-.09,0-.13-.08-.1-.21l.07-.29c0-.13.16-.41.3-.41h1.53a10.68,10.68,0,0,1,2-3.78A3.61,3.61,0,0,1,60.25,32c1,0,1.59.61,1.59,1a.73.73,0,0,1-.71.81.69.69,0,0,1-.77-.7c0-.18-.19-.51-.72-.51-1.64,0-2,2.32-2.57,4.29,0,0,2.44.07,4.44.07S64.8,36.9,65,36.9s.26.08.26.18v.59c0,.12,0,.23-.2.23H63.86c-.72,0-1.07.23-1.07.66a4,4,0,0,0,.1.87c.15.92,1.1,4,1.56,5.39.3,1,1.79,5.37,2.37,6.93.59-1.2,2.59-6.47,2.79-7s1.23-3.63,1.61-4.76a5.39,5.39,0,0,0,.36-1.46c0-.3-.18-.58-.82-.58H70.1c-.11,0-.13-.08-.13-.23v-.59c0-.13,0-.18.15-.18s1.41.08,3,.08c1.86,0,2.5-.08,2.73-.08s.18.05.18.18v.64c0,.1,0,.18-.18.18h-.69a2.21,2.21,0,0,0-1.81,1c-.67.82-2.71,6.06-3.15,7.14-.3.84-3.6,9-3.73,9.22s-.23.34-.36.34-.3-.26-.43-.59c-.82-2.35-2.89-8.18-3.22-9.1L62.22,45c-.61-1.82-1.81-5.52-2.14-6.29-.26-.59-.52-.84-1-.84l-2.38,0c-.46,1.43-1.27,4.44-2.14,6.69-1.08,2.74-2.32,4.69-4.21,4.69a1.17,1.17,0,0,1-1.26-1,.74.74,0,0,1,.75-.75.91.91,0,0,1,.83.79.34.34,0,0,0,.3.29c.84,0,1.79-1.47,2.74-4.72Z"></path>
+                <path d="M126.94,22.89s0,0,.11,0a47.1,47.1,0,0,0,5,.2h1.12c.9,0,1.88,0,2.94-.08.53,0,3.8,0,4.46,0s2.5-.08,2.7-.08a.17.17,0,0,1,.19.19v.61c0,.11,0,.2-.19.2h-.42c-.5,0-.53.3-.42.47S145,28.34,145.4,29c.42-.69,2.72-4.05,2.83-4.28.22-.44.25-.8-.36-.8h-.44a.18.18,0,0,1-.2-.2v-.61a.18.18,0,0,1,.2-.19c.16,0,1.55.08,2.39.08.5,0,1.47-.08,1.63-.08s.2.05.2.22v.58c0,.14-.06.2-.17.2h-.28a2,2,0,0,0-1,.22,62,62,0,0,0-4.27,5.72v2.34c0,.69,0,1.44,0,1.77.06.59.5.61,1,.61h.36c.14,0,.2.06.2.14v.67c0,.11-.06.19-.23.19s-1.72-.08-2.63-.08c-.61,0-2.23.08-2.39.08s-.2-.05-.2-.22v-.61a.17.17,0,0,1,.17-.17h.42c.89,0,1-.16,1.08-.55s0-1.25,0-2.89v-1c-.25-.5-3.64-5.47-4.09-5.89a1.45,1.45,0,0,0-.87-.33c.16.76.38,1.74.47,2.22,0,.11,0,.17-.14.22l-.47.14c-.16.06-.25,0-.3-.11A7.58,7.58,0,0,0,137,24.26a15.12,15.12,0,0,0-3.23-.28v4.67c0,2.92,0,5,0,5.22,0,.45.19.72.64.72h1.05c.14,0,.2.09.2.25v.59c0,.08-.06.16-.2.16s-1.91-.08-2.83-.08-2.58.08-2.8.08-.23-.08-.23-.25v-.55c0-.14.06-.2.17-.2h1.11c.42,0,.61-.22.64-.44.08-1.06.08-2.53.08-4.19V24a14,14,0,0,0-3.11.25,6.36,6.36,0,0,0-1.64,2.14c-.06.11-.14.2-.25.14l-.5-.19c-.14-.06-.14-.17-.11-.28.16-.51.64-2.22.87-3.06,0,0,0-.07,0-.09"></path>
+                <path d="M136,46.28h3.78c-.11-.39-1.42-4.56-1.47-4.78s-.09-.28-.17-.28-.14.08-.22.31S136.18,46,136,46.28m-5.76-1.42v1.39c0,.16,0,3.36,0,3.77a1,1,0,0,0,1.2,1h.32a1.52,1.52,0,0,0,1.14-.58c.19-.22,1.61-3.56,2.27-4.94.2-.39,1.84-4.17,2-4.64.06-.17.23-.48,0-.56,0,0-.14-.19-.11-.28s0-.14.28-.19a3.91,3.91,0,0,0,1.55-.81.36.36,0,0,1,.34-.19c.16,0,.22.11.27.3.39,1.12,1.81,5.09,2.17,6.2a51.33,51.33,0,0,0,1.81,4.94,1.62,1.62,0,0,0,1.3.75h.53c.11,0,.14.09.14.17v.58c0,.09,0,.25-.2.25-.33,0-1.8-.08-2.44-.08s-2.17.08-2.53.08c-.19,0-.22-.14-.22-.25v-.58c0-.08,0-.17.14-.17h.44a.43.43,0,0,0,.45-.47c-.11-.56-.86-2.78-1.08-3.42h-4.48c-.11.34-1,2.64-1.11,3-.16.55-.08.91.5.91h.7c.16,0,.19.09.19.2v.61c0,.11,0,.19-.17.19S134,52,133.6,52H129c-.95,0-2.56.08-2.72.08s-.17-.08-.17-.22v-.61a.17.17,0,0,1,.17-.17h.61c.69,0,1.13,0,1.19-.53,0-.25.06-3.77.06-4.72V44.58c0-.44-.06-3.22-.06-3.61s-.25-.58-1.42-.58h-.49c-.14,0-.17-.09-.17-.2v-.64c0-.11,0-.16.17-.16s1.88.11,3.19.08c.8,0,2.22-.08,2.44-.08s.17,0,.17.14v.66c0,.11,0,.2-.17.2h-.47c-.75,0-1,.11-1,.69,0,.28,0,3.58,0,3.78"></path>
+                <path d="M79.57,23.12v.64a.17.17,0,0,1-.19.17h-.64c-.36,0-.78.05-.78.42a23.43,23.43,0,0,0,1.22,4c.22.69,1.25,3.92,1.42,4.36h.08c.17-.58,1.53-4,1.67-4.44,1.05-3.09,1.42-3.84,1.42-4.11s-.12-.28-.59-.28h-.3c-.11,0-.17-.06-.17-.2V23.1a.16.16,0,0,1,.17-.17c.16,0,1.61.08,2.25.08h4.24l6.22,0c.28,0,.64-.05.75-.05s.11.05.17.39.83,2.64.89,2.83,0,.17,0,.19l-.44.2c-.06,0-.17,0-.25-.11s-1.39-1.64-1.86-2.08a1.66,1.66,0,0,0-1.06-.42l-2.94-.06v4.72c.16,0,1.8-.08,2-.13.73-.2,1-.59,1-1.45,0-.11,0-.14.14-.14l.61,0c.11,0,.2.06.17.17s-.06,1.72-.06,2c0,.61.09,1.47.12,1.83,0,.11-.06.14-.14.14l-.59.06c-.08,0-.14,0-.16-.11-.14-.7-.31-1.14-1-1.31a10.1,10.1,0,0,0-2.08-.19v.94c0,1,.05,2.58.05,2.94,0,1.31.81,1.39,2,1.39A4.05,4.05,0,0,0,95.82,34a14.91,14.91,0,0,0,1.47-1.87c.14-.19.28-.22.36-.16l.44.25a.17.17,0,0,1,.09.19l-1,3c-.06.14-.2.27-.31.27s-1.66-.08-7.5-.08c-.5,0-2,.08-2.36.08-.14,0-.17-.08-.17-.19v-.64c0-.11.06-.17.2-.17h.25c1.3,0,1.39-.11,1.39-.5V28.18c0-1.47,0-3.28-.06-3.56-.08-.58-.25-.69-1.36-.69H86.6a1.61,1.61,0,0,0-1.17.42,30.33,30.33,0,0,0-2.3,4.88c-.25.59-2.53,6-2.75,6.39a.49.49,0,0,1-.45.22c-.22,0-.36-.19-.44-.41-.61-1.64-2.09-5.67-2.31-6.28L77,28.54c-.47-1.28-1.31-3.81-1.5-4.08a1,1,0,0,0-.81-.53h-.27c-.12,0-.14-.09-.14-.17v-.69c0-.09,0-.14.16-.14s1.67.08,2.39.08,2.36-.08,2.53-.08.22.05.22.19"></path>
+              </g>
+              <g id="libletters" fill="#FFFFFF">
+                <path d="M206.91,42.63c.06.06.06.12.06.31s-1.38,5.39-1.56,6.23c-.82,0-9.84-.09-13-.09-2.82,0-3.95.09-4.32.09s-.25-.06-.25-.28v-.72c0-.19,0-.25.19-.25h1.25c1.13,0,1.31-.44,1.31-.85,0-.56.13-8.39.13-10.27V35.05c0-2-.06-5.32-.13-5.86-.06-.81-.18-1.12-1-1.12h-1.31a.27.27,0,0,1-.25-.29v-.72c0-.18.06-.25.25-.25s1.44.1,4.32.1c3.38,0,4.7-.1,5-.1s.31.13.31.29v.72c0,.12-.06.25-.31.25h-1.7c-.93,0-1.06.31-1.06,1.15,0,.44-.13,5.14-.13,7.33v2.69c0,.57,0,7.33.13,8.68h1.75a52.38,52.38,0,0,0,5.26-.16c1.76-.25,3.76-4,4.2-5.2.13-.12.19-.18.38-.12Z"></path>
+                <path d="M214.91,38.93c0,.31.06,7.52.06,7.86,0,1,.5,1.13,1.26,1.13h1.31c.13,0,.25.06.25.22v.78c0,.19-.12.25-.31.25-.38,0-1.63-.09-4.57-.09-3.13,0-4.51.09-4.83.09s-.25-.06-.25-.22v-.84c0-.13.07-.19.25-.19h1.26c.62,0,1.31-.06,1.44-.91.06-.44.12-7.2.12-8.89V35.93c0-.76-.06-6.39-.09-6.8-.1-.75-.41-1.06-1.28-1.06H207.9c-.19,0-.25-.07-.25-.22V27c0-.15.06-.22.18-.22.38,0,2,.1,5.08.1s4-.1,4.44-.1c.19,0,.25.13.25.29v.72a.23.23,0,0,1-.25.25h-1.19c-.69,0-1.19.25-1.19.84,0,.31-.06,7.2-.06,7.58Z"></path>
+                <path d="M223.33,35.42c0-1.12-.06-4.94-.1-5.47-.09-1.82-.59-1.88-1.78-1.88h-1c-.19,0-.25-.07-.25-.25V27.1c0-.19.06-.29.25-.29.44,0,1.94.13,4.57.1,1,0,2.88-.1,4.57-.1,2.38,0,4.39.22,5.51.85a4.35,4.35,0,0,1,2.38,4.26c0,2.5-1.31,4-4.26,5.1v.16c3.57.94,5.64,2.82,5.64,6.14,0,1.69-.94,3.94-2.44,4.76-1.32.75-3.32,1.09-6.83,1.09-1.25,0-3.32-.09-4.57-.09-2.44,0-3.76.09-4.42.09-.12,0-.21-.09-.21-.25v-.78a.19.19,0,0,1,.21-.22H222c.94,0,1.16-.38,1.25-1.35.07-.75.13-4.88.13-7.45Zm3.82,1.32c.5,0,.94,0,1.44,0a5.47,5.47,0,0,0,3.32-.91,4.52,4.52,0,0,0,1.63-3.69,3.92,3.92,0,0,0-1.38-3.2,6.55,6.55,0,0,0-3.57-1.09,4.65,4.65,0,0,0-.94.06.62.62,0,0,0-.41.5c0,.6-.09,3.29-.09,5.92Zm2.69,11.43c2.44,0,4.7-1.16,4.7-5a4.84,4.84,0,0,0-3-4.88,9.06,9.06,0,0,0-3.57-.57h-.81V44C227.15,47,227.84,48.17,229.84,48.17Z"></path>
+                <path d="M285,47.92h-1a2.37,2.37,0,0,1-2-1.44c-.44-.85-2.44-6.67-3.2-9.11-.56-2-3-9-3.56-11-.07-.19-.19-.57-.38-.57s-.28.13-.47.32a10.36,10.36,0,0,1-3.1,1.56c-.25.06-.31.19-.31.31a.7.7,0,0,0,.18.38c.19.19,0,.75-.06,1.07L268,37.68c-.94,2.63-3.19,8.27-3.5,8.83a2.77,2.77,0,0,1-2.46,1.41,3.27,3.27,0,0,1-1.85-.53,36.32,36.32,0,0,1-2.66-3.57c-.25-.38-2.19-3.32-2.56-3.82a4.07,4.07,0,0,0-1.88-1.44v-.13c3.44-.56,5.82-2.19,5.82-6.14a4.77,4.77,0,0,0-1.69-3.5,8.39,8.39,0,0,0-5.7-2c-.94,0-3.82.1-5.57.1-3.07,0-4.07-.1-4.29-.1s-.22.07-.22.22v.85c0,.12.06.19.22.19h1.22c.56,0,1,.5,1,1.56v8.24c0,2.94,0,5.88-.06,9,0,.84-.5,1-1.19,1h-1.07c-.12,0-.18.09-.18.25v.72c0,.19.06.28.25.28s1.06-.09,4.13-.09c3.26,0,3.88.09,4.29.09.25,0,.34-.06.34-.28v-.75c0-.13-.06-.22-.25-.22h-1.56c-.5,0-.72-.57-.82-1.19-.06-.47-.12-4-.12-5.86V39.18l1-.06c1.31,0,2,.85,2.82,1.94.5.69,1.38,2.13,1.69,2.69s1.5,2.76,2.07,3.64a8.28,8.28,0,0,0,1.37,1.78c.69,0,1.88-.09,2.76-.09H265c2.19,0,3.5.09,3.94.09.19,0,.25-.12.25-.31v-.78c0-.1-.06-.16-.31-.16h-1.31c-.63,0-1.13-.35-1.13-.75a2.81,2.81,0,0,1,.06-.66c.16-.85,1.69-5.32,1.94-6h7.27c.37,1.15,1.62,5.16,1.88,6.29.18.85-.07,1.16-.94,1.16h-.82c-.19,0-.25.06-.25.25v.63c0,.18.06.37.31.37.69,0,1.76-.09,4.39-.09,3.44,0,4.07.09,4.63.09.25,0,.32-.19.32-.37v-.66C285.24,48,285.17,47.92,285,47.92ZM248.9,38.18a8.88,8.88,0,0,1-1.19-.12l.06-9a1.08,1.08,0,0,1,.38-.91,2.17,2.17,0,0,1,1.13-.19,6,6,0,0,1,4.13,1.35,4.93,4.93,0,0,1,1.38,3.5A5.48,5.48,0,0,1,248.9,38.18Zm20,1c.22-.72,3-8.42,3.16-8.83s.22-.4.41-.4.19.18.31.56c.19.63,2.32,7.77,2.63,8.67Z"></path>
+                <path d="M292.58,40.87c0,1.88.06,5.39.12,5.86.1.62.32,1.19.82,1.19h1.56c.19,0,.25.09.25.22v.75c0,.22-.09.28-.34.28-.41,0-1-.09-4.29-.09-3.07,0-3.82.09-4.13.09s-.25-.09-.25-.28v-.72c0-.16.06-.25.18-.25h1.07c.69,0,1.19-.19,1.19-1,.06-3.14.06-6.08.06-9V29.63c0-1.06-.44-1.56-1-1.56H286.6c-.16,0-.22-.07-.22-.19V27c0-.15.06-.22.22-.22s1.22.1,4.29.1c1.75,0,4.63-.1,5.57-.1a8.39,8.39,0,0,1,5.7,2,4.77,4.77,0,0,1,1.69,3.5c0,4-2.38,5.58-5.82,6.14v.13A4.07,4.07,0,0,1,299.91,40c.37.5,2.31,3.44,2.56,3.82s2.2,3.13,2.67,3.57a3.28,3.28,0,0,0,2.22.59c.19,0,.25.1.25.22v.66c0,.22-.06.31-.25.31s-1.07-.09-3.07-.09c-.88,0-2.07.06-2.76.09a8.28,8.28,0,0,1-1.37-1.78c-.57-.88-1.79-3.14-2.07-3.64s-1.19-2-1.69-2.69c-.78-1.09-1.5-1.94-2.82-1.94l-1,.06Zm.06-2.81a9,9,0,0,0,1.19.12,5.48,5.48,0,0,0,5.89-5.39,4.93,4.93,0,0,0-1.38-3.5,6,6,0,0,0-4.13-1.35,2.19,2.19,0,0,0-1.13.19,1.08,1.08,0,0,0-.38.91Z"></path>
+                <path d="M317.91,43.25c0,1.19.06,3.26.09,3.6.09,1,.59,1.07,1.22,1.07h1a.2.2,0,0,1,.22.22v.72c0,.22-.06.31-.22.31-.34,0-1.59-.09-4.41-.09-3.07,0-4.07.09-4.35.09s-.22-.12-.22-.28v-.72c0-.13.06-.25.22-.25h1.28c.81,0,1.06-.31,1.1-.78s.09-2.89.09-5.83v-1.5c-.5-.94-5.57-10-6.45-11a2.26,2.26,0,0,0-1.57-.69h-.56c-.19,0-.25-.07-.25-.22V27c0-.12.06-.19.25-.19s1.75.1,4.13.1c3.2,0,4.32-.1,4.64-.1s.25.07.25.22v.72c0,.19-.06.32-.25.32h-.82c-.69,0-.94.25-.87.9s3.82,7.52,4.66,9.27c1.07-1.75,5.11-8.26,5.17-9,.06-.56-.13-1.12-1.07-1.12h-.81a.22.22,0,0,1-.25-.25V27c0-.15.06-.22.19-.22.31,0,1.63.1,3.82.1,2,0,2.69-.1,3-.1s.25.07.25.22v.72c0,.19-.06.32-.25.32h-.69a2.46,2.46,0,0,0-1.69.72c-.5.56-5.7,8.58-6.88,10.64Z"></path>
+              </g>
+            </g>
+            </svg></a>
+        </div>
+    </div>
+
+    <div id="logo">
+        <a href="../index.html"><img id="logo_img" src="../media/images/universal/IATH_logo.png" alt="The Institute for Advanced Technology in the Humanities"></a>
+    </div>
+    
+    <div id="header_nav_menu_bar">
+        <div id="header_nav_menu_links">
+        <ul id="header_nav_menu">
+            <li>
+                <a href="../about_iath.html">About</a>
+                <ul id="menu_about">
+                    <li><a href="../about_iath.html">What We Do</a></li>
+                    <li><a href="../mission.html">Mission</a></li>
+                    <li><a href="../sponsors.html">Sponsors</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="../projects.html">Projects</a>
+                <ul id="menu_projects">
+                    <li><a href="../projects.html">All Projects</a></li>
+                    <li><a href="../community.html">Community Projects</a></li>
+                </ul>   
+            </li>
+            <li>
+                <a href="../news_main.html">News</a>
+                <ul id="menu_news">
+                    <li><a href="../news_main.html">Current News</a></li>
+                    <li><a href="../news_archive.html">Archive</a></li>
+                </ul> 
+            </li>
+            <li>
+                <a href="../staff.html">People</a>
+                <ul id="menu_people">
+                    <li><a href="../staff.html">Staff</a></li>
+                    <li><a href="../fellowslist.html">Fellows</a></li>
+                    <li><a href="index.html">HiDH</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="../guidelines.html">Fellowships</a>
+                <ul id="menu_fellowships">
+                    <li><a href="../guidelines.html">Guidelines</a></li>
+                    <li><a href="../application.html">Application</a></li>
+                    <li><a href="../res_fellows.html">Resident Fellows</a></li>
+                    <li><a href="../other_fellows.html">Visiting Fellows</a></li>
+                </ul>
+            </li>
+        </ul>
+        </div>
+    </div>  
+        
+</div>
+
+
+			<div id="page_core">
+
+				<div id="hidh_article">
+
+					<h1>Humans in Digital Humanities</h1>
+
+					<div id="human_image_frame">
+						<img id="human" src="../media/hidh/images/Kathleen_Flake.jpg" width="300" height="450"
+							alt="Kathleen Flake" />
+						<span class="caption">Photo by Keith Alan Sprouse</span>
+					</div>
+
+					<p id="intro">A series of interviews with faculty, staff, and students working
+						in the digital humanities at the University of Virginia. The series spends
+						time with the fascinating and talented people who are fortunate enough to
+						work at the exasperating, unpredictable, and deeply interesting
+						juxtaposition of humanities and digital technology. The interviews are
+						edited for clarity.</p>
+
+					<div id="sub_text">
+						<a href="http://religiousstudies.virginia.edu/faculty/profile/kf7dy"
+							>Kathleen Flake</a> is the Richard Lyman Bushman Professor in Mormon
+						Studies, in the UVA Department of Religious Studies. She teaches courses in
+						American religious history, with an emphasis on religious adaptation and the
+						interaction of American religion and law. Her project with IATH, <a
+							href="http://nauvoo.iath.virginia.edu/">Early Mormon Marriages: a Study
+							in Socially Constructed Kinship</a>, uses computational techniques to
+						analyze the complex practices and social connections of the Mormon marital
+						system to reveal the logic of the practice, its familial order and gendered
+						meanings among its first practitioners. Before becoming an academic, she
+						litigated cases on behalf of the Department of Education's Office for Civil
+						Rights and the Federal Deposit Insurance Corporation, Washington, D.C. She
+						then taught at Vanderbilt University in both the Divinity School and
+						Graduate Department of Religion, before coming to the University of
+						Virginia.</div>
+
+					<h2>Kathleen Flake<br />IATH Fellow</h2>
+
+					<h3>Had you planned all along to go back to graduate school?</h3>
+					<p>No, actually law was the detour. I always intended to get a Ph.D. in English
+						and teach in a university and got distracted by going into law. I wanted
+						more freedom and power than faculty life gives. I was very involved in the
+						feminist movement and the civil rights movement, so it was natural to look
+						for more assertive ways to grow up, I suppose. I got a law degree and went
+						to Washington, and did civil rights law in higher education. We had
+						independent enforcement authority, so we enforced Title VI on race and Title
+						IX on gender and section 504 on handicapped law in higher education and in
+						secondary education. </p>
+					<p>And then, through a series of events, I sued the Department of Education
+						during the Reagan administration. The Reagan administration began requiring
+						all civil servants who achieved a certain level to get full field background
+						clearances&mdash;security clearances. This was generally perceived by the
+						civil service as part of the Reagan administration's assault on the civil
+						service and a reduction of the various agencies. I had been a law clerk for
+						the ACLU when I was in law school, so I went to the ACLU in Washington and
+						asked them if they wanted a case to challenge this policy. I worked with many
+						people who had arrest records from civil rights demonstrations, who were
+						gay, who at that time could not be out (this was the early '80s), and it was
+						an absurdity to think you needed such a clearance to enforce civil rights
+						acts. We filed the suit and the judge decided summarily that the government
+						was wrong. And so it became time for me to find another employer. I got a
+						job in what looked like a sleepy little agency called the Federal Home Loan
+						Bank Board and soon found out that the savings &amp; loan industry had gone
+						bankrupt and it was being hidden from the public because there was an
+						election pending. It was like being a cowboy before there were fences. </p>
+					<p>In the meantime I decided, just as a hobby, to go back and get a master's
+						degree in the study of religion. I'd always been interested in religion but
+						I couldn't figure out how you made a living at it. I assumed that I would
+						continue being a lawyer but I'd get a master's degree, because I like to
+						learn. So I went to Catholic University and got a master's in religious
+						studies. I decided then to continue, because by that point I didn't really
+						want to go into more managerial positions. I applied to the University of
+						Chicago, and they took me. I got a Ph.D. in American Religious History
+						because they didn't allow religious studies in Christian traditions. </p>
+
+					<h3>Was it your intent all along to study Mormonism?</h3>
+					<p>I realized what an ideal case study Mormonism was, because of its
+						transparency. I am a member of the Church of Jesus Christ of Latter Day
+						Saints, and so I could recognize that the various theories, ritual studies,
+						narrative function, sociological questions, and anthropological questions
+						that aggregate to create this field we call religious studies... many of
+						their questions could usefully be applied to the study of Mormonism, to
+						understand religion as religion. Mormonism is a modern construction: its
+						transparency is unrivaled in terms of a religion that is overtly in the
+						revelatory tradition. You can't go back and look at the origins of Judaism,
+						Christianity, Islam and their claims of being revelatory traditions, but
+						with Mormonism you can. Here is a figure who organized a church, produced a
+						book like the Bible, claimed prophetic and priestly authority, was really a
+						Moses-like figure, and it's all being written about! The Mormons were
+						collecting documents as well as creating them, and were maintaining those
+						documents. They hauled them in wagons across the Plains when they went
+						to Utah, so there is an enormous reservoir of internal documentation.
+						In addition, everybody was mad at them, so they were keeping records,
+						watching them, writing in newspapers, or publishing what we would call
+						monographs, expos&eacute;s of them. So you have this wonderful record of
+						records of a contest over the creation of a revelatory tradition in
+						antebellum America.</p>
+
+					<h3>The title of your project refers to early Mormon marriage as socially
+						constructed kinship. Could you talk a little bit about why you called it
+						that?</h3>
+					<p>Kinship bespeaks a particular kind of connection that goes directly to a core
+						sense of identity. You have a child and he or she becomes your kin. And then
+						you have social construction of kinship, like in-laws. Society deems you to
+						be in relationship through a marriage rite, and other people become your
+						kin. Churches have (and I'm thinking of Christian churches) traditionally
+						created, though a church ritual or ordinance, a relationship called a
+						godmother or godfather, and that becomes a social construction of kin as
+						well.</p>
+					<p>What we're describing, through this database, is a set of socially
+						constructed relationships: families that were built&mdash;very complex
+						families&mdash;and multiple marriages that created kinship relations to one
+						another, creating yet a more extended web of relationships and then of
+						course intermarriages by generation. We're interested in knowing how that
+						construction of kinship constructs not only ecclesiastical relationships
+						but, because of Mormon settlement patterns in the intermountain west,
+						actually lays out a pattern of a kind of city-state relationship. These
+						towns were settled and we think that maybe when you look at them, you'll see
+						them as these extended family relationships that were given a geographic
+						representation and a political dimension. Eventually, if this project goes
+						on far enough into the Utah Territorial period, we'll see how this develops
+						into an ecclesiastical organization and a political organization, as well as
+						a family/domestic kind of kinship.</p>
+
+					<h3>How did this reflect on the role of women in religion and Mormonism? Did
+						socially constructed kinship, which was to a certain degree dependent on
+						women being willing to come into the marriages, give women more influence? </h3>
+					<p>The very nature of marriage is that it's a power relationship. In this kind
+						of marriage, the power relationships are made even more overt because of its
+						religious dimension. We want to analyze how this was reflected in Mormon
+						society. We're looking for two things: the ideology of the gender
+						relationship as expressed in the religious rituals and how that was deployed
+						in the social field, in people's relationships. People have often been
+						suspicious of and criticized these forms of early Mormon marriage as
+						oppressive to women. We're looking for evidence of that, and that means that
+						we're also looking for evidence of women's agency.</p>
+
+					<h3>My understand is that these marriages were not just an excuse for an older
+						man to marry a 16- or 17-year-old, since in fact the women were not always
+						young. Some of them were much older than the men they married.</h3>
+					<p>There were women who were grandmothers and women as young as 14-years old.
+						What we're discovering is that different rules governed these kinds of
+						marriages, and some of them appear to be caretaker connections. In fact,
+						&ldquo;marriage&rdquo; is a problem term for this database, because it sets
+						us up to assume a sexual relationship. One of the major problems is to find
+						a word that's neutral, that leaves us open to what the data will show
+						us.</p>
+					<p>The word the Mormons themselves used is &ldquo;sealing.&rdquo; It's not a new
+						term&mdash;it's a classic Biblical term&mdash;but they put it to a new use,
+						obviously. Some were like adoptions, and so they were called adoptions, and
+						some were like marriages, so they were called marriages. With men being
+						sealed to men, it's very clear that these were adoptions. With women, it's
+						not always clear. In some cases a sealing was viewed as a kind of caretaker
+						relationship. When a young woman achieved the age of what they considered
+						maturity (usually 18), a decision was made by the woman herself and her
+						sealed partner whether or not it became a full marriage. We have a record of
+						at least one instance of this and we need to look for others (if there are
+						others). We that know in many cases these 14- and 15-year-olds stayed in
+						these families and stayed married for the remainder of their lives. </p>
+					<p>One thing that's not widely known is that the Mormons were highly criticized
+						for not only marrying too much but divorcing too much. Divorce was very easy
+						in the Utah Territory, especially for women.</p>
+
+					<h3>That adds a twist to the notion of exploitation.</h3>
+					<p>The question is how free were these parties in these unions? That is one of
+						the fundamental questions about any marital system. The minute you get in
+						the business of joining people, you're in the business of releasing them, or
+						not.</p>
+					<p>So we're asking this question about plural marriage: what were they signing
+						up for? What did they think they were doing? It's the classical historical
+						question. You look at any group of people in the past, and you ask, what did
+						they think they were doing? Many of them were middle-class New Englanders,
+						immigrants from industrial England and other northern European countries.
+						They're fully steeped in the norms and mores of the culture that then
+						criticizes them for these marriages. It is a very interesting study in how
+						they adapt to this new kind of marriage and family life and why. We're
+						talking about not just men, but women in their 30s and 40s and 50s, not just
+						young girls enthralled to their cult-like religious leaders. It's an entire
+						social system that we've had trouble explaining through individual case
+						studies. With this project we're trying to look at the society it created as
+						well as layer in the individual commentary where it exists.</p>
+
+					<h3>Let's talk a bit about Mormonism's sacramental rites that are associated
+						with salvation and which invoke a covenant with God. Marriage is, in Mormon
+						theology, one of those rites.</h3>
+					<p>Christianity has always had an ambiguous relationship with marriage, because
+						very early on in Christian history there was the idea that celibacy was the
+						most direct path to holiness. Traditionally in Christianity, there's been a
+						fork in the road for the believer: they would either ordain to priesthood,
+						with its requirements of celibacy and the ordination to a kind of holiness
+						to mediate the divine through a variety of practices (baptism, confirmation,
+						etc.), or they would marry. But marriage was always seen as a defense
+						against carnality. One of the ambiguities about it is that the church was
+						hard-pressed to show its affirmative contribution to the progress of faith:
+						the root symbol of marriage, and in fact one of the primary identifying acts
+						of marriage, is coitus. </p>
+					<p>The Mormons come along in the early 19<sup>th</sup> century, at a time when
+						marriage is in state of flux and a lot of people are thinking radically
+						about marriage. Mormonism fits in that cultural time when patriarchal
+						marriage is shifting to the kind of romantic marriage that typically we
+						identify with the Victorian era. But the roots of it lie in a late
+							18<sup>th</sup>/early 19<sup>th</sup> century shift in relationships.
+						There were a number of religious groups arguing for different kinds of
+						marriage, and Joseph Smith begins to teach a kind of marriage that is more
+						than simply a defense against carnality. Marriage became a kind of
+						priesthood. Marriage and ordination (the traditional sacraments) are joined
+						in his theology.</p>
+					<p>By marrying, you achieve a kind of holiness, even a capacity to mediate and
+						to be a means of creating a holy life. This is spoken of generally, even in
+						the contemporary church, in terms of eternal marriage. It has many names:
+						eternal marriage, celestial marriage. The question becomes, when and why does
+						&ldquo;eternal marriage&rdquo; become &ldquo;plural marriage&rdquo; or
+						polygamous? Historians trace it back at least to 1833, but no one's really
+						sure. Smith never spoke of it publicly or directly, so we're forced to piece
+						together various things that he said about salvation and exaltation. Smith
+						died in 1844, but he began to institute his practice more broadly among the
+						membership between 1842 and 1844. Nobody was talking about it except at the
+						level of gossip. Word got out, and antagonists began to publish charges in
+						local newspapers. But there are no descriptions by the people themselves of
+						what it was they were trying to accomplish in creating these marital unions
+						that became the basis for Mormon's large, even tribe-like, families that
+						later appear in the Utah Territory. What most scholarship has done is to
+						look to journals left by these individuals or, even more, look at later
+						periods of time (say the 1870s, as opposed to the 1840s).</p>
+					<p>This is what the Early Mormon Marriages database is designed to do: to gather
+						the raw data of their lives. Where they came from, how old they were, where
+						they lived in relationship to one another, if there were pre-existing
+						relationships from the townships in which they were converted, and so on.
+						Essentially, it will gather the data that will help us define what the
+						relationship was, in order to get at its significance. Instead of looking
+						anecdotally at journals, we want to see if we can't come up with some
+						generalizations about how they constructed these families. Our wager is that
+						if we can get some definition of how they designed these families, we can
+						get a better understanding of what their intentions were. This data will
+						give us a broader picture of the society. We're trying to trace how they
+						constructed these families; how these families shifted in their identity
+						over time; who left the family, who entered the family, and when. We are
+						looking for patterns in the data that will give us a better understanding of
+						the philosophy behind the union, not just the individual experience within
+						it that we get from the anecdotal information in the journals. </p>
+					<p>No one has tried to understand Mormon marriage practices using data like this
+						and to this degree. It just hasn't been possible. People have made lists of
+						polygamists, they've worked with the dates of when they were married, their
+						birth information, who their children were. There were at approximately 200
+						people who participated in some fashion in this new marriage system between
+						1842 and 1846, when they left to go out the Rocky Mountains and the Great
+						Basin area. We are gathering the data on that generation of polygamists, who
+						practiced it privately. We're beginning in 1842 when Smith began to perform
+						plural marriages and then we are, for this present round, ending in 1852,
+						when they arrived west of the Rocky Mountains, beyond the jurisdiction of
+						the United States and the harassment they've received in Illinois. In 1852
+						they publicly announced that they were going to practice plural marriage.
+						This is the first public announcement to the church itself and it's also, of
+						course, the first public announcement to the world in general. </p>
+
+					<h3>Why are you using the digital humanities for this project, instead of more
+						traditional means?</h3>
+					<p>Both the size of the system and the number of people engaged in this, and our
+						desire to understand what was going on, systemically required this kind of
+						computer power. First, we need a way of aggregating all this information. We
+						started with a group of 75 people that were part of an inner quorum, and
+						that quickly grew to 200. And now we've got more than 800 names. We're
+						trying to keep it relatively small, but there were at least 14,000 people
+						who went west to Utah and created this polygamist society. Not all of them
+						were polygamist, but they are all related somehow. They're still
+						part of the picture and they're part of the kinship structure, even if
+						they're monogamous. </p>
+					<p>The nature of the questions that we're asking requires us to be able to sort
+						this data in a variety of ways, to see things that we couldn't otherwise
+						see. When we query the data and it collapses around certain nodes or certain
+						points, it leads to different questions and we begin then to re-aggregate it
+						to search for new answers. We think that we'll see something different than
+						scholars who have read 100 journals that may have an oblique reference to
+						&ldquo;went to the temple today with Mary,&rdquo; or some other kind of
+						symbol in the journal to represent this sealing. For every one of those
+						oblique references, we're trying to map the connections between people as
+						data points that then can be compared and contrasted with other people in
+						this system. Many people assume it was a free-for-all, and we want to test
+						this hypothesis and see if, in those patterns, there were relationships that
+						show us church regulation of the marital system. It's hard to imagine, with
+						this many people and with such an inflammatory activity at the heart of it,
+						that they didn't have some way of regulating it. We're curious to know what
+						that was and we think that the patterns of behavior might show us that. Or
+						not&mdash;we're as interested in that. Were people ever disciplined in this
+						system, for example? Did they lose their kinship relationships? We know that
+						social organizations that create marriages also have the power to dissolve
+						them. Churches can dissolve relationships and states can annul them: they
+						can define what is and is not a marriage. Digital humanities databases allow
+						us, most fundamentally, to look for patterns. We're looking for rule-making
+						patterns as well as human choice. </p>
+
+					<h3>There's a fundamental tension in using digital tools to document and analyze
+						the history of early marriage in Mormonicsm, when you consider the intense
+						passions and almost irrational behavior that surrounds this topic. This topic is rife with uncertainty.</h3>
+					<p>But that's the very thing that data's designed to do and that frustrates
+						people. We're on that uncomfortable division between the anecdotal and the
+						general. The effort to come up with generalizations, even universalizations,
+						makes those of us in the humanities so uncomfortable. We occupy that space,
+						and our wager is that it's a fruitful space, that each of us has the
+						training we need to not fall off of either side in a way that prevents the
+						other from providing its contribution to the question. I think it's inherent
+						in the team model for this. We find those areas of tension productive. </p>
+					<p>In terms of marriage being identified as such an emotional and even
+						passionate site and therefore some might think it not suitable for this kind
+						of analysis: one answer is that that's the very reason that this analysis is
+						needed. Mormonism is inherently a much contested area of study. One of the
+						contributions we hope to make with this database is to invite scholarship to
+						another perspective on this question, that might get it further in
+						understanding the phenomenon, so it doesn't become a kind of stalemate of
+						&ldquo;is not/is so&rdquo; about sex or religion. Obviously it is about
+						both. Much of the scholarship, if not virtually all of the scholarship on
+						Mormon polygamy has been highly partisan, not just anecdotal, about it being
+						a good or a bad thing. We're just trying to understand what it was.</p>
+
+				</div>
+
+			</div>
+
+			<div id="page_footer">
+    <div id="page_footer_nav_wrapper">
+        <div id="page_footer_nav">
+            <div id="page_footer_nav_one">
+                <ul id="footer_nav_menu">
+                    <li><a href="../site.html">Help</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                    <li><a href="https://www.givecampus.com/campaigns/20881/donations/new?designation=instituteforadvancedtechnologyinthehumanitiesiath">Support Us</a></li>
+                    <li><a href="http://www.virginia.edu/copyright.html">Copyright</a></li>
+                </ul>
+            </div>
+            <div id="page_footer_nav_two">
+                <a href="http://www.virginia.edu/" title="University of Virginia" rel="external">
+                <svg viewBox="0 0 349 38" style="height:22px;">
+                <title>University of Virginia</title>
+                <g>
+                <path fill="#FFFFFF" transform="translate(37.000000, 7.000000)" d="M170.1,22.8c2.6,0,5.2-5.3,5.2-7
+                c0-0.8-0.4-1.4-1.3-1.4c-1.1,0-2.4,1-3.7,3c-0.9,1.4-1.5,2.9-1.5,4.1C168.9,22.3,169.5,22.8,170.1,22.8z M170.4,24
+                c-1.4,0-2.6-1.3-2.6-3.3c0-3.2,2.4-7.5,5.8-7.5c1.7,0,2.7,1.2,2.7,3C176.3,19,174.1,24,170.4,24L170.4,24z M179.2,14.6h-2.3
+                c-0.1,0-0.2-0.1-0.1-0.3l0.1-0.4c0.1-0.2,0.2-0.6,0.4-0.6h2.2c0.8-2.2,1.5-4,2.8-5.4c0.7-0.8,2.1-1.7,3.8-1.7
+                c1.5,0,2.3,0.9,2.3,1.5c0,0.8-0.5,1.2-1,1.2c-0.8,0-1-0.5-1.1-1c0-0.3-0.3-0.7-1-0.7c-2.4,0-2.9,3.3-3.7,6.2l1.5,0v1.4l-2.1,0
+                c-0.7,2.1-1.8,6.4-3.1,9.6c-1.5,4-3.3,6.8-6.1,6.8c-1,0-1.8-0.7-1.8-1.5c0-0.6,0.4-1.1,1.1-1.1c0.7,0,1.1,0.7,1.2,1.1
+                c0.1,0.3,0.2,0.4,0.4,0.4c1.2,0,2.6-2.1,4-6.8L179.2,14.6 M186.5,2.3c1.3,0,2.9,0,4.4,0c3.1,0,4.8-0.1,5.1-0.1s0.4,0.1,0.4,0.3
+                v0.8c0,0.2,0,0.3-0.3,0.3h-1.8c-1,0-1.5,0.3-1.5,1c0,0.3,0,0.7,0.1,1.3c0.2,1.3,1.6,5.7,2.2,7.8c0.4,1.4,2.6,7.7,3.4,10
+                c0.8-1.7,3.7-9.3,4-10.2c0.4-1,1.8-5.2,2.3-6.9c0.3-0.9,0.5-1.6,0.5-2.1c0-0.4-0.3-0.8-1.2-0.8h-1c-0.1,0-0.2-0.1-0.2-0.3V2.5
+                c0-0.2,0-0.3,0.2-0.3c0.3,0,2,0.1,4.3,0.1c2.7,0,3.6-0.1,3.9-0.1c0.2,0,0.3,0.1,0.3,0.3v0.9c0,0.1,0,0.3-0.3,0.3h-1
+                c-1.2,0-1.9,0.6-2.6,1.4c-1,1.2-3.9,8.7-4.5,10.3c-0.4,1.2-5.2,12.9-5.4,13.3c-0.1,0.3-0.3,0.5-0.5,0.5c-0.3,0-0.4-0.4-0.6-0.8
+                c-1.2-3.4-4.2-11.8-4.6-13.1l-0.4-1.3c-0.9-2.6-2.6-8-3.1-9.1c-0.4-0.8-0.7-1.2-1.5-1.2l-0.8,0V2.3 M215.2,14.1c0-0.3,0-5,0-5.4
+                c0-0.8,0.4-1,1.5-1h0.7c0.2,0,0.2-0.1,0.2-0.3v-1c0-0.1-0.1-0.2-0.2-0.2c-0.3,0-2.4,0.1-3.5,0.1c-1.9,0-4.4-0.1-4.6-0.1
+                c-0.2,0-0.2,0.1-0.2,0.2v0.9c0,0.2,0,0.3,0.2,0.3h0.7c1.7,0,2,0.4,2,0.8c0,0.6,0.1,4.6,0.1,5.2v1.8c0,1.4,0,6.4-0.1,6.8
+                c-0.1,0.7-0.7,0.8-1.7,0.8h-0.9c-0.2,0-0.2,0.1-0.2,0.2v0.9c0,0.2,0.1,0.3,0.2,0.3c0.2,0,2.6-0.1,3.9-0.1c1.8,0,3.9,0.1,4.2,0.1
+                c0.2,0,0.2-0.1,0.2-0.3v-1c0-0.1,0-0.2-0.2-0.2H217c-1.2,0-1.6-0.6-1.7-1.5c0-0.6,0-5.2,0-5.4V14.1 M224.3,8.4
+                c0-0.7,0.6-0.9,1.2-0.9c1.6,0,2.7,0.4,3.8,1c0.7,0.5,1.3,1.6,1.3,2.8c0,1-0.7,4.2-5.1,4.2c-0.5,0-0.9,0-1.2-0.1V8.4z M221,15.2
+                c0,2.4,0,4.8,0,6.8c0,0.9-0.5,1-1.4,1h-0.5c-0.2,0-0.2,0.1-0.2,0.2v0.9c0,0.2,0.1,0.3,0.2,0.3c0.3,0,2.3-0.1,3.3-0.1
+                c1.3,0,3.5,0.1,3.8,0.1c0.2,0,0.3-0.1,0.3-0.3v-1c0-0.1-0.1-0.2-0.2-0.2h-1c-0.8,0-1-0.4-1.1-1v-5.3c0.3-0.1,0.6-0.1,1-0.1
+                c1.7,0,2.3,0.9,3.7,3.4c0.4,0.6,2.1,3.8,2.9,4.4c0.7,0,1.6-0.1,2.6-0.1c0.4,0,0.9,0,1.2,0c0.4,0,0.7,0.1,0.8,0.1
+                c0.2,0,0.2-0.1,0.2-0.3v-0.8c0-0.2,0-0.4-0.2-0.4c-0.7,0-1.2,0-1.8-0.4c-0.8-0.6-1.7-1.8-2.2-2.6c-1.6-2.3-2.4-3.6-3.4-3.8v-0.1
+                c3.2-1.1,4.7-2.7,4.7-5.5c0-0.9-0.5-2.1-1.4-2.9c-1-0.9-2.8-1.6-5.2-1.6c-0.5,0-4,0.1-4.5,0.1c-0.7,0-3.2-0.1-3.4-0.1
+                c-0.2,0-0.2,0.1-0.2,0.2v1c0,0.2,0,0.3,0.2,0.3h0.4c1.1,0,1.5,0.4,1.5,1.2V15.2L221,15.2z M251.5,18.9c0-0.7,0.8-0.8,1.2-0.8h0.7
+                c0.1,0,0.2-0.1,0.2-0.2v-1c0-0.1-0.1-0.2-0.2-0.2c-0.2,0-2,0.1-3.4,0.1c-2.2,0-4.1-0.1-4.4-0.1c-0.2,0-0.2,0.1-0.2,0.2v1
+                c0,0.1,0,0.2,0.2,0.2h1c1,0,2,0.3,2,1.2v1.5c0,0.8-0.1,1.3-0.6,1.7c-0.6,0.5-1.9,0.9-3.3,0.9c-1.1,0-2.7-0.6-3.8-1.8
+                c-1.6-1.6-2.4-3.9-2.4-7c0-1.8,0.9-3.9,2.1-5.2c1.5-1.6,3-2,4.3-2c1.8,0,3,0.8,4,1.9c1,1,1.6,2.2,1.9,2.8
+                c0.1,0.3,0.2,0.4,0.3,0.3l0.8-0.2c0.1,0,0.2-0.1,0.2-0.3c-0.1-0.7-0.6-4.4-0.6-4.6c0-0.3-0.1-0.4-0.4-0.4c-0.3,0-0.4,0.1-0.5,0.3
+                L250,7.3c-0.1,0.1-0.2,0.1-0.6-0.2c-0.8-0.6-2.6-1.3-4.6-1.3c-2.8,0-5.3,0.8-7.2,2.4c-1.9,1.7-3,4.1-3,6.6c0,3.1,0.8,5.3,2.4,7
+                c1.9,2.1,5.1,2.9,7.2,2.9c2.6,0,4.7-0.6,6.8-1.6c0.3-0.1,0.4-0.2,0.4-0.4c0-0.2-0.1-0.4-0.1-0.8V18.9 M258.8,14.1
+                c0-0.3,0-5,0-5.4c0-0.8,0.4-1,1.5-1h0.7c0.2,0,0.2-0.1,0.2-0.3v-1c0-0.1-0.1-0.2-0.2-0.2c-0.3,0-2.4,0.1-3.5,0.1
+                c-1.9,0-4.4-0.1-4.6-0.1c-0.2,0-0.2,0.1-0.2,0.2v0.9c0,0.2,0,0.3,0.2,0.3h0.7c1.7,0,2,0.4,2,0.8c0,0.6,0.1,4.6,0.1,5.2v1.8
+                c0,1.4,0,6.4-0.1,6.8c-0.1,0.7-0.7,0.8-1.7,0.8h-0.9c-0.2,0-0.2,0.1-0.2,0.2v0.9c0,0.2,0.1,0.3,0.2,0.3c0.2,0,2.6-0.1,3.9-0.1
+                c1.8,0,3.9,0.1,4.2,0.1c0.2,0,0.2-0.1,0.2-0.3v-1c0-0.1,0-0.2-0.2-0.2h-0.6c-1.2,0-1.6-0.6-1.7-1.5c0-0.6,0-5.2,0-5.4V14.1
+                M280.4,14.5c0-1.6-0.1-4.2,0.1-6c0.1-0.6,0.3-0.8,1.3-0.8h0.4c0.2,0,0.2-0.1,0.2-0.3V6.6c0-0.2-0.1-0.3-0.3-0.3
+                c-0.3,0-1.7,0.1-2.5,0.1c-1.3,0-3-0.1-3.3-0.1c-0.2,0-0.3,0.1-0.3,0.2v1c0,0.2,0.1,0.3,0.3,0.3h0.7c0.7,0,1.3,0.2,1.5,0.7
+                c0.2,0.5,0.3,2.8,0.3,3.8c0.1,1.3,0.1,2.5,0.1,4.8v2.6h-0.2c-0.5-0.5-4.2-5.2-4.9-6c-0.8-1-5.4-6.8-5.6-7c-0.2-0.2-0.4-0.3-1-0.3
+                c-0.5,0-1.3,0.1-2,0.1c-0.4,0-1.1,0-1.6-0.1c-0.5,0-1,0-1,0c-0.2,0-0.2,0.1-0.2,0.2v1c0,0.2,0.1,0.2,0.2,0.2h0.4
+                c1.1,0,2.1,0.7,2.1,2.1V14c0,4.5-0.1,7.4-0.1,7.8c-0.1,0.9-0.8,1.2-1.2,1.2h-0.9c-0.1,0-0.2,0-0.2,0.1v1c0,0.2,0,0.3,0.1,0.3
+                c0.3,0,2.1-0.1,2.7-0.1c1.2,0,2.8,0.1,3,0.1c0.2,0,0.2-0.1,0.2-0.2v-1c0-0.2,0-0.2-0.2-0.2h-0.8c-0.4,0-0.8-0.4-1-1.4
+                c-0.1-0.4-0.2-4.4-0.2-6.8V9.4h0.1c0.6,0.7,3.9,5,4.8,6.2c0.4,0.5,2.2,2.6,4,4.8c1.6,2,3,3.6,3.3,3.9c0.2,0.1,0.6,0.4,0.9,0.4
+                c0.5,0,0.6-0.4,0.6-0.8V14.5 M289.9,14.1v2c0,0.2,0,4.8,0,5.4c0.1,0.9,0.6,1.5,1.7,1.5h0.5c0.7,0,1.3-0.4,1.6-0.8
+                c0.3-0.3,2.3-5.1,3.3-7.1c0.3-0.6,2.6-6,2.9-6.7c0.1-0.2,0.3-0.7,0-0.8c-0.1-0.1-0.2-0.3-0.2-0.4c0-0.1,0-0.2,0.4-0.3
+                c0.8-0.1,1.9-0.8,2.2-1.2c0.1-0.2,0.2-0.3,0.5-0.3c0.2,0,0.3,0.2,0.4,0.4c0.6,1.6,2.6,7.3,3.1,8.9c0.6,2,2.3,6.7,2.6,7.1
+                c0.5,0.7,1.2,1.1,1.9,1.1h0.8c0.2,0,0.2,0.1,0.2,0.2v0.8c0,0.1,0,0.4-0.3,0.4c-0.5,0-2.6-0.1-3.5-0.1c-0.8,0-3.1,0.1-3.6,0.1
+                c-0.3,0-0.3-0.2-0.3-0.4v-0.8c0-0.1,0-0.2,0.2-0.2h0.6c0.5,0,0.6-0.4,0.6-0.7c-0.2-0.8-1.2-4-1.6-4.9h-6.4
+                c-0.2,0.5-1.4,3.8-1.6,4.3c-0.2,0.8-0.1,1.3,0.7,1.3h1c0.2,0,0.3,0.1,0.3,0.3v0.9c0,0.2,0,0.3-0.2,0.3c-0.3,0-2.4-0.1-3.1-0.1
+                h-6.6c-1.4,0-3.7,0.1-3.9,0.1c-0.2,0-0.2-0.1-0.2-0.3v-0.9c0-0.1,0.1-0.2,0.2-0.2h0.9c1,0,1.6,0,1.7-0.8c0-0.4,0.1-5.4,0.1-6.8
+                v-1.8c0-0.6-0.1-4.6-0.1-5.2c0-0.4-0.4-0.8-2-0.8H284c-0.2,0-0.2-0.1-0.2-0.3V6.5c0-0.2,0.1-0.2,0.2-0.2c0.2,0,2.7,0.2,4.6,0.1
+                c1.2,0,3.2-0.1,3.5-0.1c0.2,0,0.2,0.1,0.2,0.2v1c0,0.2,0,0.3-0.2,0.3h-0.7c-1.1,0-1.4,0.2-1.5,1C289.9,9.1,289.9,13.8,289.9,14.1
+                z M298.2,16.2h5.4c-0.2-0.6-2-6.6-2.1-6.9c-0.1-0.2-0.1-0.4-0.2-0.4S301.1,9,301,9.3C300.8,9.6,298.4,15.8,298.2,16.2L298.2,16.2
+                z M14.2,27.2c3.2,0,5.4-0.8,6.9-2.2c2.1-1.8,2.9-4.1,3.1-7.1c0.1-1.4,0.2-7.9,0.2-8.4c0-0.5,0-5.7,0.1-6.1
+                C24.6,3,24.7,1.9,26,1.9h1.5c0.2,0,0.2-0.1,0.2-0.4V0.8c0-0.1,0-0.3-0.4-0.3c-0.3,0-1.5,0.1-4,0.1c-2.5,0-4.2-0.1-4.5-0.1
+                c-0.2,0-0.3,0.1-0.3,0.3v0.9c0,0.2,0,0.3,0.3,0.3h1.6c1,0,1.5,0.7,1.7,1.6c0.1,0.9,0.2,3.1,0.2,5.8v7.9c0,2.7-0.5,4.9-1.9,6.5
+                c-1.3,1.3-3.4,2-5.5,2c-2.1,0-4.5-0.7-5.8-2.6c-0.8-1.2-1.1-3-1.2-4.7c0-1.2-0.2-5.8-0.2-7.8V8.2c0-1.9,0-4.4,0.1-4.8
+                c0.1-0.8,0.7-1.5,1.8-1.5h1.8c0.3,0,0.3-0.1,0.3-0.3v-1c0-0.1,0-0.2-0.3-0.2c-0.4,0-2.2,0.1-5,0.1s-4.7-0.1-5-0.1
+                c-0.3,0-0.3,0.1-0.3,0.3v0.8c0,0.3,0,0.3,0.3,0.3h1.7c1.1,0,1.4,0.6,1.4,1.9v8.8c0,4.8,0.1,7.3,0.6,8.9c0.6,2.3,1.9,3.9,4.4,4.9
+                C10.4,26.9,12.3,27.2,14.2,27.2 M44.4,14.5c0-1.6-0.1-4.2,0.1-6c0.1-0.6,0.3-0.8,1.3-0.8h0.4c0.2,0,0.2-0.1,0.2-0.3V6.6
+                c0-0.2-0.1-0.3-0.3-0.3c-0.3,0-1.7,0.1-2.5,0.1c-1.3,0-3-0.1-3.3-0.1c-0.2,0-0.3,0.1-0.3,0.2v1c0,0.2,0.1,0.3,0.3,0.3H41
+                c0.7,0,1.3,0.2,1.5,0.7c0.2,0.5,0.3,2.8,0.3,3.8c0.1,1.3,0.1,2.5,0.1,4.8v2.6h-0.2c-0.5-0.5-4.2-5.2-4.9-6c-0.8-1-5.4-6.8-5.6-7
+                c-0.2-0.2-0.4-0.3-1-0.3c-0.5,0-1.3,0.1-2,0.1c-0.4,0-1.1,0-1.6-0.1c-0.5,0-1,0-1,0c-0.2,0-0.2,0.1-0.2,0.2v1
+                c0,0.2,0.1,0.2,0.2,0.2h0.4c1.1,0,2.1,0.7,2.1,2.1V14c0,4.5-0.1,7.4-0.1,7.8C29,22.7,28.4,23,28,23H27c-0.1,0-0.2,0-0.2,0.1v1
+                c0,0.2,0,0.3,0.1,0.3c0.3,0,2.1-0.1,2.7-0.1c1.2,0,2.8,0.1,3,0.1c0.2,0,0.2-0.1,0.2-0.2v-1c0-0.2,0-0.2-0.2-0.2h-0.8
+                c-0.4,0-0.8-0.4-1-1.4c-0.1-0.4-0.2-4.4-0.2-6.8V9.4h0.1c0.6,0.7,3.9,5,4.8,6.2c0.4,0.5,2.2,2.6,4,4.8c1.6,2,3,3.6,3.3,3.9
+                c0.2,0.1,0.6,0.4,0.9,0.4c0.5,0,0.6-0.4,0.6-0.8V14.5 M53.9,14.1c0-0.3,0-5,0-5.4c0-0.8,0.4-1,1.5-1h0.7c0.2,0,0.2-0.1,0.2-0.3
+                v-1c0-0.1-0.1-0.2-0.2-0.2c-0.3,0-2.4,0.1-3.5,0.1c-1.9,0-4.4-0.1-4.6-0.1c-0.2,0-0.2,0.1-0.2,0.2v0.9c0,0.2,0,0.3,0.2,0.3h0.7
+                c1.7,0,2,0.4,2,0.8c0,0.6,0.1,4.6,0.1,5.2v1.8c0,1.4,0,6.4-0.1,6.8C50.6,23,50,23,49,23h-0.9c-0.2,0-0.2,0.1-0.2,0.2v0.9
+                c0,0.2,0.1,0.3,0.2,0.3c0.2,0,2.6-0.1,3.9-0.1c1.8,0,3.9,0.1,4.2,0.1c0.2,0,0.2-0.1,0.2-0.3v-1c0-0.1,0-0.2-0.2-0.2h-0.6
+                c-1.2,0-1.6-0.6-1.7-1.5c0-0.6,0-5.2,0-5.4V14.1 M97.4,8.4c0-0.7,0.6-0.9,1.2-0.9c1.6,0,2.7,0.4,3.8,1c0.7,0.5,1.3,1.6,1.3,2.8
+                c0,1-0.7,4.2-5.1,4.2c-0.5,0-0.9,0-1.2-0.1V8.4z M94.4,15.2c0,2.4,0,4.8,0,6.8c0,0.9-0.5,1-1.4,1h-0.5c-0.2,0-0.2,0.1-0.2,0.2
+                v0.9c0,0.2,0.1,0.3,0.2,0.3c0.3,0,2.3-0.1,3.3-0.1c1.3,0,3.5,0.1,3.8,0.1c0.2,0,0.3-0.1,0.3-0.3v-1c0-0.1-0.1-0.2-0.2-0.2h-1
+                c-0.8,0-1-0.4-1.1-1v-5.3c0.3-0.1,0.6-0.1,1-0.1c1.7,0,2.3,0.9,3.7,3.4c0.4,0.6,2.1,3.8,2.9,4.4c0.7,0,1.6-0.1,2.6-0.1
+                c0.4,0,0.9,0,1.2,0c0.4,0,0.7,0.1,0.8,0.1c0.2,0,0.2-0.1,0.2-0.3v-0.8c0-0.2,0-0.4-0.2-0.4c-0.7,0-1.2,0-1.8-0.4
+                c-0.8-0.6-1.7-1.8-2.2-2.6c-1.6-2.3-2.4-3.6-3.4-3.8v-0.1c3.2-1.1,4.7-2.7,4.7-5.5c0-0.9-0.5-2.1-1.4-2.9c-1-0.9-2.8-1.6-5.2-1.6
+                c-0.5,0-4,0.1-4.5,0.1c-0.7,0-3.2-0.1-3.4-0.1c-0.2,0-0.2,0.1-0.2,0.2v1c0,0.2,0,0.3,0.2,0.3h0.4c1.1,0,1.5,0.4,1.5,1.2V15.2
+                L94.4,15.2z M116.7,24.8c3.6,0,5.6-2.6,5.6-5.6c0-2-0.5-3-1.3-3.8c-1-1-2.5-1.5-4.3-2.2c-0.8-0.3-2.2-0.9-2.8-1.6
+                c-0.4-0.5-0.6-1.4-0.6-2c0-0.7,0.6-2.4,2.8-2.4c1.2,0,2,0.4,2.6,1.1c0.8,1,1.2,2.4,1.4,2.8c0,0.1,0.1,0.2,0.2,0.2l0.7-0.2
+                c0.1,0,0.2-0.1,0.2-0.2c0-0.6-0.4-3.2-0.4-4.5c0-0.2,0-0.4-0.4-0.4s-0.4,0-0.5,0.1l-0.2,0.3c-0.1,0.2-0.3,0.2-0.7-0.1
+                c-0.5-0.2-1.3-0.5-2.8-0.5c-1.4,0-2.7,0.4-3.8,1.2c-0.9,0.8-1.7,2-1.7,3.4c0,2,0.5,3.2,1.4,4.1c1.2,1.1,3.1,1.8,3.9,2.1
+                c2.1,0.8,3.7,1.8,3.7,4.1c0,1.7-1.9,2.7-3.2,2.7c-1.5,0-2.8-0.8-3.4-2c-0.7-1.3-0.7-2.2-0.7-2.7c0-0.2-0.2-0.2-0.3-0.3l-0.7-0.1
+                c-0.2,0-0.2,0.1-0.3,0.3c0,0.6-0.3,3.8-0.4,5c0,0.2,0.1,0.4,0.3,0.4c0.3,0.1,0.5,0,0.6-0.2l0.1-0.3c0.1-0.3,0.3-0.3,0.6-0.1
+                C113.2,24.1,114.6,24.8,116.7,24.8 M129,14.1c0-0.3,0-5,0-5.4c0-0.8,0.4-1,1.5-1h0.7c0.2,0,0.2-0.1,0.2-0.3v-1
+                c0-0.1-0.1-0.2-0.2-0.2c-0.3,0-2.4,0.1-3.5,0.1c-1.9,0-4.4-0.1-4.6-0.1c-0.2,0-0.2,0.1-0.2,0.2v0.9c0,0.2,0,0.3,0.2,0.3h0.7
+                c1.7,0,2,0.4,2,0.8c0,0.6,0.1,4.6,0.1,5.2v1.8c0,1.4,0,6.4-0.1,6.8c-0.1,0.7-0.7,0.8-1.7,0.8h-0.9c-0.2,0-0.2,0.1-0.2,0.2v0.9
+                c0,0.2,0.1,0.3,0.2,0.3c0.2,0,2.6-0.1,3.9-0.1c1.8,0,3.9,0.1,4.2,0.1c0.2,0,0.2-0.1,0.2-0.3v-1c0-0.1,0-0.2-0.2-0.2h-0.6
+                c-1.2,0-1.6-0.6-1.7-1.5c0-0.6,0-5.2,0-5.4V14.1 M133.4,6.2c0.1,0,0,0,0.2,0c0.6,0.1,2.9,0.3,7.3,0.3h1.6c1.3,0,2.7-0.1,4.2-0.1
+                c0.8,0,5.5,0,6.4,0c0.9,0,3.6-0.1,3.9-0.1c0.2,0,0.3,0.1,0.3,0.3v0.9c0,0.2,0,0.3-0.3,0.3h-0.6c-0.7,0-0.8,0.4-0.6,0.7
+                c0.2,0.4,3.6,5.7,4.2,6.6c0.6-1,3.9-5.8,4.1-6.2c0.3-0.6,0.4-1.2-0.5-1.2h-0.6c-0.2,0-0.3-0.1-0.3-0.3V6.5c0-0.2,0.1-0.3,0.3-0.3
+                c0.2,0,2.2,0.1,3.4,0.1c0.7,0,2.1-0.1,2.4-0.1c0.2,0,0.3,0.1,0.3,0.3v0.8c0,0.2-0.1,0.3-0.2,0.3h-0.4c-0.6,0-1.1,0.1-1.4,0.3
+                c-0.6,0.3-5.2,6.8-6.2,8.2v3.4c0,1,0,2.1,0.1,2.6c0.1,0.8,0.7,0.9,1.4,0.9h0.5c0.2,0,0.3,0.1,0.3,0.2v1c0,0.2-0.1,0.3-0.3,0.3
+                c-0.2,0-2.5-0.1-3.8-0.1c-0.9,0-3.2,0.1-3.4,0.1c-0.2,0-0.3-0.1-0.3-0.3v-0.9c0-0.1,0.1-0.2,0.2-0.2h0.6c1.3,0,1.5-0.2,1.6-0.8
+                c0-0.4,0-1.8,0-4.2v-1.4c-0.4-0.7-5.2-7.9-5.9-8.5c-0.3-0.3-0.9-0.4-1.3-0.5c0.2,1.1,0.6,2.5,0.7,3.2c0,0.2,0,0.2-0.2,0.3
+                l-0.7,0.2c-0.2,0.1-0.4,0-0.4-0.2c-0.5-1-1.2-2.3-2-3.1c-1-0.4-3.9-0.4-4.6-0.4v6.7c0,4.2,0,7.2,0,7.5c0.1,0.6,0.3,1,0.9,1h1.5
+                c0.2,0,0.3,0.1,0.3,0.4v0.8c0,0.1-0.1,0.2-0.3,0.2c-0.3,0-2.8-0.1-4.1-0.1c-1.1,0-3.7,0.1-4,0.1c-0.2,0-0.3-0.1-0.3-0.4v-0.8
+                c0-0.2,0.1-0.3,0.2-0.3h1.6c0.6,0,0.9-0.3,0.9-0.6c0.1-1.5,0.1-3.6,0.1-6V7.8c-0.8,0-3,0-4.5,0.4c-1,0.8-1.8,2-2.4,3.1
+                c-0.1,0.2-0.2,0.3-0.4,0.2l-0.7-0.3c-0.2-0.1-0.2-0.2-0.2-0.4c0.2-0.7,0.9-3.2,1.2-4.4C133.3,6.3,133.3,6.2,133.4,6.2 M65.2,6.5
+                v0.9c0,0.2-0.1,0.2-0.3,0.2H64c-0.5,0-1.1,0.1-1.1,0.6c0,0.9,0.7,2.5,1.8,5.8c0.3,1,1.8,5.6,2,6.3h0.1c0.2-0.8,2.2-5.8,2.4-6.4
+                c1.5-4.4,2-5.5,2-5.9c0-0.2-0.2-0.4-0.8-0.4H70c-0.2,0-0.2-0.1-0.2-0.3V6.5c0-0.1,0.1-0.2,0.2-0.2c0.2,0,2.3,0.1,3.2,0.1h6.1l9,0
+                c0.4,0,0.9-0.1,1.1-0.1c0.1,0,0.2,0.1,0.2,0.6c0.1,0.4,1.2,3.8,1.3,4.1c0,0.2,0,0.2,0,0.3l-0.6,0.3c-0.1,0-0.2,0-0.4-0.2
+                c-0.1-0.1-2-2.4-2.7-3c-0.5-0.4-1.1-0.6-1.5-0.6l-4.2-0.1v6.8c0.2,0,2.6-0.1,2.9-0.2c1-0.3,1.4-0.8,1.4-2.1c0-0.2,0-0.2,0.2-0.2
+                l0.9,0c0.2,0,0.3,0.1,0.2,0.2C87,12.6,87,14.7,87,15c0,0.9,0.1,2.1,0.2,2.6c0,0.2-0.1,0.2-0.2,0.2L86.1,18c-0.1,0-0.2,0-0.2-0.2
+                c-0.2-1-0.4-1.6-1.5-1.9c-1.2-0.3-2.6-0.3-3-0.3V17c0,1.4,0.1,3.7,0.1,4.2c0,1.9,1.2,2,2.9,2c1.8,0,2.9,0,4.2-1.1
+                c0.3-0.2,1.7-2,2.1-2.7c0.2-0.3,0.4-0.3,0.5-0.2l0.6,0.4c0.1,0,0.2,0.2,0.1,0.3l-1.4,4.2c-0.1,0.2-0.3,0.4-0.4,0.4
+                c-0.3,0-2.4-0.1-10.8-0.1c-0.7,0-2.9,0.1-3.4,0.1c-0.2,0-0.2-0.1-0.2-0.3v-0.9c0-0.2,0.1-0.2,0.3-0.2h0.4c1.9,0,2-0.2,2-0.7v-8.5
+                c0-2.1,0-4.7-0.1-5.1c-0.1-0.8-0.4-1-2-1h-1c-0.8,0-1.3,0.2-1.7,0.6c-0.8,0.8-2.9,6-3.3,7c-0.4,0.8-3.6,8.7-4,9.2
+                c-0.1,0.2-0.3,0.3-0.6,0.3s-0.5-0.3-0.6-0.6c-0.9-2.4-3-8.2-3.3-9l-0.3-0.9c-0.7-1.8-1.9-5.5-2.2-5.9C59,8,58.7,7.7,58.2,7.7
+                h-0.4c-0.2,0-0.2-0.1-0.2-0.2v-1c0-0.1,0.1-0.2,0.2-0.2c0.2,0,2.4,0.1,3.4,0.1c1,0,3.4-0.1,3.6-0.1C65.2,6.2,65.2,6.3,65.2,6.5"
+                />
+                <path fill="#FFFFFF" d="M22.9,29.7h2.9V16.1h-2.9V29.7z M7.5,29.7h2.8V16.1H7.5V29.7z M11.2,29.7h3V16.1h-3V29.7z
+                M15.1,29.7h3V16.1h-3V29.7z M19,29.7h3V16.1h-3V29.7z M24.5,15.1H8.6l8.2-5L24.5,15.1 M6.8,15.1H0V10h15.1L6.8,15.1 M18.5,10
+                h14.7v5.1h-6.9L18.5,10 M31.1,9.1h-29c2.8-5.1,8.3-8.6,14.5-8.6C22.8,0.5,28.2,3.9,31.1,9.1 M0,18.4v-0.8l0.2,0.1l-0.1,0.4
+                L0,18.4z M5.6,29.7H4.4L5,29.2L5.6,29.7z M6.5,29.7H5.7l-0.2-0.8l0.6-0.5H5.3L5,27.7l-0.2,0.8H4l0.7,0.5l-0.2,0.8H0l0-8.2l0-3
+                l0.6-0.4l0.6,0.5L1,17.8l0.6-0.5H0.9l-0.2-0.8l-0.1,0.3l-0.2,0.4H0v-1.2h6.5V29.7z M0,21.5l0.6,0.5l-0.2,0.8L1,22.2l0.6,0.5
+                l-0.2-0.8l0.6-0.5H1.3L1,20.7l-0.2,0.8H0z M2.2,25.8L2,26.6l0.6-0.5l0.6,0.5L3,25.8l0.6-0.5H2.9l-0.2-0.8l-0.2,0.8H1.6L2.2,25.8
+                L2.2,25.8z M0,34.3h6.5v-3.6H0V34.3z M26.7,34.3h6.4v-3.6h-6.4V34.3z M17,34.3h-0.7l0.4-0.3L17,34.3z M12,33.2L11.8,34l0.6-0.5
+                l0.6,0.5l-0.2-0.8l0.6-0.5h-0.8L12.4,32l-0.2,0.8h-0.8L12,33.2z M16.2,33.7L16,34.3H7.5v-3.6h1.1l-0.2,0.6H7.6l0.6,0.5L8,32.4
+                L8.6,32l0.6,0.5L9,31.7l0.6-0.5H8.8l-0.2-0.6h15.9l-0.2,0.6h-0.8l0.6,0.5L24,32.4l0.6-0.5l0.6,0.5L25,31.7l0.6-0.5h-0.8l-0.2-0.6
+                h1.1v3.6h-8.6L17,33.7l0.6-0.5h-0.8l-0.2-0.8l-0.2,0.8h-0.8L16.2,33.7z M21.1,33.2l0.7-0.5h-0.8L20.7,32l-0.2,0.8h-0.8l0.6,0.5
+                L20,34l0.6-0.5l0.6,0.5L21.1,33.2L21.1,33.2z M33.2,17.7v0.6L33,17.8L33.2,17.7z M33.2,29.7h-6.4V16.1h6.4v1.2h-0.3l-0.2-0.8
+                l-0.2,0.8h-0.8l0.6,0.5L32,18.5l0.6-0.5l0.6,0.4v3h-0.8l-0.2-0.8l-0.2,0.8h-0.8l0.6,0.5l-0.2,0.8l0.6-0.5l0.6,0.5l-0.2-0.8
+                l0.6-0.4V29.7z M28.9,29.7l-0.2-0.8l0.6-0.5h-0.8l-0.2-0.8L28,28.4h-0.8l0.6,0.5l-0.2,0.8l0.6-0.5L28.9,29.7L28.9,29.7z M31,25.8
+                l0.6-0.5h-0.8l-0.2-0.8l-0.2,0.8h-0.8l0.6,0.5l-0.2,0.8l0.6-0.5l0.6,0.5L31,25.8L31,25.8z"/>
+                </g>
+                </svg>
+                </a>
+            </div>
+        </div>
+    </div>  
+</div>
+
+		</div>
+	</body>
+</html>

@@ -1,0 +1,122 @@
+<!-- Formal Public Identifier:
+
+"-//UVa::IATH//DTD iathnotas.ent (IATH Notation Declarations)//EN"
+
+-->
+
+
+<!-- **********************************************************  -->
+<!--              NOTATION DECLARATIONS                          -->
+<!-- **********************************************************  -->
+
+
+<!NOTATION sgml     PUBLIC
+  'ISO 8879:1986//NOTATION Information processing - Text and office
+   systems - Standard Generalized Markup Language (SGML)//EN'
+  ''
+                                                                             >
+<!NOTATION jpeg     PUBLIC
+  'ISO/IEC 10918:1993//NOTATION Digital Compression and Coding of
+   Continuous-tone Still Images (JPEG)//EN'
+  ''
+                                                                             >
+<!NOTATION mpeg1vid PUBLIC
+  'ISO/IEC 11172-2:1993//NOTATION Information technology - Coding
+   of moving pictures and associated audio for digital storage media
+   at up to about 1,5 Mbit/s - Part 2: Video//EN'
+  ''
+                                                                             >
+<!NOTATION mpeg1aud PUBLIC
+  'ISO/IEC 11172-3:1993//NOTATION Information technology - Coding
+   of moving pictures and associated audio for digital storage
+   media at up to about 1,5 Mbit/s - Part 3: Audio//EN'
+  ''
+                                                                             >
+<!NOTATION mpeg2vid PUBLIC
+  'ISO/IEC 13818-2:1995//NOTATION Information technology - Coding
+   of moving pictures and associated audio: Part 2. Video//EN'
+  ''
+                                                                             >
+<!NOTATION mpeg2aud PUBLIC
+  'ISO/IEC 13818-3:1995//NOTATION Coding of moving pictures and
+   associated audio: Part 3. Audio//EN'
+  ''
+                                                                             >
+<!NOTATION xml PUBLIC
+  'ISO 8879:1986//NOTATION Extensible Markup Language (XML) 1.0//EN'
+  ''
+                                                                             >
+<!--
+    The following notation declarations are for proprietary notations. These
+    declarations are taken from _Making Hypermedia Work: A User's Guide to
+    Hytime / Steven J. DeRose and David G. Durand (Boston: Kluwer Academic
+    Publishers), pp. 322ff. (ISBN 0-7923-9432-1). If owners of these notations
+    register FPI's, it is recommended that these be used instead of those
+    listed below.
+                                                                            -->
+<!NOTATION pcx      PUBLIC
+  '+//ISBN 0-7923-9432-1::Graphic Notation//NOTATION ZSoft PCX bitmap//EN'
+  ''
+                                                                             >
+<!NOTATION gif      PUBLIC
+  '+//ISBN 0-7923-9432-1::Graphic Notation//NOTATION CompuServe Graphic
+   Interchange Format//EN'
+  ''
+                                                                             >
+<!NOTATION tiff     PUBLIC
+  '+//ISBN 0-7923-9432-1::Graphic Notation//NOTATION Aldus/Microsoft Tagged
+   Interchange File Format//EN'
+  ''
+                                                                             >
+<!NOTATION eps  PUBLIC
+  '+//ISBN 0-7923-9432-1::Graphic Notation//NOTATION Adobe Systems
+   Encapulated PostScript//EN'
+  ''
+                                                                             >
+<!NOTATION pict PUBLIC
+  '+//ISBN 0-7923-9432-1::Graphic Notation//NOTATION Apple Computer
+   Quickdraw Picture//EN'
+  ''
+                                                                             >
+<!--
+    The following are locally declared notations.
+                                                                           -->
+<!NOTATION html SYSTEM
+  'http://www.w3.org/MarkUp/'
+                                                                             >
+<!--
+    Email Address
+                                                                           -->
+<!NOTATION email SYSTEM
+  'http://www.ietf.org/rfc/rfc2368.txt'
+                                                                             >
+<!--
+    Metadata Encoding & Transmission Standard
+                                                                           -->
+<!NOTATION mets SYSTEM
+  'http://www.loc.gov/standards/mets/'
+                                                                             >
+<!--
+    Encoded Archival Description
+                                                                           -->
+<!NOTATION ead SYSTEM
+  'urn:isbn:1-931666-00-8'
+                                                                             >
+<!--
+    Metadata Object Description Schema
+                                                                           -->
+<!NOTATION mods SYSTEM
+  'http://www.loc.gov/standards/mods/'
+                                                                             >
+<!--
+    Scalable Vector Graphics
+                                                                           -->
+<!NOTATION svg SYSTEM
+  'http://www.w3.org/TR/SVG/'
+                                                                             >
+<!--
+    Portable Network Graphics
+                                                                           -->
+<!NOTATION pdf SYSTEM
+  'http://www.w3.org/TR/REC-png'
+                                                                             >

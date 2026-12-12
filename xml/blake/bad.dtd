@@ -1,0 +1,1078 @@
+
+<!--*****************************************************************-->
+<!--                BLAKE ARCHIVE DESCRIPTION (BAD)                  -->
+<!--               SGML/XML DOCUMENT TYPE DEFINTION                  -->
+<!--*****************************************************************-->
+<!--*****************************************************************-->
+<!--    FORMAL PUBLIC IDENTIFIER INVOCATION FOR bad.dtd:
+PUBLIC "-//UVa::IATH//DTD bad.dtd (Blake Archive Description)//EN//XML" 
+                                                                     -->
+<!--*****************************************************************-->
+<!--                                                                 -->
+<!--*****************************************************************-->
+<!--  NAME:      BLAKE ARCHIVE DESCRIPTION                           -->
+<!--                                    File    = bad.dtd            -->
+<!--                                    Version = 2005               -->
+<!--                                    Vers Date 2005-04-19         -->
+<!--                                                                 -->
+<!--  PURPOSE:   To encode descriptions of original illustrated      -->
+<!--             works by William Blake and to provide access to     -->
+<!--             to digital representations of those works.          -->
+<!--                                                                 -->
+<!--  CONTACT:   Daniel Pitti, Institute for Advanced Technology     -->
+<!--             in the Humanties, University of Virginia            -->
+<!--                 Email: dpitti@Virginia.edu                      -->
+<!--                                                                 -->
+<!--  SPONSOR:   The BAD DTD is jointly sponsored by the             -->
+<!--             Institute for Advanced Technology in the            -->
+<!--             Humanities, University of Virginia, and the         -->
+<!--             Getty Trust.                                        -->
+<!--                                                                 -->
+<!--  WRITTEN:   Daniel V. Pitti                                     -->
+<!--             Institute for Advanced Technology in the            -->
+<!--                 Humanities, University of Virginia              -->
+<!--             ORIGINAL DATE: 1997-08                              -->
+<!--                                                                 -->
+<!--*****************************************************************-->
+
+<!--*****************************************************************-->
+<!--              CHANGE HISTORY                                     -->
+<!--*****************************************************************-->
+<!--
+NUM     DESCRIPTION OF CHANGE                              MM/DD/YY
+1.    changed gap to space                                 012398
+2.    added columns and column to phystext                 012698
+3.    added department and catalogNum to repository;
+      and added postcode to city                           012898
+4.    added vspace to phystext with same model as space    031698
+5.    change columns to have at least 2 column, but as
+      many more as required                                 031698
+6.    added vspace between columns                          032598
+7.    relaxed model of phystext to allow columns and lg
+      intermixed                                           100199
+8.    removed catchword from % lg model; added catchword
+      and physnumber to l; declared physnumber             041700
+9.    changed change to changstmt                          000905
+10.   added type attribute changes to bad                  000906
+11.   added the following to bad attributes:               011126
+         key (file id assigned by database)
+         type (values: illbk | com | sp | ps | dp | ms | ltr | te | rm)
+         work
+         copy
+         copyid
+(institution and catalog changed to NMTOKENS to accomodate multiple values ejshaw )
+         institution (values: britishmuseum | essick | fitzwilliam |
+           glasgow | houghton | huntington | lc | morgan | nypl | ycba)
+         state (values: first | second | third | fourth | fifth | sixth)
+         value (values: posthumous | proof | recto | verso)
+         catalog (Butlin | Bentley | Keynes | Erdman | Essick | WBA)
+         catid
+         oldid
+         mode (values: preview | full)
+
+      also added value borderdesign to declared value list of @type on
+      element illustration
+12.   made dtd xml compatible                              011127 
+13.   added manuscript elements: 
+            add, del, gap, orig, sic, unclear              050419
+ 14. added illegible to @type on gap element (dvp) 070411
+   
+-->
+<!--*****************************************************************-->
+
+<!--*****************************************************************-->
+<!--            DECLARATION AND REFERENCE OF ISO CHARACTER SETS      -->
+<!--*****************************************************************-->
+<!ENTITY % iathchar PUBLIC "-//UVa::IATH//DTD iathchars.ent (IATH Special Characters)//EN//XML" "../entities/iathchars.ent">
+ %iathchar;   
+<!--*****************************************************************-->
+<!--*****************************************************************-->
+<!--            DECLARATION AND REFERENCE OF NOTATIONS               -->
+<!--*****************************************************************-->
+<!ENTITY % iathnota PUBLIC "-//UVa::IATH//DTD iathnotas.ent (IATH Notation Declarations)//EN" "../entities/iathnotas.ent"
+>
+ %iathnota;  
+<!--*****************************************************************-->
+<!--*****************************************************************-->
+<!--            DECLARATION OF IMAGES                                -->
+<!--*****************************************************************-->
+<!ENTITY % blakeimages PUBLIC "-//UVa::IATH//DTD blakeimages.ent (Blake Image Entities )//EN//XML" "blakeimages.ent"
+>
+ %blakeimages; 
+<!--*****************************************************************-->
+<!--*****************************************************************-->
+<!--            SPONSOR AND FUNDER                                   -->
+<!--*****************************************************************-->
+<!--Not utilized in transformed data ejshaw-->
+<!-- <!ENTITY sponsor PUBLIC "-//UVA::IATH//TEXT (Blake sponsor)//EN" ""
+>
+<!ENTITY funder  PUBLIC "-//UVA::IATH//TEXT (Blake funder)//EN" ""
+> -->
+<!--*****************************************************************-->
+<!--*****************************************************************-->
+<!--*****************************************************************-->
+<!--            SHARED ATTRIBUTES                                    -->
+<!--*****************************************************************-->
+<!--*****************************************************************-->
+<!--            GLOBAL ATTRIBUTES                                    -->
+<!--*****************************************************************-->
+<!ENTITY % common
+         'id                 ID                  #IMPLIED
+          n                  CDATA               #IMPLIED
+          rend               CDATA               #IMPLIED
+          lang               CDATA               #IMPLIED'
+>
+<!--*****************************************************************-->
+<!--            POINTER ELEMENT ATTRIBUTES                           -->
+<!--*****************************************************************-->
+<!ENTITY % a.pointer
+         'type               CDATA               #IMPLIED
+          resp               CDATA               #IMPLIED
+          crdate             CDATA               #IMPLIED
+          targtype           NMTOKENS            #IMPLIED
+          targorder         (y | 
+                             n | 
+                             u)                  "u"
+          evaluate          (all | 
+                             one | 
+                             none)               #IMPLIED'
+>
+<!ENTITY % extptr
+         'CDATA'
+>
+<!ENTITY % a.xpointer
+         '%a.pointer;
+          doc                ENTITY              #IMPLIED
+          from               %extptr;            "root"
+          to                 %extptr;            "ditto"'
+>
+<!--*****************************************************************-->
+<!--            MODEL COMPONENTS                                     -->
+<!--*****************************************************************-->
+<!--    POINTER ELEMENTS                 -->
+<!ENTITY % m.ptr
+         'ptr | xptr | ref | xref'
+>
+<!--    FORMATTING ELEMENTS               -->
+<!ENTITY % m.format
+         'hi | lb'
+>
+
+<!--    WORD CLASSIFICATION   -->
+<!ENTITY % m.wordclass
+         'foreign'
+>
+<!--    PHRASE ELEMENTS                 -->
+<!ENTITY % m.barephrase
+         '#PCDATA'
+>
+<!ENTITY % m.phrase
+          '%m.barephrase; | %m.ptr; | %m.format; | %m.wordclass;'
+>
+<!ENTITY % m.phrasenote
+         '%m.phrase; | note | date'
+>
+<!--*****************************************************************-->
+<!--                SPECIALIZED CONTENT MODEL COMPONENTS             -->
+<!--*****************************************************************-->
+<!--                    USED ONLY FOR COPY INFORMATION               -->
+<!ENTITY % m.objinfo
+         'binding |  leafsize |  note | numberleaves | numberobj |
+          support | objorder'
+>
+<!--      USED ONLY FOR OBJECT INFORMATION         -->
+<!ENTITY % m.physinfo
+         'compdate |  papersize | objnote'
+>
+<!--      USED IN BOTH COPY AND OBJECT INFORMATION       -->
+<!ENTITY % m.objphysinfo
+         'etchednumbers | framelines | inkcolor | medium |
+          pennednumbers | objsize | printdate | printingstyle |
+          stabholes | watermark| windowsize'
+>
+<!ENTITY % m.vallocnote
+         'value | location | note'
+>
+<!--     MANUSCRIPT EDITING ELMENTS -->
+<!-- orig | sic | add | del | supplied | unclear | gap -->
+
+<!ENTITY % m.mssadddaug
+         'add | del | gap | unclear | instr'
+>
+<!ENTITY % m.mssos
+         'orig | sic'
+>
+<!ENTITY % m.mss
+         '%m.mssadddaug; | %m.mssos;'
+>
+
+
+
+<!--*****************************************************************-->
+<!--            SHARED CONTENT DECLARATIONS                          -->
+<!--*****************************************************************-->
+<!ENTITY % refphrase
+         '(%m.barephrase; | %m.format;)*'
+>
+<!ENTITY % phrase
+         '(%m.phrase;)*'
+>
+<!ENTITY % datanote
+         '(%m.phrasenote;)*'
+>
+<!ENTITY % lg
+         '(l | %m.mssadddaug; | note)*'
+>
+<!--*****************************************************************-->
+<!--                 BAD ELEMENT AND ATTRIBUTE DECLARATIONS          -->
+<!--*****************************************************************-->
+<!ELEMENT bad
+         (header, objdesc)
+>
+<!ATTLIST bad
+          %common;
+          key                CDATA               #IMPLIED
+          type              (illbk |
+                             comb |
+                             comdes |
+                             comeng |
+                             spb |
+                             spdes |
+                             speng |
+                             cprint |
+                             penc |
+                             penink |
+                             mono |
+                             wc |
+                             paint |
+                             ms |
+                             ltr |
+                             te |
+                             rm)                 #IMPLIED
+          addtype              (illbk |
+                             comb |
+                             comdes |
+                             comeng |
+                             spb |
+                             spdes |
+                             speng |
+                             cprint |
+                             penc |
+                             penink |
+                             mono |
+                             wc |
+                             paint |
+                             ms |
+                             ltr |
+                             te |
+                             rm)                 #IMPLIED
+          work               CDATA               #IMPLIED
+          copy               CDATA               #IMPLIED
+          copyid             CDATA               #IMPLIED
+          institution      NMTOKENS               #IMPLIED
+          state             (first |
+                             second |
+                             third |
+                             fourth |
+                             fifth |
+                             sixth)              #IMPLIED
+          value             (posthumous |
+                             proof |
+                             recto |
+                             verso)              #IMPLIED
+          catalog           NMTOKENS                #IMPLIED
+          catid              CDATA               #IMPLIED
+          oldid              CDATA               #IMPLIED
+          mode              (preview |
+                             full)               #IMPLIED
+> 
+<!--*****************************************************************-->
+<!--                 HEADER                                          -->
+<!--*****************************************************************-->
+<!ELEMENT header
+          (filedesc, userestrict?, encodingdesc?,
+           profiledesc?, revisiondesc?)*
+>
+<!ATTLIST header
+          %common;
+>
+<!ELEMENT filedesc
+          (titlestmt, editionstmt?, extent?, publicationstmt?,
+           seriesstmt?, notesstmt?)
+>
+<!ATTLIST filedesc
+          %common;
+>
+<!ELEMENT titlestmt
+           (title, principal, respstmt,
+              sponsor+, funder+)
+>
+<!ATTLIST titlestmt
+          %common;
+>
+<!ELEMENT title
+          (%m.phrase; | quote | title |main |copy |set)*
+>
+<!ATTLIST title
+          %common;
+          reg              CDATA                #IMPLIED
+          type             CDATA                #IMPLIED
+>
+<!ELEMENT principal
+          (%m.phrase; | resp | name)*
+>
+<!ATTLIST principal
+          %common;
+>
+<!ELEMENT respstmt
+          (%m.phrase; | resp | name)*
+>
+<!ATTLIST respstmt
+          %common;
+>
+<!ELEMENT resp
+          %phrase;
+>
+<!ATTLIST resp
+          %common;
+>
+<!ELEMENT name
+          %datanote;
+>
+<!ATTLIST name
+          %common;
+>
+<!ELEMENT sponsor
+          %phrase;
+>
+<!ATTLIST sponsor
+          %common;
+>
+<!ELEMENT funder
+          %phrase;
+>
+<!ATTLIST funder
+          %common;
+>
+<!ELEMENT editionstmt
+          %phrase;
+>
+<!ATTLIST editionstmt
+          %common;
+>
+<!ELEMENT extent
+          %phrase;
+>
+<!ATTLIST extent
+          %common;
+>
+<!ELEMENT publicationstmt
+          (%m.phrase; | note | publisher | pubplace | date)*
+>
+<!ATTLIST publicationstmt
+          %common;
+>
+<!ELEMENT seriesstmt
+          %phrase;
+>
+<!ATTLIST seriesstmt
+          %common;
+>
+<!ELEMENT notesstmt
+          %phrase;
+>
+<!ATTLIST notesstmt
+          %common;
+>
+<!--Use restrictions imposed by respository     -->
+<!ELEMENT userestrict
+          %datanote;
+>
+<!ATTLIST userestrict
+          %common;
+>
+<!ELEMENT encodingdesc
+          %phrase;
+>
+<!ATTLIST encodingdesc
+          %common;
+>
+<!ELEMENT profiledesc
+          %phrase;
+>
+<!ATTLIST profiledesc
+          %common;
+>
+<!ELEMENT revisiondesc
+          (changestmt+)
+>
+<!ATTLIST revisiondesc
+          %common;
+>
+<!ELEMENT changestmt
+          (date | respstmt | change)*
+>
+<!ATTLIST changestmt
+          %common;
+>
+<!ELEMENT change
+          %phrase;
+>
+<!ATTLIST change
+          %common;
+>
+<!--*****************************************************************-->
+<!--                 OBJECT DESCRIPTION                              -->
+<!--*****************************************************************-->
+<!ELEMENT objdesc
+          (head?, (source, desc+))
+>
+<!ATTLIST objdesc
+          %common;
+>
+<!ELEMENT source
+          (head?, (objdescid, (objinfo | provenance | repository)*))
+>
+<!ATTLIST source
+          %common;
+>
+<!ELEMENT objdescid
+          (head?, (objtitle | origination | compdate | imprint |
+           note)*)
+>
+<!ATTLIST objdescid
+          %common;
+>
+<!ELEMENT objtitle
+          (%m.phrase; | title | objid)*
+>
+<!ATTLIST objtitle
+          %common;
+>
+<!ELEMENT objid
+          (objnumber | objcode)+
+>
+<!ATTLIST objid
+          %common;
+>
+<!ELEMENT objnumber
+          %phrase;
+>
+<!ATTLIST objnumber
+          %common;
+          code               CDATA               #REQUIRED
+>
+<!ELEMENT objcode
+          %phrase;
+>
+<!ATTLIST objcode
+          %common;
+          code               CDATA               #REQUIRED
+>
+<!ELEMENT origination
+          (%m.phrase; | note | role)*
+>
+<!ATTLIST origination
+          %common;
+>
+<!ELEMENT role
+          (%m.phrase;)*
+>
+<!ATTLIST role
+          %common;
+>
+<!ELEMENT compdate
+          %datanote;
+>
+<!ATTLIST compdate
+          %common;
+          value             CDATA               #REQUIRED
+>
+<!ELEMENT repository
+          (%m.phrase; | institution | collection | note |
+           userestrict | department | addressline | repositoryid)*
+>
+<!ATTLIST repository
+          %common;
+>
+<!ELEMENT department
+          %datanote;
+>
+<!ATTLIST department
+          %common;
+>
+<!ELEMENT institution
+          %datanote;
+>
+<!ATTLIST institution
+          %common;
+>
+<!ELEMENT collection
+          %datanote;
+>
+<!ATTLIST collection
+          %common;
+>
+<!ELEMENT addressline
+          (%m.phrase;)*
+>
+<!ATTLIST addressline
+          %common;
+          label              CDATA               #IMPLIED
+>
+<!ELEMENT repositoryid
+          (%m.phrase;)*
+>
+<!ATTLIST repositoryid
+          %common;
+          label              CDATA              #IMPLIED
+>
+<!ELEMENT objinfo
+          (head?, (%m.objinfo; | %m.objphysinfo;)*)
+>
+<!ATTLIST objinfo
+          %common;
+>
+<!ELEMENT printdate
+          %datanote;
+>
+<!ATTLIST printdate
+          %common;
+          value           CDATA                   #REQUIRED
+>
+<!ELEMENT objsize
+          %datanote;
+>
+<!ATTLIST objsize
+          %common;
+>
+
+<!ELEMENT medium
+          %datanote;
+>
+<!ATTLIST medium
+          %common;
+>
+<!ELEMENT printingstyle
+          %datanote;
+>
+<!ATTLIST printingstyle
+          %common;
+>
+<!ELEMENT inkcolor
+          %datanote;
+>
+<!ATTLIST inkcolor
+          %common;
+>
+<!ELEMENT watermark
+          (%m.phrase; | %m.vallocnote;)*
+>
+<!ATTLIST watermark
+          %common;
+>
+<!ELEMENT value
+          %datanote;
+>
+<!ATTLIST value
+          %common;
+>
+<!ELEMENT location
+          %datanote;
+>
+<!ATTLIST location
+          %common;
+>
+<!ELEMENT etchednumbers
+          (%m.phrase; | %m.vallocnote;)*
+>
+<!ATTLIST etchednumbers
+          %common;
+>
+<!ELEMENT pennednumbers
+          (%m.phrase; | %m.vallocnote;)*
+>
+<!ATTLIST pennednumbers
+          %common;
+>
+<!ELEMENT framelines
+          (%m.phrase; | value | note)*
+>
+<!ATTLIST framelines
+          %common;
+>
+<!ELEMENT stabholes
+          (%m.phrase; | %m.vallocnote; | number)*
+>
+<!ATTLIST stabholes
+          %common;
+>
+<!ELEMENT number
+          %datanote;
+>
+<!ATTLIST number
+          %common;
+>
+<!ELEMENT numberleaves
+          %datanote;
+>
+<!ATTLIST numberleaves
+          %common;
+>
+<!ELEMENT numberobj
+          %datanote;
+>
+<!ATTLIST numberobj
+          %common;
+>
+<!ELEMENT objorder
+          %datanote;
+>
+<!ATTLIST objorder
+          %common;
+>
+<!ELEMENT leafsize
+          %datanote;
+>
+<!ATTLIST leafsize
+          %common;
+>
+<!ELEMENT support
+          %datanote;
+>
+<!ATTLIST support
+          %common;
+>
+<!ELEMENT binding
+          %datanote;
+>
+<!ATTLIST binding
+          %common;
+>
+<!ELEMENT provenance
+          (%m.phrase; | name | date | dealer | price | note)*
+>
+<!ATTLIST provenance
+          %common;
+>
+<!ELEMENT dealer
+          %datanote;
+>
+<!ATTLIST dealer
+          %common;
+>
+<!ELEMENT price
+          %datanote;
+>
+<!ATTLIST price
+          %common;
+>
+<!--*****************************************************************-->
+<!--          PHYSICAL, ILLUSTRATION, AND TEXT DESCRIPTION           -->
+<!--*****************************************************************-->
+<!ELEMENT desc
+          (objtitle, (physdesc | illusdesc | phystext)*)
+>
+<!ATTLIST desc
+          %common;
+          dbi                ENTITIES            #IMPLIED
+>
+<!--<!ELEMENT worktitle
+          (%m.phrase;)*
+>
+<!ATTLIST worktitle
+          %common;
+>-->
+<!--*****************************************************************-->
+<!--                 PHYSICAL DESCRIPTION                            -->
+<!--*****************************************************************-->
+<!ELEMENT physdesc
+          (head?, (%m.physinfo; | %m.objphysinfo;)*)
+>
+<!ATTLIST physdesc
+          %common;
+          desclevel         (full |
+                             brief)              "brief"
+>
+<!ELEMENT papersize
+          %datanote;
+>
+<!ATTLIST papersize
+          %common;
+>
+<!ELEMENT objnote
+          (p | lg | %lg;)*
+>
+<!ATTLIST objnote
+          %common;
+>
+<!--*****************************************************************-->
+<!--                 ILLUSTRATION DESCRIPTION                        -->
+<!--*****************************************************************-->
+<!ELEMENT illusdesc
+          (head?, illustration+)
+>
+<!ATTLIST illusdesc
+          %common;
+>
+<!ELEMENT illustration
+          (head?, (illusobjdesc, ((characteristic | transcription)+  |
+           component+)))
+>
+<!ATTLIST illustration
+          %common;
+          type              (interlinear |
+                             plate |
+                             borderdesign)       #IMPLIED
+          location           CDATA               #IMPLIED
+>
+<!ELEMENT illusobjdesc
+          (%m.phrase; | cit | note | quote)*
+>
+<!ATTLIST illusobjdesc
+          %common;
+>
+<!ELEMENT component
+          ((characteristic | illusobjdesc | transcription)*,
+           component*)
+>
+<!ATTLIST component
+          %common;
+          type              (figure |
+                             structure |
+                             animal |
+                             object |
+                             vegetation |
+                             text)               "object"
+          location           CDATA               #IMPLIED
+>
+<!ELEMENT characteristic
+          %datanote;
+>
+<!ATTLIST characteristic
+          %common;
+>
+<!ELEMENT transcription
+          (lg)*
+>
+<!ATTLIST transcription
+          %common;
+>
+<!--*****************************************************************-->
+<!--                 PHYSICAL TEXT                       -->
+<!--*****************************************************************-->
+<!ELEMENT phystext
+          (texthead | lg | textfoot | note | vspace | columns | %m.mssadddaug;)*
+>
+<!ATTLIST phystext
+          %common;
+>
+<!ELEMENT texthead
+          (%lg;)
+>
+<!ATTLIST texthead
+          %common;
+          type               CDATA               #IMPLIED
+          justify           (left |
+                             center |
+                             right)              "left"
+>
+<!ELEMENT textfoot
+          (%lg;)
+>
+<!ATTLIST textfoot
+          %common;
+          justify           (left |
+                             center |
+                             right)              "left"
+>
+<!ELEMENT columns
+          (column, column, column*)
+>
+<!ATTLIST columns
+          %common;
+>
+<!ELEMENT column
+          (texthead | lg | textfoot | note | vspace)*
+>
+<!ATTLIST column
+          %common;
+>
+<!--*****************************************************************-->
+<!--                 BIBLIOGRAPHIC DESCRIPTION                       -->
+<!--*****************************************************************-->
+<!ELEMENT bibl
+          (title | author | date | imprint | note)+
+>
+<!ATTLIST bibl
+          %common;
+>
+<!ELEMENT author
+          %datanote;
+>
+<!ATTLIST author
+          %common;
+>
+<!ELEMENT imprint
+          (%m.phrase; | note | publisher | pubplace | date)*
+>
+<!ATTLIST imprint
+          %common;
+>
+<!ELEMENT publisher
+          %datanote;
+>
+<!ATTLIST publisher
+          %common;
+>
+<!ELEMENT pubplace
+          %datanote;
+>
+<!ATTLIST pubplace
+          %common;
+>
+<!--*****************************************************************-->
+<!--                 WIDELY USED ELEMENTS                            -->
+<!--*****************************************************************-->
+<!ELEMENT head
+          %phrase;
+>
+<!ATTLIST head
+          %common;
+>
+<!ELEMENT p
+          %phrase;
+>
+<!ATTLIST p
+          %common;
+>
+<!ELEMENT lg
+          (%lg;)
+>
+<!ATTLIST lg
+          %common;
+          type              (prose |
+                             verse)              #IMPLIED
+          justify           (left |
+                             center |
+                             right)              "left"
+          indent             CDATA               #IMPLIED
+>
+<!ELEMENT l
+          (%m.phrase; | space | note | catchword | physnumber |%m.mss;)*
+>
+<!ATTLIST l
+          %common;
+          justify           (left |
+                             center |
+                             right)              "left"
+          indent             CDATA               #IMPLIED
+>
+<!ELEMENT physnumber
+          %phrase;
+>
+<!ATTLIST physnumber
+          %common;
+          type              (pencil |
+                             etched |
+                             engraved |
+                             letterpress |
+                             pen-and-ink)        #IMPLIED
+>
+<!ELEMENT lb
+          EMPTY
+>
+<!ATTLIST lb
+          %common;
+>
+<!ELEMENT foreign
+          %phrase;
+>
+<!ATTLIST foreign
+          %common;
+>
+<!ELEMENT space
+          EMPTY
+>
+<!ATTLIST space
+          %common;
+          desc               CDATA               #IMPLIED
+          extent             CDATA               #IMPLIED
+>
+<!ELEMENT vspace
+          EMPTY
+>
+<!ATTLIST vspace
+          %common;
+          desc               CDATA               #IMPLIED
+          extent             CDATA               #IMPLIED
+>
+<!ELEMENT hi
+          %phrase;
+>
+<!ATTLIST hi
+          %common;
+>
+<!ELEMENT catchword
+          %phrase;
+>
+<!ATTLIST catchword
+          %common;
+>
+<!ELEMENT quote
+          (%m.phrase; | lg | p)*
+>
+<!ATTLIST quote
+          %common;
+>
+<!ELEMENT cit
+          (bibl?, quote, bibl?)
+>
+<!ATTLIST cit
+          %common;
+>
+<!ELEMENT date
+          %datanote;
+>
+<!ATTLIST date
+          %common;
+>
+<!ELEMENT note
+          %phrase;
+>
+<!ATTLIST note
+          %common;
+>
+<!ELEMENT ptr
+          EMPTY
+>
+<!ATTLIST ptr
+          %a.pointer;
+          target             IDREFS              #IMPLIED
+          width              CDATA               #IMPLIED
+          height             CDATA               #IMPLIED
+>
+<!ELEMENT xptr
+          EMPTY
+>
+<!ATTLIST xptr
+          %a.xpointer;
+>
+<!ELEMENT ref
+          %refphrase;
+>
+<!ATTLIST ref
+          %a.pointer;
+          target             IDREFS              #IMPLIED
+>
+<!ELEMENT xref
+          %refphrase;
+>
+<!ATTLIST xref
+          %a.xpointer;
+>
+<!--*****************************************************************-->
+<!--                 END OF BLAKE ARCHIVE DESCRIPTION                -->
+<!--*****************************************************************-->
+
+<!--main, copy set added to title 
+windowsize -->
+<!ELEMENT main
+          (%m.phrase; | author)*
+>
+<!ELEMENT copy
+          (%m.phrase;)*
+>
+<!ELEMENT set
+          (%m.phrase;)*
+>
+<!ELEMENT windowsize
+          EMPTY
+>
+<!ATTLIST windowsize
+          width              CDATA               #REQUIRED
+          height             CDATA               #REQUIRED
+>
+
+<!-- ************************************************************************* -->
+<!-- ************************************************************************* -->
+<!-- ************************************************************************* -->
+<!-- NEW ELEMENTS FOR MSS. TRANSCRIPTIONS 2005 Winter-->
+
+
+<!-- ************************************************************************* -->
+<!-- ************************************************************************* -->
+<!-- ************************************************************************* -->
+<!-- add | del | gap | orig | sic | unclear -->
+<!ELEMENT add
+          (%m.phrasenote; | lg | l | %m.mss;)*
+>
+<!ATTLIST add
+          id              ID                     #IMPLIED
+          type            (insertion |
+                           overwrite)            #IMPLIED
+          place           (inline |
+                           supralinear |
+                           infralinear |
+                           interlinear |
+                           over |
+                           margintop |
+                           marginbot |
+                           marginleft |
+                           marginright)          #IMPLIED
+          symbol          (caret |
+                           asterisk |
+                           insertionline |
+                           other)                #IMPLIED
+>
+<!ELEMENT del
+          (%m.phrasenote; | lg | l | %m.mss;)*
+>
+<!ATTLIST del
+          id              ID                     #IMPLIED
+          type            (overstrike |
+                           erasure |
+                           overwrite |
+                           obscured)          #IMPLIED
+>
+<!ELEMENT gap
+          EMPTY
+>
+<!ATTLIST gap
+          type          (cutaway | 
+                         cancellation | 
+                         obscured | 
+                         erasure | 
+                         overwrite |
+                         illegible)              #IMPLIED
+          extent        NMTOKEN                  #IMPLIED
+          unit          (character |
+                         line)                   #IMPLIED
+>
+<!ELEMENT unclear
+          (%m.phrasenote; | lg | l | %m.mss;)*
+>
+<!ATTLIST unclear
+          resp           CDATA                   #REQUIRED
+>
+<!ELEMENT orig
+          (%m.phrasenote;)*
+>
+<!ATTLIST orig
+          reg           CDATA                    #IMPLIED
+>
+<!ELEMENT sic
+          (%m.phrasenote;)*
+>
+<!ATTLIST sic
+          corr          CDATA                    #IMPLIED
+>
+<!ELEMENT instr
+          (%m.phrasenote; | lg | l | %m.mss;)*
+>
+<!ATTLIST instr
+          type          (pen |
+                         pencil |
+                         crayon)                 #IMPLIED
+          color         CDATA                    #IMPLIED
+>

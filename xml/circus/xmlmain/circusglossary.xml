@@ -1,0 +1,449 @@
+<?xml version="1.0"?>
+<!DOCTYPE TEI.2 SYSTEM "../shared/teilite/teixlite.dtd">
+<TEI.2>
+<teiHeader id="b" type="text"> 
+ <fileDesc> 
+  <titleStmt> 
+	<title type="main">Circus in America Glossary / </title> 
+	<respStmt> 
+	 <resp> by </resp> 
+	 <name reg="Hoh, LaVahn G.">LaVahn G. Hoh &amp; </name> 
+	 <name reg="Rough, William H.">William H. Rough; </name> 
+	 <resp>encoded by </resp> 
+	 <name reg="Amacker, Kristin L.">Sarah P. Wells.</name> 
+	</respStmt> 
+  </titleStmt> 
+  <editionStmt> 
+	<p>Electronic edition</p> 
+  </editionStmt> 
+  <publicationStmt> 
+	<pubPlace>Charlottesville: </pubPlace> 
+	<publisher>Institute for Advanced Technology in the Humanities, </publisher>
+	
+	<date>©2005.</date> 
+  </publicationStmt> 
+  <notesStmt> 
+	<note id="d0e33" type="techDesc">The electronic text is represented using
+	 TEI.2/TEI Lite P4.</note> 
+  </notesStmt> 
+  <sourceDesc> 
+	<p>Text derived from the "Glossary of Circus Terms" in 
+	 <biblFull> 
+	  <titleStmt> 
+		<title type="proper">Step Right Up</title> 
+		<title type="sub">The Adventures of Circus in America / </title> 
+		<respStmt> 
+		 <resp> by </resp> 
+		 <name reg="Hoh, LaVahn G.">LaVahn G. Hoh &amp; </name> 
+		 <name reg="Rough, William H.">William H. Rough.</name> 
+		</respStmt> 
+	  </titleStmt> 
+	  <publicationStmt> 
+		<pubPlace>White Hall, Virginia: </pubPlace> 
+		<publisher>Betterway Publications, INC., </publisher> 
+		<date>©1990.</date> 
+	  </publicationStmt> 
+	 </biblFull></p> 
+  </sourceDesc> 
+ </fileDesc> 
+ <encodingDesc> 
+  <projectDesc> 
+	<p>This electronic text was created as a component of LaVahn G. Hoh's
+	 history of the Amercian circus project, a fellowship project (2002-2004) in the
+	 Institute for Advanced Technology in the Humanities, University of
+	 Virginia.</p> 
+  </projectDesc> 
+ </encodingDesc> 
+</teiHeader>
+<text>
+ <body>
+  <div1 type="glossary"> 
+	<head>Glossary of Circus Terms</head> 
+	 <list> 
+	  <label>Advance car </label> 
+	  <item>Railroad car on the old railroad shows that moved in advance of the
+		show, carrying billing and advance crews.</item> 
+	  <label>After show</label> 
+	  <item>Concert or short play given in the big top after the regular
+		performance, sometimes a Wild West exhibition, sometimes song-and-dance.</item>
+	  
+	  <label>Annie Oakley</label> 
+	  <item>Free ticket or pass to the circus.</item> 
+	  <label>Antipodist</label> 
+	  <item>Juggler who lies on his back and juggles with the feet (see Risley
+		act).</item> 
+	  <label>Auguste</label> 
+	  <item>Clown who is the butt of all tricks. He wears no traditional
+		costume, and makeup includes exaggerated facial features and a large red nose.
+		One of the three major clown types.</item> 
+	  <label>Back door</label> 
+	  <item>Performers' entrance to the tent or arena</item> 
+	  <label>Back yard [or back lot]</label> 
+	  <item>Area of the circus lot or arena unseen by the public; the location
+		of dressing tents, animals, trailer parking, etc.</item> 
+	  <label>Baggage stock</label> 
+	  <item>Large horses used to pull heavy circus wagons, not used in
+		performance.</item> 
+	  <label>Bale ring</label> 
+	  <item>Large steel ring circling a main tent pole, to which the canvas is
+		lashed.</item> 
+	  <label>Ballyhoo</label> 
+	  <item>To advertise or talk up a circus performance. Originally, a free
+		show given to attract a crowd in front of the sideshow; at the 1893 Columbian
+		Exposition, performers were called to the front with the Arabic expression "<hi
+		rend="font-style:italic">Dehalla Hoon</hi>," then mispronounced as
+		ballyhoo.</item> 
+	  <label>Banner</label> 
+	  <item>Colorfully painted panel in front of the sideshow advertising
+		attractions. Also, a cloth sign designed to be tacked to a brick wall by the
+		advance billing crew.</item> 
+	  <label>Big Bertha [also The Big One, and The Big Show]</label> 
+	  <item>Titles designating the Ringling Brothers and Barnum &amp; Bailey
+		Circus after they combined in 1919.</item> 
+	  <label>Big top</label> 
+	  <item>Tent used for the main circus performance.</item> 
+	  <label>Billing crew</label> 
+	  <item>Advance men charged with putting up circus paper.</item> 
+	  <label>Blow a date [or Blow the town]</label> 
+	  <item>To not show up for a performance booked in advance.</item> 
+	  <label>Blow-down</label> 
+	  <item>Damage suffered with a heavy wind blows down the tents.</item> 
+	  <label>Blow-off</label> 
+	  <item>Finale of a show, when all performers take their bows and the
+		audience leaves.</item> 
+	  <label>Blues</label> 
+	  <item>General admission seating.</item> 
+	  <label>Boss canvasman</label> 
+	  <item>Person in charge of putting up and taking down tents.</item> 
+	  <label>Boss elephant man</label> 
+	  <item>Person in charge of the elephants.</item> 
+	  <label>Boss hostler</label> 
+	  <item>Person in charge of all baggage horses.</item> 
+	  <label>Boss of ring stock</label> 
+	  <item>Person in charge of all performing animals.</item> 
+	  <label>Break</label> 
+	  <item>Point in a flying trapeze act when the flyer drops his legs and
+		begins his trick.</item> 
+	  <label>Bugs</label> 
+	  <item>Chameleons sold as pets by the "bug men."</item> 
+	  <label>Bull</label> 
+	  <item>Elephant of either sex, although most circus elephants are
+		female.</item> 
+	  <label>Bust out</label> 
+	  <item>Entry into the tent or arena of many clowns at once, usually during
+		the pre-show or "come-in."</item> 
+	  <label>Calliope</label> 
+	  <item>Large musical instrument consisting of steam-driven whistles,
+		frequently used in circus parades. [pronounced <hi
+		rend="font-style:italic">kall</hi>-ee-yoap]</item> 
+	  <label>Candy butcher</label> 
+	  <item>Concessionaire selling anything before, during, and after the show,
+		outside the tent or in the seats; so-called because the first person to sell
+		concessions on the Old John Robinson show was so successful that he quit his
+		regular job as a meat butcher.</item> 
+	  <label>Carpet clown</label> 
+	  <item>Clown working in the stands or outside the rings who fills in
+		between acts; originally an august who supplied the carpet for equestrians in
+		the ring.</item> 
+	  <label>Cat</label> 
+	  <item>Any tiger, lion, panther, or leopard used in the circus.</item> 
+	  <label>Catcher</label> 
+	  <item>In a flying act, the partner who hangs from the "catch trap" and
+		catches the "flyer."</item> 
+	  <label>Charivari</label> 
+	  <item>Boisterous exhibition of acrobatic clowning involving chaotic
+		tumbling; related to old French "Shivaree."</item> 
+	  <label>Cherry pie</label> 
+	  <item>Doing extra work for extra pay.</item> 
+	  <label>Chinese</label> 
+	  <item>Doing very heavy extra work, sometimes for no extra pay.</item> 
+	  <label>Clown alley</label> 
+	  <item>Area reserved for clowns to store props and put on costumes and
+		makeup, usually found just outside the back door.</item> 
+	  <label>Come-in</label> 
+	  <item>Hour between the opening of doors and the start of the show.</item> 
+	  <label>Cookhouse</label> 
+	  <item>Tent or complex for supplying meals to circus personnel.</item> 
+	  <label>Corporation shows</label> 
+	  <item>Circuses operated by the American Circus Corporation of Peru,
+		Indiana. </item> 
+	  <label>Daub</label> 
+	  <item>Circus paper glued on fences, storefronts, barns, or walls where ads
+		are not normally found.</item> 
+	  <label>Dead man</label> 
+	  <item>Extra strong rigging for the aerial or high wire acts, secured by
+		several stakes driven into the ground and an additional stake lying parallel to
+		the ground.</item> 
+	  <label>Donniker [or Doniker]</label> 
+	  <item>Portable toilet.</item> 
+	  <label>Doors</label> 
+	  <item>Announcement signaling the opening of the front doors to the
+		public.</item> 
+	  <label>Dressage act</label> 
+	  <item>Act with trained horse and rider.</item> 
+	  <label>Ducat [or Ducket]</label> 
+	  <item>Ticket to the circus.</item> 
+	  <label>Ducat grabber</label> 
+	  <item>Person who takes tickets.</item> 
+	  <label>Equestrian director</label> 
+	  <item>Person in charge of full circus performance.</item> 
+	  <label>First of May</label> 
+	  <item>Novice going out with a circus for the first time; so-called because
+		seasons traditionally began on May 1.</item> 
+	  <label>Finale</label> 
+	  <item>Spectacle parade at the end of the circus performance.</item> 
+	  <label>Flag [or Flag's up]</label> 
+	  <item>Flag raised over the cookhouse signaling when a meal is being
+		served.</item> 
+	  <label>Flying frame</label> 
+	  <item>Frame from which traps and other rigging are hung.</item> 
+	  <label>Flying squadron</label> 
+	  <item>First section of the old circus trains to arrive in town, bringing
+		everything necessary to lay out the lot and set up the cook tent.</item> 
+	  <label>Front door</label> 
+	  <item>Main entrance to the big top.</item> 
+	  <label>Front end</label> 
+	  <item>Everything seen by the public before entering the big top.</item> 
+	  <label>Funambulist</label> 
+	  <item>Wire-walker or rope-walker.</item> 
+	  <label>General manager</label> 
+	  <item>Person in charge of all working personnel.</item> 
+	  <label>Grease joint</label> 
+	  <item>Hot dog and burger stands on the midway or front end.</item> 
+	  <label>Grotesque</label> 
+	  <item>Whiteface clown with exaggerated facial features and strange style
+		of acting.</item> 
+	  <label>Guy out</label> 
+	  <item>To tighten guy ropes holding the tent perimeter in place.</item> 
+	  <label>Hammer gang</label> 
+	  <item>Men who drive stakes.</item> 
+	  <label>Hay burner</label> 
+	  <item>Any animal that eats hay or grass.</item> 
+	  <label>Hey Rube</label> 
+	  <item>Traditional call to arms indicating a fight between circus people
+		and towners.</item> 
+	  <label>High school horse</label> 
+	  <item>Horse taught to do traditional formal steps, such as those taught by
+		the Spanish Riding School.</item> 
+	  <label>Hippodrome track</label> 
+	  <item>Track traditionally separating the seating from the three circus
+		rings.</item> 
+	  <label>Home run</label> 
+	  <item>Last move of the season, returning to winter quarters.</item> 
+	  <label>Iron jaw</label> 
+	  <item>Aerial act that allows the performer to hang from an apparatus
+		fitting into his mouth.</item> 
+	  <label>Jack</label> 
+	  <item>"A"-shaped frame that supports stringers for seating planks.</item> 
+	  <label>Jackpots</label> 
+	  <item>Often wildly exaggerated stories told by former troupers about the
+		circus. To "cut up jackies" is to tell such stories.</item> 
+	  <label>Joey</label> 
+	  <item>Circus term for a clown, derived from Joseph Grimaldi, famous 19th
+		century English clown.</item> 
+	  <label>John Robinson</label> 
+	  <item>Quick show, shortened to bare essentials because of storm warnings
+		or to get an early start on the jump to the next town.</item> 
+	  <label>Joint</label> 
+	  <item>Concession stand on the front end of the show.</item> 
+	  <label>Jump</label> 
+	  <item>Distance or move between towns.</item> 
+	  <label>Kid show</label> 
+	  <item>Sideshow connected to the circus.</item> 
+	  <label>Kinker</label> 
+	  <item>Any performer who must work the kinks out of sore muscles.</item> 
+	  <label>Liberty horse</label> 
+	  <item>Horse performing "at liberty" without reins or rider, executing
+		drills on the subtle command of the trainer in the center of the ring.</item> 
+	  <label>Lot lice</label> 
+	  <item>Towners who hang around circus lots but spend little or
+		nothing.</item> 
+	  <label>Long-mount</label> 
+	  <item>Usually the finale of an elephant act, when elephants stand on hind
+		legs, resting front legs on the back of the elephant in front of them. In a
+		"walking long-mount," the line of bulls moving forward or backward in this
+		position.</item> 
+	  <label>Manege</label> 
+	  <item>To ride a high school horse, showing off its steps.</item> 
+	  <label>Mechanic [or Longe rope]</label> 
+	  <item>Belt worn by the performer, attached to a safety line controlled by
+		another person who can take up slack and prevent disastrous falls.</item> 
+	  <label>Mud block</label> 
+	  <item>Half-rounded piece of wood or steel placed on the bottom of center
+		poles to facilitate raising them into place without their sinking into soft
+		ground.</item> 
+	  <label>Mud show</label> 
+	  <item>Circus traveling overland on horse-drawn wagons.</item> 
+	  <label>Musth [or Must]</label> 
+	  <item>Periodic condition of male elephants, in which their behavior is
+		dangerously unpredictable and a sticky substance exudes from glands located
+		between the eyes and mouth.</item> 
+	  <label>Nut</label> 
+	  <item>Daily expense; "making" or "cracking the nut" refers to successfully
+		meeting circus expenses.</item> 
+	  <label>One-day stand</label> 
+	  <item>Circus staying in town for only one day.</item> 
+	  <label>Opposition</label> 
+	  <item>Competition between circuses.</item> 
+	  <label>Paper</label> 
+	  <item>Circus advertising, posters.</item> 
+	  <label>Perch act</label> 
+	  <item>Balancing act in which a performer balances and does tricks on the
+		top of a "perch pole," which is balanced on his partner's head, shoulder, or
+		belted waist pouch.</item> 
+	  <label>Performance director</label> 
+	  <item>Person in charge of circus artistic performers, who may or may not
+		appear in performance.</item> 
+	  <label>Pie car</label> 
+	  <item>Dining car on the circus train, or truck or tent supplying
+		food.</item> 
+	  <label>Plange [or Planche]</label> 
+	  <item>Move by an aerialist hanging by one arm from a swivelled loop on a
+		web rope, in which the entire body is thrown over the arm, a trick made famous
+		by Lillian Lietzel.</item> 
+	  <label>Poles</label> 
+	  <item>The tallest tent poles are called "center poles"; shortest are "side
+		poles"; all those in between, which are used to elevate canvas tops and permit
+		wider tents, and which may vary in length, are called "quarter poles."</item> 
+	  <label>Poler</label> 
+	  <item>Person guiding heavy circus wagons down ramps from railroad flat
+		cars — one of the more dangerous of circus jobs.</item> 
+	  <label>Production number</label> 
+	  <item>Lavishly decked act with many floats, props, and performers.</item> 
+	  <label>Pulling peaks</label> 
+	  <item>Pulling the big top of a bale-ring tent halfway up the center
+		poles.</item> 
+	  <label>Punk</label> 
+	  <item>Any circus youngster, whether animal or human.</item> 
+	  <label>Quad</label> 
+	  <item>Quadruple backward somersault by a flyer to the hands of a
+		catcher.</item> 
+	  <label>Razorback</label> 
+	  <item>Train laborer who loaded circus flat cars; the name is derived from
+		"Raise 'er back — let 'er go!" the command for lifting cross-cage wagons into
+		place. </item> 
+	  <label>Reds</label> 
+	  <item>Reserved seats in preferred locations available at surcharge.</item>
+	  
+	  <label>Red light</label> 
+	  <item>Practice of throwing a troublemaker or other undesirable person off
+		the circus train during the night [or to throw someone off the circus
+		lot].</item> 
+	  <label>Red Wagon</label> 
+	  <item>Main ticket wagon and office, no matter what color it is
+		painted.</item> 
+	  <label>Ring curb</label> 
+	  <item>Curved curbing, usually wooden and about one foot high, which when
+		combined with other similar pieces forms a standard circus ring of about 42
+		feet in diameter.</item> 
+	  <label>Ringmaster</label> 
+	  <item>Originally, the man with the whip in charge of a one-ring equestrian
+		performance; now commonly used to describe the role of circus master of
+		ceremonies and equestrian director.</item> 
+	  <label>Ring stock</label> 
+	  <item>Circus animals performing in the ring, i.e., horses, camels, llamas,
+		etc.</item> 
+	  <label>Risley act</label> 
+	  <item>Performance in which a juggler lies on his back and juggles or
+		balances another performer with his feet.</item> 
+	  <label>Rosinback [or Resinback]</label> 
+	  <item>Horse used by track bareback riders; the name derives from the resin
+		powder used rubbed into the horse's back to provide a sticky footing.</item> 
+	  <label>Roustabout</label> 
+	  <item>Circus laborer.</item> 
+	  <label>Route card</label> 
+	  <item>Card listing schedule of dates, towns, miles traveled, for circus
+		stands.</item> 
+	  <label>Run</label> 
+	  <item>Ramp placed at the end of circus train flatcar, used to load and
+		unload wagons.</item> 
+	  <label>Sheet</label> 
+	  <item>Standard circus advertising paper measuring 28 inches by 42 inches.
+		A "one-sheet" is a standard poster of that size.</item> 
+	  <label>Shooting quarter poles</label> 
+	  <item>Inserting quarter poles into grommet holes in big top after the
+		peaks have been pulled, and sliding them into position.</item> 
+	  <label>Short side</label> 
+	  <item>Side of the cookhouse seating the performers and staff.</item> 
+	  <label>Sidewall</label> 
+	  <item>Canvas wall enclosing perimeter of tent to prevent anyone from
+		sneaking in or seeing a show without paying.</item> 
+	  <label>Spanish web</label> 
+	  <item>Cloth-covered hanging rope on which aerialists perform in aerial
+		ballets.</item> 
+	  <label>Spectacle [or Spec]</label> 
+	  <item>Parade featuring all performers and animals, usually at the opening
+		of the show; formerly a lavish specially staged production involving hundreds
+		of performers and extravagant sets and props.</item> 
+	  <label>Spot</label> 
+	  <item>To place wagons, trucks, trailers, or even trunks in designated
+		places in a tent or on the lot.</item> 
+	  <label>Stake line</label> 
+	  <item>Row of stakes around the tent.</item> 
+	  <label>Stand</label> 
+	  <item>Town or locale played by the circus.</item> 
+	  <label>Straw house</label> 
+	  <item>Sold-out performance, when straw was spread in front of seating to
+		accommodate extra patrons.</item> 
+	  <label>Stringers</label> 
+	  <item>Long pieces of wood supported by "jacks" and used to support seating
+		boards.</item> 
+	  <label>Sunday school show</label> 
+	  <item>Clean circus with no illegal activity.</item> 
+	  <label>Tack spitter</label> 
+	  <item>Person who tacked up circus advertising paper or banners, by
+		spitting tacks held in his mouth onto a magnetic hammer.</item> 
+	  <label>Talker</label> 
+	  <item>Person making "outside openings" and talking in front of an
+		attraction. Also a "grinder," or "opener," and if inside a "lecturer," but
+		never a "barker."</item> 
+	  <label>Tanbark</label> 
+	  <item>Bark containing tannin, used to tan hides, and afterwards to cover
+		the circus ring floor.</item> 
+	  <label>Teeterboard</label> 
+	  <item>Seesaw used to propel performers into the air to the back of an
+		animal or the shoulders of other members of the troupe.</item> 
+	  <label>Threesheet</label> 
+	  <item>Three sheets of advertising paper, thus measuring 42 inches by 84
+		inches. Also, a self-serving performer who advertises himself more than he
+		deserves.</item> 
+	  <label>Top-mounter</label> 
+	  <item>Person on top of a totem pole, vaulting act, etc.</item> 
+	  <label>Towner</label> 
+	  <item>Local person visiting the circus but having nothing to do with
+		circus life.</item> 
+	  <label>Tramp</label> 
+	  <item>One of the three major American clown types, a character clown with
+		costume and features of a hobo; also an abbreviation for trampoline, as in a
+		"tramp act."</item> 
+	  <label>Trap</label> 
+	  <item>Trapeze; a single trap is one trapeze and one performer; a double
+		trap is still one trap but with two performers; a trap duo uses two
+		trapezes.</item> 
+	  <label>Triple</label> 
+	  <item>Triple backward somersault by a flyer to the hands of a
+		catcher.</item> 
+	  <label>Trouper</label> 
+	  <item>Person who has spent at least one full season traveling with a
+		circus.</item> 
+	  <label>Turnaway</label> 
+	  <item>Sold-out performance.</item> 
+	  <label>Understander</label> 
+	  <item>Person on the bottom of a human pyramid or totem pole.</item> 
+	  <label>Wait paper</label> 
+	  <item>Circus advertising paper using the words "Wait for ..."; used in
+		billing wars by a circus wanting to discourage potential patrons from attending
+		an earlier show.</item> 
+	  <label>Whiteface</label> 
+	  <item>Clown makeup with a white base, usually highlighted with black and
+		red features [or clown character derived from old Pierrot character and other
+		French clowns], one of the three major clown types.</item> 
+	  <label>Windjammer</label> 
+	  <item>Member of a circus band.</item> 
+	  <label>Winter quarters</label> 
+	  <item>Where the circus resides off-season when it is not traveling.</item>	  
+	 </list>
+  </div1> 
+ </body>
+</text>
+</TEI.2>
